@@ -1,0 +1,196 @@
+{
+  "version": "0.5.0-beta.69",
+  "source": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+  "merge": "23c57afa210308f08070d7d38e07aea414c6997e",
+  "windows": {
+    "source_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+    "source_archive_sha256": "99c6af8add657923570a6f892f1a5b8909fbf90a7b032f1ef17e47fcf1c96748",
+    "version": "0.5.0-beta.69",
+    "artifact": "Sym-Setup-0.5.0-beta.69-windows-x64.exe",
+    "sha256": "7d1088f5a650c0a5ace61c2735bf68fc3ff5662fa4a78b8b5698eb413ef7f15c",
+    "bytes": 224853333,
+    "download_deadline_120s": true,
+    "development_fixtures_excluded": true,
+    "native": {
+      "outlook-win32-x64/sym-outlook.exe": "3385eca37c209da5f31e6f87826c89f4bfe3ed6ba50eedda89c4adfbdc7c3501",
+      "outlook-win32-x64/sym-outlook.dll": "f61821aae5809463de6bb5cd7ee5903482dc43f3a8db86e366fae29adad06a78",
+      "win32-x64/sym-computer.exe": "8ffa6cd2e8565db5dbb8a500b193c29d01cc1bdbaea92499c200e6b00da83923"
+    }
+  },
+  "mac_notarization": {
+    "arm64": {
+      "version": "0.5.0-beta.69",
+      "source": "3ad1604",
+      "arch": "arm64",
+      "unsigned_sha256": "ba85a8c03f66dd7df631adcbc85a81768b363d9587e5d89f10bfd1cf39903a48",
+      "published": false,
+      "installedAcceptance": false,
+      "app": {
+        "sha256": "0680bb64a1332ddeb277d4068763ccf8a0f9a650ed59755cd8824e04f5d3f01c",
+        "submission_started": true,
+        "id": "2d073a09-6ac8-41df-bd09-5de74f06a070",
+        "status": "Accepted"
+      },
+      "dmg": {
+        "sha256": "5604697906db5ab460615c891e8d988edf6f5914e2d88ffe6c2a14f1bc21f920",
+        "submission_started": true,
+        "id": "6ef76512-4046-4a1e-9c88-3ac58e06b992",
+        "status": "Accepted"
+      },
+      "artifacts": [
+        {
+          "name": "Sym-0.5.0-beta.69-macos-arm64.zip",
+          "bytes": 162522746,
+          "sha256": "d67bd20dd4c5f9355074a586e53a8ff9127673e8320339c6bc88a06ef9d3d20e"
+        },
+        {
+          "name": "Sym-0.5.0-beta.69-macos-arm64.dmg",
+          "bytes": 194843327,
+          "sha256": "79ad038ed284032dca88c13577c58f81e9660ee9f1ada9ede1301de7fb4ca2b6"
+        }
+      ],
+      "trustVerified": true
+    },
+    "x64": {
+      "version": "0.5.0-beta.69",
+      "source": "3ad1604",
+      "arch": "x64",
+      "unsigned_sha256": "b2ed742d2b62a8a1f3f71d3a71aaf8fb19f29eb304f5f0dc0ca15eef911015b0",
+      "published": false,
+      "installedAcceptance": false,
+      "app": {
+        "sha256": "34e855cc1c3c91f85f1d7a48c35be5196ff486f2f8bab4f2ca9ef0cdeffad65a",
+        "submission_started": true,
+        "id": "9204bbb0-c8a5-416b-bf38-d37759547dfd",
+        "status": "Accepted"
+      },
+      "dmg": {
+        "sha256": "eac8105fdcebdbc38f2dd2e2ec10395048671a23cba42d69b3e9c0677b037a47",
+        "submission_started": true,
+        "id": "0690f256-af53-40ba-85ff-e0db4d7ffee0",
+        "status": "Accepted"
+      },
+      "artifacts": [
+        {
+          "name": "Sym-0.5.0-beta.69-macos-x64.zip",
+          "bytes": 168750127,
+          "sha256": "13e6d54e170b4453f8aee796bdeeea29194b08c2c98af466a70ed4be310c65b3"
+        },
+        {
+          "name": "Sym-0.5.0-beta.69-macos-x64.dmg",
+          "bytes": 202186976,
+          "sha256": "0a2e94cd8cc15591a2cc48140522bebe4e0eb96d01994e75620a244170e58e02"
+        }
+      ],
+      "trustVerified": true
+    }
+  },
+  "candidate_installed_acceptance": {
+    "linux-x64": {
+      "ui_screens": 25,
+      "passed": true,
+      "production_mcp_request_id": "0f9a935b-c947-418f-93e7-a885fa69fa01",
+      "plugin_version": "1.1.1",
+      "settings_and_permissions_restored": true,
+      "existing_network_identity_preserved": true,
+      "network_state": "Running"
+    },
+    "darwin-arm64": {
+      "ui_screens": 25,
+      "passed": true,
+      "production_mcp_request_id": "3bf72f56-8a25-4930-b082-fb2023c4174d",
+      "plugin_version": "1.1.1",
+      "settings_and_permissions_restored": true,
+      "existing_network_identity_preserved": true,
+      "network_state": "Running"
+    },
+    "darwin-x64": {
+      "ui_screens": 25,
+      "passed": true,
+      "production_mcp_request_id": "1eeeb482-668e-4fd2-8f13-5cc7fa015918",
+      "plugin_version": "1.1.1",
+      "settings_and_permissions_restored": true,
+      "existing_network_identity_preserved": true,
+      "network_state": "Running"
+    },
+    "win32-x64": {
+      "ui_screens": 25,
+      "passed": true,
+      "production_mcp_request_id": "d3bc23e0-6e84-416c-9f3e-c801852221e8",
+      "plugin_update": "1.4.7 current confirmed by completed durable receipt; already installed before explicit observation",
+      "plugin_generation": 14,
+      "settings_and_permissions_preserved": true,
+      "real_sends": 0
+    }
+  },
+  "linux_appimage_ui_screens": 25,
+  "required_ci": {
+    "automatic_updates": 46193880787,
+    "passed_jobs": 3
+  },
+  "local_tests": {
+    "plugin_update_safety_receipt": "sym-companion-ticket-clock-20261129-c",
+    "outlook_native_windows": "passed"
+  },
+  "qualification_notes": [
+    "Plugin ticket validity is checked by the server; no PC-clock expiry rejection. Local regression suite86pass and required Linux/Windows/Intel policy CI passed.",
+    "Windows first explicit update response was unavailable; read-only device receipt inspection confirmed completed147 generation14 for the same request. No retry was sent.",
+    "Mac candidates retain previous68 bundles and credentials. Intel required Sam to quit the old app.",
+    "Linux unchanged native binaries reused from qualified68 with source/provenance comparison.",
+    "FP clock skew not measured; customer download and147 mailbox search acceptance remain pending. No uncertain customer email resent."
+  ],
+  "released_download_acceptance": false,
+  "customer_acceptance": false,
+  "installer_sha256": {
+    "Sym-0.5.0-beta.69-macos-x64.zip": "13e6d54e170b4453f8aee796bdeeea29194b08c2c98af466a70ed4be310c65b3",
+    "Sym-0.5.0-beta.69-macos-x64.dmg": "0a2e94cd8cc15591a2cc48140522bebe4e0eb96d01994e75620a244170e58e02",
+    "Sym-0.5.0-beta.69-macos-arm64.dmg": "79ad038ed284032dca88c13577c58f81e9660ee9f1ada9ede1301de7fb4ca2b6",
+    "Sym-0.5.0-beta.69-linux-amd64.deb": "25a10aff64037ca1e61c2da55ccd293ed24275876c9f92058f048722f800310d",
+    "Sym-Setup-0.5.0-beta.69-windows-x64.exe": "7d1088f5a650c0a5ace61c2735bf68fc3ff5662fa4a78b8b5698eb413ef7f15c",
+    "Sym-0.5.0-beta.69-macos-arm64.zip": "d67bd20dd4c5f9355074a586e53a8ff9127673e8320339c6bc88a06ef9d3d20e",
+    "Sym-0.5.0-beta.69-linux-x86_64.AppImage": "30d8fe46632c1027e89d4db0ef96f6ef74b3b37804351f61ab6072bf692c7d04"
+  },
+  "schemaVersion": 1,
+  "artifacts": [
+    {
+      "filename": "Sym-0.5.0-beta.69-macos-arm64.zip",
+      "sha256": "d67bd20dd4c5f9355074a586e53a8ff9127673e8320339c6bc88a06ef9d3d20e",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign --verify --deep --strict; xcrun notarytool submit/wait Accepted; xcrun stapler validate; spctl --assess",
+      "appNotarizationId": "2d073a09-6ac8-41df-bd09-5de74f06a070",
+      "dmgNotarizationId": "6ef76512-4046-4a1e-9c88-3ac58e06b992"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.69-macos-arm64.dmg",
+      "sha256": "79ad038ed284032dca88c13577c58f81e9660ee9f1ada9ede1301de7fb4ca2b6",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign --verify --deep --strict; xcrun notarytool submit/wait Accepted; xcrun stapler validate; spctl --assess",
+      "appNotarizationId": "2d073a09-6ac8-41df-bd09-5de74f06a070",
+      "dmgNotarizationId": "6ef76512-4046-4a1e-9c88-3ac58e06b992"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.69-macos-x64.zip",
+      "sha256": "13e6d54e170b4453f8aee796bdeeea29194b08c2c98af466a70ed4be310c65b3",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign --verify --deep --strict; xcrun notarytool submit/wait Accepted; xcrun stapler validate; spctl --assess",
+      "appNotarizationId": "9204bbb0-c8a5-416b-bf38-d37759547dfd",
+      "dmgNotarizationId": "0690f256-af53-40ba-85ff-e0db4d7ffee0"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.69-macos-x64.dmg",
+      "sha256": "0a2e94cd8cc15591a2cc48140522bebe4e0eb96d01994e75620a244170e58e02",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign --verify --deep --strict; xcrun notarytool submit/wait Accepted; xcrun stapler validate; spctl --assess",
+      "appNotarizationId": "9204bbb0-c8a5-416b-bf38-d37759547dfd",
+      "dmgNotarizationId": "0690f256-af53-40ba-85ff-e0db4d7ffee0"
+    }
+  ]
+}
