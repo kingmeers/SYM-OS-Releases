@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.68",
+    "preview": "0.5.0-beta.69",
     "stable": null,
-    "windows_preview": "0.5.0-beta.68"
+    "windows_preview": "0.5.0-beta.69"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.69",
+      "tag": "v0.5.0-beta.69",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.69/RELEASE-VERIFICATION.md",
+      "source_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.69-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.69/Sym-0.5.0-beta.69-linux-amd64.deb",
+          "sha256": "25a10aff64037ca1e61c2da55ccd293ed24275876c9f92058f048722f800310d",
+          "size_bytes": 147341904,
+          "source_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "runtime_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.69-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.69/Sym-0.5.0-beta.69-linux-x86_64.AppImage",
+          "sha256": "30d8fe46632c1027e89d4db0ef96f6ef74b3b37804351f61ab6072bf692c7d04",
+          "size_bytes": 183276567,
+          "source_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "runtime_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.69-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.69/Sym-0.5.0-beta.69-macos-arm64.dmg",
+          "sha256": "79ad038ed284032dca88c13577c58f81e9660ee9f1ada9ede1301de7fb4ca2b6",
+          "size_bytes": 194843327,
+          "source_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "runtime_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.69-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.69/Sym-0.5.0-beta.69-macos-x64.dmg",
+          "sha256": "0a2e94cd8cc15591a2cc48140522bebe4e0eb96d01994e75620a244170e58e02",
+          "size_bytes": 202186976,
+          "source_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "runtime_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.69-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.69/Sym-Setup-0.5.0-beta.69-windows-x64.exe",
+          "sha256": "7d1088f5a650c0a5ace61c2735bf68fc3ff5662fa4a78b8b5698eb413ef7f15c",
+          "size_bytes": 224853333,
+          "source_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "runtime_commit": "3ad160489d781e3eab66c646fff8ce6b3a5de1cc",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Fix valid plugin download tickets rejected by the Companion clock check; preserve precise download error phases. Four installed platform UI suites passed. Linux and both Macs passed production Echo calls; Windows confirmed Outlook147 and a completed update receipt. Settings and permissions preserved. Windows unsigned; both Macs signed and notarized. Customer retest and released-download acceptance remain separate."
+    },
     {
       "version": "0.5.0-beta.68",
       "tag": "v0.5.0-beta.68",
