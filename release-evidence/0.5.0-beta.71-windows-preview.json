@@ -1,0 +1,35 @@
+{
+  "source_commit": "2069da16789d2745e678331cffe362c5dcbb6f52",
+  "version": "0.5.0-beta.71",
+  "artifact": "Sym-Setup-0.5.0-beta.71-windows-x64.exe",
+  "sha256": "357cf7a5eb5d6c70ea11b87a8472b07a6b1e2a6a8e705d46c9a0a7d60a635ac4",
+  "bytes": 224854062,
+  "receipt_cap_removed": true,
+  "development_fixtures_excluded": true,
+  "native": {
+    "outlook-win32-x64/sym-outlook.exe": "3385eca37c209da5f31e6f87826c89f4bfe3ed6ba50eedda89c4adfbdc7c3501",
+    "outlook-win32-x64/sym-outlook.dll": "f61821aae5809463de6bb5cd7ee5903482dc43f3a8db86e366fae29adad06a78",
+    "win32-x64/sym-computer.exe": "8ffa6cd2e8565db5dbb8a500b193c29d01cc1bdbaea92499c200e6b00da83923"
+  },
+  "schemaVersion": 1,
+  "nativeAcceptance": {
+    "packagedStartup": true,
+    "secureStorage": true,
+    "localService": true,
+    "fixtureScreens": 50,
+    "installedFixtureScreens": 50,
+    "installedRefreshRace": true,
+    "installerExitCode": 0,
+    "realSends": 0
+  },
+  "sourceTests": {
+    "isolated": 39,
+    "windows": 51
+  },
+  "limitations": [
+    "Windows unsigned preview",
+    "Sign-in refresh race reproduced with synthetic account state; fresh production OAuth sign-in not repeated.",
+    "Fully Promoted precise trigger and customer acceptance remain unconfirmed."
+  ],
+  "nativeReuse": "Qualified beta70 helpers: native source hashes unchanged; dependency lock equality verified except package version"
+}

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "repository": "kingmeers/SYM-OS-Releases",
+  "tag": "v0.5.0-beta.71",
+  "releaseId": 462405760,
+  "revision": "f514f5504736e13d2cb189e58d3f8029d192f958",
+  "finalized": true,
+  "release": {
+    "schemaVersion": 1,
+    "kind": "sym.release",
+    "product": "Sym",
+    "version": "0.5.0-beta.71",
+    "eligibility": [
+      "preview"
+    ],
+    "scope": [
+      "windows-x64.exe"
+    ],
+    "updates": [
+      {
+        "target": "windows-x64.exe",
+        "mode": "electron",
+        "feed": "beta.yml"
+      }
+    ],
+    "notes": "Windows hotfix: preserve sign-in refresh notifications, isolate optional display failures and add actionable diagnostic codes and Support IDs. Windows packaged and installed refresh-race/UI tests passed. Customer acceptance remains pending. Unsigned preview; Mac and Linux remain unchanged.",
+    "assets": [
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "md",
+        "filename": "RELEASE-VERIFICATION.md",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/RELEASE-VERIFICATION.md",
+        "sha256": "3abaff7e863f2d632c02518b66498cd444fe9a7fb0ad323694dd656d1d1f5abb",
+        "size": 1274,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "checksum",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "filename": "SHA256SUMS-FIRST-PARTY.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/SHA256SUMS-FIRST-PARTY.txt",
+        "sha256": "d6b6d81c1b0da64eb9812ad338995cf9673378ccfda40190811a1e6d6f2446cc",
+        "size": 1141,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "windows-x64.exe",
+        "role": "installer",
+        "os": "windows",
+        "arch": "x64",
+        "format": "exe",
+        "filename": "Sym-Setup-0.5.0-beta.71-windows-x64.exe",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/Sym-Setup-0.5.0-beta.71-windows-x64.exe",
+        "sha256": "357cf7a5eb5d6c70ea11b87a8472b07a6b1e2a6a8e705d46c9a0a7d60a635ac4",
+        "size": 224854062,
+        "signing": {
+          "status": "unsigned",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Windows10 x64 preview; see qualification limits",
+        "apiCompatibility": [
+          "sym.management.v1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "windows-x64.exe",
+        "role": "updater",
+        "os": "windows",
+        "arch": "x64",
+        "format": "blockmap",
+        "filename": "Sym-Setup-0.5.0-beta.71-windows-x64.exe.blockmap",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/Sym-Setup-0.5.0-beta.71-windows-x64.exe.blockmap",
+        "sha256": "f80b7a311dc0bd9dbd646c9dd8f4d5e7a105bf1f12a658220ae21461e3e79d93",
+        "size": 233342,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Windows10 x64 preview; see qualification limits",
+        "apiCompatibility": [
+          "sym.management.v1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "filename": "THIRD-PARTY-NOTICES-PART1.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/THIRD-PARTY-NOTICES-PART1.txt",
+        "sha256": "24b2c5f22101b3ab18173b16b1ec3673672a04671155ecf79d262a5360a4da7b",
+        "size": 12582912,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "filename": "THIRD-PARTY-NOTICES-PART2.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/THIRD-PARTY-NOTICES-PART2.txt",
+        "sha256": "42b5040787a71fb66a733ebbede7f657f3d8fb384484c2425d5834fbd7bf0e0f",
+        "size": 12582912,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "filename": "THIRD-PARTY-NOTICES-PART3.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/THIRD-PARTY-NOTICES-PART3.txt",
+        "sha256": "195710e2e522a954863446969a6ac36681681606f2db6deb2235103ce8922fb9",
+        "size": 12582912,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "filename": "THIRD-PARTY-NOTICES-PART4.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/THIRD-PARTY-NOTICES-PART4.txt",
+        "sha256": "6d4e9697f9ddc2f51138b14755f45a71f95697ad025f97e2ea01c1756d8768bc",
+        "size": 6754863,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "filename": "THIRD-PARTY-NOTICES.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/THIRD-PARTY-NOTICES.txt",
+        "sha256": "eaf0e6277c383fa3e151041da03aa9f7f7770c7bbc7cd75c91f1d906ab67f8ef",
+        "size": 845,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "windows-x64.exe",
+        "role": "feed",
+        "os": "windows",
+        "arch": "x64",
+        "format": "yml",
+        "filename": "beta.yml",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/beta.yml",
+        "sha256": "03d56586887f4aefd057fa67faa54550a25a275a1f680145fb6aa807c2c99fd0",
+        "size": 383,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Windows10 x64 preview; see qualification limits",
+        "apiCompatibility": [
+          "sym.management.v1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "filename": "native-verification.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/native-verification.json",
+        "sha256": "065a6aea731206eb9c61a581008b343e8ee9184005e966ca0192ef78c97a2649",
+        "size": 1388,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "filename": "release-manifest.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/release-manifest.json",
+        "sha256": "e1398c8014ad0dbe3df73c0812c4bd7e803ec8117ef1e8fe9c50206762fb79f9",
+        "size": 278,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      },
+      {
+        "version": "0.5.0-beta.71",
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "filename": "third-party-notices-provenance.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.71/third-party-notices-provenance.json",
+        "sha256": "b7fd2cac68caddb6224f655047820c09c536d095df28728fa2750d4a863e6635",
+        "size": 106264,
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "minimumOS": "Not applicable",
+        "apiCompatibility": [
+          "release-metadata-1"
+        ]
+      }
+    ]
+  },
+  "approvedAssets": [
+    {
+      "name": "RELEASE-VERIFICATION.md",
+      "id": 808643457,
+      "size": 1274,
+      "sha256": "3abaff7e863f2d632c02518b66498cd444fe9a7fb0ad323694dd656d1d1f5abb"
+    },
+    {
+      "name": "SHA256SUMS-FIRST-PARTY.txt",
+      "id": 808643456,
+      "size": 1141,
+      "sha256": "d6b6d81c1b0da64eb9812ad338995cf9673378ccfda40190811a1e6d6f2446cc"
+    },
+    {
+      "name": "Sym-Setup-0.5.0-beta.71-windows-x64.exe",
+      "id": 808643454,
+      "size": 224854062,
+      "sha256": "357cf7a5eb5d6c70ea11b87a8472b07a6b1e2a6a8e705d46c9a0a7d60a635ac4"
+    },
+    {
+      "name": "Sym-Setup-0.5.0-beta.71-windows-x64.exe.blockmap",
+      "id": 808643458,
+      "size": 233342,
+      "sha256": "f80b7a311dc0bd9dbd646c9dd8f4d5e7a105bf1f12a658220ae21461e3e79d93"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES-PART1.txt",
+      "id": 808643460,
+      "size": 12582912,
+      "sha256": "24b2c5f22101b3ab18173b16b1ec3673672a04671155ecf79d262a5360a4da7b"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES-PART2.txt",
+      "id": 808643581,
+      "size": 12582912,
+      "sha256": "42b5040787a71fb66a733ebbede7f657f3d8fb384484c2425d5834fbd7bf0e0f"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES-PART3.txt",
+      "id": 808643590,
+      "size": 12582912,
+      "sha256": "195710e2e522a954863446969a6ac36681681606f2db6deb2235103ce8922fb9"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES-PART4.txt",
+      "id": 808643618,
+      "size": 6754863,
+      "sha256": "6d4e9697f9ddc2f51138b14755f45a71f95697ad025f97e2ea01c1756d8768bc"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.txt",
+      "id": 808643909,
+      "size": 845,
+      "sha256": "eaf0e6277c383fa3e151041da03aa9f7f7770c7bbc7cd75c91f1d906ab67f8ef"
+    },
+    {
+      "name": "beta.yml",
+      "id": 808643974,
+      "size": 383,
+      "sha256": "03d56586887f4aefd057fa67faa54550a25a275a1f680145fb6aa807c2c99fd0"
+    },
+    {
+      "name": "native-verification.json",
+      "id": 808644005,
+      "size": 1388,
+      "sha256": "065a6aea731206eb9c61a581008b343e8ee9184005e966ca0192ef78c97a2649"
+    },
+    {
+      "name": "release-manifest.json",
+      "id": 808644032,
+      "size": 278,
+      "sha256": "e1398c8014ad0dbe3df73c0812c4bd7e803ec8117ef1e8fe9c50206762fb79f9"
+    },
+    {
+      "name": "third-party-notices-provenance.json",
+      "id": 808644036,
+      "size": 106264,
+      "sha256": "b7fd2cac68caddb6224f655047820c09c536d095df28728fa2750d4a863e6635"
+    }
+  ],
+  "excludedAssets": [],
+  "nativeAcceptance": true,
+  "releaseSignoff": true,
+  "evidence": [
+    {
+      "file": "0.5.0-beta.71-windows-preview.json",
+      "sha256": "065a6aea731206eb9c61a581008b343e8ee9184005e966ca0192ef78c97a2649"
+    }
+  ]
+}
