@@ -1,0 +1,35 @@
+{
+  "source_commit": "303d2d5cc1b0ab6842c62438dad7f1ee120b4712",
+  "version": "0.5.0-beta.70",
+  "artifact": "Sym-Setup-0.5.0-beta.70-windows-x64.exe",
+  "sha256": "7eeb0c68da3886937568125747142b51e92828944ff1b00120ecf5b11e70f454",
+  "bytes": 224853231,
+  "receipt_cap_removed": true,
+  "development_fixtures_excluded": true,
+  "native": {
+    "outlook-win32-x64/sym-outlook.exe": "3385eca37c209da5f31e6f87826c89f4bfe3ed6ba50eedda89c4adfbdc7c3501",
+    "outlook-win32-x64/sym-outlook.dll": "f61821aae5809463de6bb5cd7ee5903482dc43f3a8db86e366fae29adad06a78",
+    "win32-x64/sym-computer.exe": "8ffa6cd2e8565db5dbb8a500b193c29d01cc1bdbaea92499c200e6b00da83923"
+  },
+  "schemaVersion": 1,
+  "nativeAcceptance": {
+    "packagedStartup": true,
+    "secureStorage": true,
+    "localService": true,
+    "fixtureScreens": 50,
+    "packagedReceiptTests": 5,
+    "syntheticWrites": 600,
+    "realSends": 0
+  },
+  "sourceTests": {
+    "isolated": 37,
+    "windows": 27,
+    "metadata": 7
+  },
+  "limitations": [
+    "Windows unsigned preview",
+    "Plugin catalogue design smoke timed out at search focus; no renderer changes in this hotfix. Standard50screen packaged suite passed.",
+    "Synthetic Outlook adapter used for capacity tests; no customer email replay or mailbox mutation."
+  ],
+  "nativeReuse": "Qualified beta69 native helpers; source hashes compared before reuse"
+}
