@@ -5,9 +5,32 @@
   "latest": {
     "preview": "0.5.0-beta.69",
     "stable": null,
-    "windows_preview": "0.5.0-beta.70"
+    "windows_preview": "0.5.0-beta.71"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.71",
+      "tag": "v0.5.0-beta.71",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.71/RELEASE-VERIFICATION.md",
+      "source_commit": "2069da16789d2745e678331cffe362c5dcbb6f52",
+      "platforms": {
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.71-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.71/Sym-Setup-0.5.0-beta.71-windows-x64.exe",
+          "sha256": "357cf7a5eb5d6c70ea11b87a8472b07a6b1e2a6a8e705d46c9a0a7d60a635ac4",
+          "size_bytes": 224854062,
+          "source_commit": "2069da16789d2745e678331cffe362c5dcbb6f52",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Windows hotfix: preserve sign-in refresh notifications, isolate optional display failures and add actionable diagnostic codes and Support IDs. Windows packaged and installed refresh-race/UI tests passed. Customer acceptance remains pending. Unsigned preview; Mac and Linux remain unchanged."
+    },
     {
       "version": "0.5.0-beta.70",
       "tag": "v0.5.0-beta.70",
