@@ -49,7 +49,7 @@ jobs:
     # Plugins publish only through reviewed main-branch plugin_version dispatch.
     # Their GitHub release event must not attempt a native environment deployment.
     if: ${{ github.event_name != 'release' || !startsWith(github.event.release.tag_name, 'plugins-') }}
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64, sam-linux-queued, 'sym-job-${{ github.run_id }}-${{ github.run_attempt }}-publish']
     # Publishing and promotion each verify public installer bytes. Mixed-platform
     # preview selections can exceed 45 minutes; retain every integrity check.
     timeout-minutes: 120
@@ -64,7 +64,7 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: Doghouse-Labs-inc/sym-ai-downloads-proxy
-          ref: bc10518f45e714a83b0079b14efc864b0769491e
+          ref: fa49526b76dd012bbb511b2b3582e55a7e5c0a4e
           path: publisher
           fetch-depth: 0
           ssh-key: ${{ secrets.PUBLISHER_DEPLOY_KEY }}
