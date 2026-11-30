@@ -26,7 +26,7 @@ Keep published versions and asset bytes immutable. Publish corrections under a n
 
 ## Download policy
 
-Link directly to GitHub Release assets so installer traffic does not pass through an application server or a metered VPS. A website archive can list these releases without hosting the binaries itself.
+Serve reviewed installers through the first-party download service backed by R2; GitHub Releases remains the immutable source archive. Installer traffic must not pass through the application server or a metered VPS.
 
 Do not store credentials, signing keys, customer data, diagnostic reports or private source in this repository. Build automation and its billing are separate from release-download hosting.
 
@@ -72,4 +72,4 @@ Fully quit the existing app, including its tray/menu-bar process, before install
 
 See `releases.json` for machine-readable platform status and checksums. Older releases remain available for rollback.
 
-This archive does not automatically change installed-client updater feeds or website download links. Those remain separate rollout contracts.
+Current releases use the reviewed automatic delivery workflow described above. Historical release notes may describe older manual rollout contracts; they do not override the current catalog and verified channel pointer.
