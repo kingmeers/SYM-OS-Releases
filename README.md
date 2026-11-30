@@ -40,9 +40,11 @@ The workflow uses a read-only publisher deploy key and bucket-scoped R2 credenti
 
 ## Preview releases
 
-Current Linux and Windows preview: [beta.37](https://github.com/kingmeers/SYM-OS-Releases/releases/tag/v0.5.0-beta.37). It adds cloud-requested plugin settings and enforced human approval for Outlook sends. Existing Mac downloads remain on signed/notarized beta.36; beta.37 Mac signing and qualification are deferred.
+Current desktop preview: [beta.74](https://github.com/kingmeers/SYM-OS-Releases/releases/tag/v0.5.0-beta.74), for Windows x64, Linux x64 (Debian and AppImage), Intel Mac and Apple Silicon. It includes the Approvals-first interface and administrator-helper packaging; AI chat remains hidden. The committed catalog selects beta.74, while automatic feed availability is established by the publisher's verification and atomic promotion.
 
-Windows packaged runtime, Linux AppImage and extracted Debian payload each passed native startup, secure storage, local documentation and50fixture UI screens. Windows is unsigned. Fresh installer/upgrade cycles and live approval-to-mailbox sending were not repeated. See [beta.37 verification](https://downloads.sym.so/releases/0.5.0-beta.37/RELEASE-VERIFICATION.md) and [checksums](https://downloads.sym.so/releases/0.5.0-beta.37/SHA256SUMS-FIRST-PARTY.txt).
+All five installed package targets passed native startup, secure storage and 50 UI fixture states. Both Mac app/DMG pairs are Developer ID signed, notarized and stapled. Windows remains unsigned preview software. All 23 GitHub release assets were independently downloaded and hash-verified. See the [verification report](https://github.com/kingmeers/SYM-OS-Releases/releases/download/v0.5.0-beta.74/RELEASE-VERIFICATION.md) and [checksums](https://github.com/kingmeers/SYM-OS-Releases/releases/download/v0.5.0-beta.74/SHA256SUMS-FIRST-PARTY.txt).
+
+Intel's disconnected Chrome profiles and stale profile-opening failure remain tracked limitations. This package release does not establish mobile push acceptance, customer mailbox workflow acceptance or completion of every 16.1 task.
 
 [v0.5.0-beta.34](https://github.com/kingmeers/SYM-OS-Releases/releases/tag/v0.5.0-beta.34) adds task-linked handoffs and guarded chat-title updates through the Sym Collaboration API. That release included Linux x64 (AppImage and Debian), Windows x64 (unsigned), and signed, notarized installers for Intel and Apple Silicon Macs.
 
