@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.72",
+    "preview": "0.5.0-beta.74",
     "stable": null,
-    "windows_preview": "0.5.0-beta.73"
+    "windows_preview": "0.5.0-beta.74"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.74",
+      "tag": "v0.5.0-beta.74",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.74/RELEASE-VERIFICATION.md",
+      "source_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.74-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.74/Sym-0.5.0-beta.74-linux-amd64.deb",
+          "sha256": "99277761f03005237c1d679d964f09ef565c84628989016448d60d3965fcf0e9",
+          "size_bytes": 158603064,
+          "source_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "runtime_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.74-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.74/Sym-0.5.0-beta.74-macos-x64.dmg",
+          "sha256": "613818fb282dff36809b46bc074d9fdcd1afa70d4a8ee04b85ce8bc0969ed3c4",
+          "size_bytes": 223734724,
+          "source_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "runtime_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.74-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.74/Sym-0.5.0-beta.74-linux-x86_64.AppImage",
+          "sha256": "29606f15380517eafdb99fca5b9208f82e5e5d2565b4bf51f3705a15b6b435b4",
+          "size_bytes": 199272327,
+          "source_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "runtime_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.74-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.74/Sym-0.5.0-beta.74-macos-arm64.dmg",
+          "sha256": "22ba9bf2828c833ce8887abcf64ab98789a6e33b0327b3e82a05d1b292638626",
+          "size_bytes": 226873910,
+          "source_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "runtime_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.74-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.74/Sym-Setup-0.5.0-beta.74-windows-x64.exe",
+          "sha256": "cdde0cd8ac6fd48dd36a8c1e7a70eebced35aba16abcb3d8050a9bbd05773dd8",
+          "size_bytes": 269139065,
+          "source_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "runtime_commit": "836cd2c306d3ff8d602f4642685c16a0d6612d35",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Approvals-first UI and administrator helper packaging; five installed package UI suites passed 50 states. Linux PTY runtime qualified. Windows unsigned preview; both Macs signed and notarized. Intel disconnected Chrome profiles remain a limitation. No new customer mail sends; mobile acceptance and remaining 16.1 tasks are separate."
+    },
     {
       "version": "0.5.0-beta.73",
       "tag": "v0.5.0-beta.73",
