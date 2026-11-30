@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.0-beta.73",
+  "source_commit": "fdd32aed304bc84f53d0429f80a8d2ba54e8a5d5",
+  "merge_commit": "e8cdfe4f36ec9b74daa677ff77b50c66ace0a9ad",
+  "artifact": "Sym-Setup-0.5.0-beta.73-windows-x64.exe",
+  "sha256": "933d53da89510a0826fd68125b14a4097866303c0317eccb604954c07d5513c1",
+  "bytes": 254819777,
+  "nativeAcceptance": {
+    "packagedStartup": true,
+    "secureStorage": true,
+    "localService": true,
+    "fixtureScreens": 50,
+    "installedFixtureScreens": 50,
+    "installerExitCode": 0,
+    "realAccountManagementRegistered": true,
+    "deadPortAndBlankOwnershipRecovery": true,
+    "restartPassed": true,
+    "realSends": 0
+  },
+  "sourceTests": {
+    "isolated": 58,
+    "windows": 58,
+    "required_ci_run": 46324947550,
+    "required_ci_platforms": [
+      "linux-x64",
+      "windows-x64",
+      "macos-x64"
+    ]
+  },
+  "limitations": [
+    "Windows unsigned preview",
+    "Customer acceptance remains separate",
+    "Mac and Linux retain beta.72; beta.73 is Windows-only"
+  ],
+  "nativeReuse": "Beta72 native sources verified unchanged before reusing helpers; packaged network provenance verified"
+}
