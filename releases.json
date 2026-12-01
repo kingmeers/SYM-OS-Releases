@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.75",
+    "preview": "0.5.0-beta.76",
     "stable": null,
-    "windows_preview": "0.5.0-beta.75"
+    "windows_preview": "0.5.0-beta.76"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.76",
+      "tag": "v0.5.0-beta.76",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.76/RELEASE-VERIFICATION.md",
+      "source_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.76-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.76/Sym-0.5.0-beta.76-linux-amd64.deb",
+          "sha256": "3226295d33f0bddddbb760b66c73bb921a58b7bb4aa75de9eae8b8fddfd30be9",
+          "size_bytes": 158605520,
+          "source_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "runtime_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.76-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.76/Sym-0.5.0-beta.76-linux-x86_64.AppImage",
+          "sha256": "de6619677e7aaedf059d18746fbc01dd9255392de9e08f6f4bfa2b3d6dbeb52e",
+          "size_bytes": 199272257,
+          "source_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "runtime_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.76-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.76/Sym-0.5.0-beta.76-macos-arm64.dmg",
+          "sha256": "8017231f8938e0cf4df81e86c27b4e032e90cc3ec3ff979351cd79aa01f99b49",
+          "size_bytes": 215106995,
+          "source_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "runtime_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.76-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.76/Sym-0.5.0-beta.76-macos-x64.dmg",
+          "sha256": "db8c089f8891ab49276ff97ac4d8ad5d8aeb8ef5e085b38fcd7a383408a7126a",
+          "size_bytes": 224350892,
+          "source_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "runtime_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.76-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.76/Sym-Setup-0.5.0-beta.76-windows-x64.exe",
+          "sha256": "30342edec2a34de0e417f288c509382d5813f23951dfd7db4a46995448642861",
+          "size_bytes": 269140928,
+          "source_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "runtime_commit": "3714255a496978ae8769cee95e7ef734ecdfd997",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Clarifies administrator enrollment and exact-device service verification without enabling God mode automatically; fixes imported-app lifecycle metadata and confirmed pre-dispatch rejection receipts. Five installed UI suites passed; own-account live checks passed on all four machines. Both Macs signed/notarized; Windows unsigned preview. Recording-health, full feature registry and other open16.1 work are separate."
+    },
     {
       "version": "0.5.0-beta.75",
       "tag": "v0.5.0-beta.75",
