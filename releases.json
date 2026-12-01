@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.74",
+    "preview": "0.5.0-beta.75",
     "stable": null,
-    "windows_preview": "0.5.0-beta.74"
+    "windows_preview": "0.5.0-beta.75"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.75",
+      "tag": "v0.5.0-beta.75",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.75/RELEASE-VERIFICATION.md",
+      "source_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.75-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.75/Sym-0.5.0-beta.75-linux-amd64.deb",
+          "sha256": "8ebf8ee8630c0b193294121d8bf5a107d832053710232d12858608d8c60915a1",
+          "size_bytes": 158603076,
+          "source_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "runtime_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.75-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.75/Sym-0.5.0-beta.75-linux-x86_64.AppImage",
+          "sha256": "652e07b9444cdd7f933213a254cf315ff1e2c8a09f1925a3961e624b52c0254a",
+          "size_bytes": 199272206,
+          "source_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "runtime_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.75-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.75/Sym-0.5.0-beta.75-macos-arm64.dmg",
+          "sha256": "feacf8097536b9ed94fdc47877635eaeec94af0e5530c755dbea965fca3137c5",
+          "size_bytes": 217160782,
+          "source_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "runtime_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.75-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.75/Sym-0.5.0-beta.75-macos-x64.dmg",
+          "sha256": "3dd5147a6b5049adadd3f7467420156a7dccb66fd196798542db74bd583d1ea2",
+          "size_bytes": 219200697,
+          "source_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "runtime_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.75-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.75/Sym-Setup-0.5.0-beta.75-windows-x64.exe",
+          "sha256": "ba8e70ce07af46cc9e6d6e92a9e74788bec7cd2275fdaebe7edd8b87c16008a6",
+          "size_bytes": 269139460,
+          "source_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "runtime_commit": "108e3d3b7b0db8140565f0caa72889ff6d4bad1d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Fix managed-plugin auto-install blocked by its own poll and report native pre-dispatch rejection accurately. Five installed UI suites passed 50 states; native plugin tests and private production canary rollout passed on all four machines. Windows unsigned preview; both Macs signed and notarized. No customer mail sent; mobile acceptance and other 16.1 tasks remain separate."
+    },
     {
       "version": "0.5.0-beta.74",
       "tag": "v0.5.0-beta.74",
