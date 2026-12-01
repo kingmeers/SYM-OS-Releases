@@ -74,6 +74,10 @@ jobs:
           node-version: '22'
           cache: npm
           cache-dependency-path: publisher/package-lock.json
+      - name: Validate selected preview aliases before transferring installers
+        if: ${{ !inputs.plugin_version && !inputs.publish_only_version && !inputs.diagnose_alias && !inputs.diagnose_expected_sha256 }}
+        working-directory: archive
+        run: node scripts/check-selected-aliases.mjs
       - name: Verify publisher from clean dependencies
         working-directory: publisher
         run: npm ci --ignore-scripts && node scripts/bundle-serving.js --check && npm test
