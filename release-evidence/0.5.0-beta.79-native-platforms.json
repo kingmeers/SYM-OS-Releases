@@ -1,0 +1,184 @@
+{
+  "version": "0.5.0-beta.79",
+  "runtime_source": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+  "ci_source": "4db7e89b39c3f62fed9ea055e06521bee337534d",
+  "ci_run": 46720745664,
+  "ci_platforms_passed": [
+    "linux",
+    "windows",
+    "macos-intel"
+  ],
+  "installed_ui_acceptance": {
+    "linux-installed": {
+      "nativeStartup": true,
+      "platform": "linux",
+      "arch": "x64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": {
+        "wmClass": "WM_CLASS(STRING) = \"symposium-bridge\", \"symposium-bridge\"",
+        "icon": true,
+        "launcher": true
+      }
+    },
+    "appimage": {
+      "nativeStartup": true,
+      "platform": "linux",
+      "arch": "x64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": {
+        "wmClass": "WM_CLASS(STRING) = \"symposium-bridge\", \"symposium-bridge\"",
+        "icon": true,
+        "launcher": true
+      }
+    },
+    "windows": {
+      "nativeStartup": true,
+      "platform": "win32",
+      "arch": "x64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": null
+    },
+    "intel": {
+      "nativeStartup": true,
+      "platform": "darwin",
+      "arch": "x64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": null
+    },
+    "silicon": {
+      "nativeStartup": true,
+      "platform": "darwin",
+      "arch": "arm64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": null
+    }
+  },
+  "mac_notarization": {
+    "arm64": {
+      "version": "0.5.0-beta.79",
+      "source": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+      "arch": "arm64",
+      "unsigned_sha256": "cbb8a728c974958385b164f75dda1a86ae18081d7740fba986318ffe36656648",
+      "published": false,
+      "installedAcceptance": false,
+      "app": {
+        "sha256": "818537493e2585406d9c770a626983ebbf473a51e3dee8f1612b8aa118b9af87",
+        "submission_started": true,
+        "id": "b6be6eb1-efbc-4cfe-be12-b5c2eb4aa5cf",
+        "status": "Accepted"
+      },
+      "dmg": {
+        "sha256": "a605d0e3386ed5204cd70043075c82ca69da7548a9eb905a69efc379bb715393",
+        "submission_started": true,
+        "id": "575b2286-6362-46f3-835c-638425c1418b",
+        "status": "Accepted"
+      },
+      "artifacts": [
+        {
+          "name": "Sym-0.5.0-beta.79-macos-arm64.zip",
+          "bytes": 177703553,
+          "sha256": "c9b29376098e69f9f217c530b26d19ba5a9f6534ea35fbb183e22d53fb70b87c"
+        },
+        {
+          "name": "Sym-0.5.0-beta.79-macos-arm64.dmg",
+          "bytes": 216970218,
+          "sha256": "b854373399e76dcd3c98fbac9695f883cd652a2855a16a460432a04fd04b3557"
+        }
+      ],
+      "trustVerified": true
+    },
+    "x64": {
+      "version": "0.5.0-beta.79",
+      "source": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+      "arch": "x64",
+      "unsigned_sha256": "6883b08abdedb812af6e561589875555d91563ffe116ddf67ec45df383a42626",
+      "published": false,
+      "installedAcceptance": false,
+      "app": {
+        "sha256": "bcac73c8290050785504a321af0f6282c086a14cab72fe6e0f2e4c6f7156500a",
+        "submission_started": true,
+        "id": "54a92b6b-c593-473f-9a55-f45b20d68432",
+        "status": "Accepted"
+      },
+      "dmg": {
+        "sha256": "14ad5823b683aa8e665b6f0484fe91861bce65e99350628f432da84597f51527",
+        "submission_started": true,
+        "id": "b5209950-deb9-4c24-b036-780e22c35afa",
+        "status": "Accepted"
+      },
+      "artifacts": [
+        {
+          "name": "Sym-0.5.0-beta.79-macos-x64.zip",
+          "bytes": 183931526,
+          "sha256": "61c6aa2b5500cfe03717fcfd207b0c7ee82e835214f3692492bded2c9dfc14df"
+        },
+        {
+          "name": "Sym-0.5.0-beta.79-macos-x64.dmg",
+          "bytes": 221711676,
+          "sha256": "f2455e7f4ebd41dce2f702b8d1f35538fed04d4dbfaec3ab441dd6f58668a1f0"
+        }
+      ],
+      "trustVerified": true
+    }
+  },
+  "native_arm64_pty": {
+    "signature": "verified",
+    "runtime": "passed"
+  },
+  "liveAccountReadback": {
+    "linux": true,
+    "windows": true,
+    "macosIntel": true,
+    "macosSilicon": true,
+    "customerAcceptance": false,
+    "note": "Own-account installed checks: beta79 ready, signed in, browser access and extension connected on all four machines."
+  },
+  "schemaVersion": 1,
+  "artifacts": [
+    {
+      "filename": "Sym-0.5.0-beta.79-macos-arm64.zip",
+      "sha256": "c9b29376098e69f9f217c530b26d19ba5a9f6534ea35fbb183e22d53fb70b87c",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict verification; Apple notarytool Accepted; stapler validate; spctl assess; hdiutil verify for DMG",
+      "appNotarizationId": "b6be6eb1-efbc-4cfe-be12-b5c2eb4aa5cf",
+      "dmgNotarizationId": "575b2286-6362-46f3-835c-638425c1418b"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.79-macos-arm64.dmg",
+      "sha256": "b854373399e76dcd3c98fbac9695f883cd652a2855a16a460432a04fd04b3557",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict verification; Apple notarytool Accepted; stapler validate; spctl assess; hdiutil verify for DMG",
+      "appNotarizationId": "b6be6eb1-efbc-4cfe-be12-b5c2eb4aa5cf",
+      "dmgNotarizationId": "575b2286-6362-46f3-835c-638425c1418b"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.79-macos-x64.zip",
+      "sha256": "61c6aa2b5500cfe03717fcfd207b0c7ee82e835214f3692492bded2c9dfc14df",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict verification; Apple notarytool Accepted; stapler validate; spctl assess; hdiutil verify for DMG",
+      "appNotarizationId": "54a92b6b-c593-473f-9a55-f45b20d68432",
+      "dmgNotarizationId": "b5209950-deb9-4c24-b036-780e22c35afa"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.79-macos-x64.dmg",
+      "sha256": "f2455e7f4ebd41dce2f702b8d1f35538fed04d4dbfaec3ab441dd6f58668a1f0",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict verification; Apple notarytool Accepted; stapler validate; spctl assess; hdiutil verify for DMG",
+      "appNotarizationId": "54a92b6b-c593-473f-9a55-f45b20d68432",
+      "dmgNotarizationId": "b5209950-deb9-4c24-b036-780e22c35afa"
+    }
+  ]
+}
