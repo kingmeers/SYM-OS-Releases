@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.76",
+    "preview": "0.5.0-beta.78",
     "stable": null,
-    "windows_preview": "0.5.0-beta.76"
+    "windows_preview": "0.5.0-beta.78"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.78",
+      "tag": "v0.5.0-beta.78",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.78/RELEASE-VERIFICATION.md",
+      "source_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.78-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.78/Sym-0.5.0-beta.78-linux-amd64.deb",
+          "sha256": "aeb6c7e3395b967ec8703d92d5d6862137289f861fa4dd7c598d735fed714449",
+          "size_bytes": 158606260,
+          "source_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "runtime_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.78-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.78/Sym-0.5.0-beta.78-linux-x86_64.AppImage",
+          "sha256": "57657b0b74db23e4c69c75f9eee2ff35544a3d36b66af9da6570cdfe2217a7ee",
+          "size_bytes": 199272257,
+          "source_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "runtime_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.78-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.78/Sym-0.5.0-beta.78-macos-arm64.dmg",
+          "sha256": "9ea1599dfda2e4fb02a059f21bbf8794ca2632da375d41258f9d89b54b712b82",
+          "size_bytes": 216399110,
+          "source_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "runtime_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.78-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.78/Sym-0.5.0-beta.78-macos-x64.dmg",
+          "sha256": "947f3c5fa5ee56c680014ee597e7ef90dd8093dcd30820f42a6dfb7f3e05a932",
+          "size_bytes": 219739483,
+          "source_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "runtime_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.78-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.78/Sym-Setup-0.5.0-beta.78-windows-x64.exe",
+          "sha256": "ce80850ce6e1bb1610daaafa0eea319d2ae506be21ecbfe5570585f6541e9535",
+          "size_bytes": 269142023,
+          "source_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "runtime_commit": "dd4a48fc4237e74146b52e5f59c1f6c397093da0",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Fixes recording-health IPC and improves archive persistence and shortcut registration feedback; new non-Mac default Control+Alt+Shift+Space preserves explicitly saved shortcuts. All five installed package UI suites passed50 states and own-account live checks passed on all four machines. Macs signed/notarized; Windows unsigned preview. Recording reads now expose actual empty archives and extension/capture failures; compatible extension rollout and failed-start recovery remain open. Other open16.1 scope remains separate."
+    },
     {
       "version": "0.5.0-beta.77",
       "tag": "v0.5.0-beta.77",
