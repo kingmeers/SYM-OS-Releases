@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.80",
+    "preview": "0.5.0-beta.81",
     "stable": null,
-    "windows_preview": "0.5.0-beta.80"
+    "windows_preview": "0.5.0-beta.81"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.81",
+      "tag": "v0.5.0-beta.81",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.81/RELEASE-VERIFICATION.md",
+      "source_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.81-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.81/Sym-0.5.0-beta.81-linux-amd64.deb",
+          "sha256": "bdc231c1775ebbeb17d301d7340006353fe928972de70c9175b2e66dc99e57a2",
+          "size_bytes": 158606500,
+          "source_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "runtime_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.81-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.81/Sym-0.5.0-beta.81-linux-x86_64.AppImage",
+          "sha256": "30cdbe7227795e0d87b849301047d29d8bea0532cfebefc024e77a6ee0412ed0",
+          "size_bytes": 199276347,
+          "source_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "runtime_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.81-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.81/Sym-0.5.0-beta.81-macos-arm64.dmg",
+          "sha256": "5592812ef976d77bc889d3dab46f73085a1346500e6d84eec6358adf4018ec74",
+          "size_bytes": 213839550,
+          "source_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "runtime_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.81-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.81/Sym-0.5.0-beta.81-macos-x64.dmg",
+          "sha256": "0bc6b3bc39dc712bd8f6ffb92e1e5e4364c6018dea5bfcb0b1fb739af346a8ea",
+          "size_bytes": 225210241,
+          "source_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "runtime_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.81-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.81/Sym-Setup-0.5.0-beta.81-windows-x64.exe",
+          "sha256": "25646c07a4be9d675c2f1b7fc66f8254b80959134c3ae07503926dca9e7967e0",
+          "size_bytes": 269142546,
+          "source_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "runtime_commit": "1d2f935bde5e7e9ea97420b1c6599d77a660549e",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Fix quick-window shortcut configuration during startup. Five package UI suites passed50 states; four installed quick-window harnesses passed registration, sandbox/display placement, Escape and blur. Startup guard exercised on Windows and both Macs. All four hosts report beta.81 ready through Doghouse. Macs signed/notarized and native ARM PTY passed; Windows unsigned preview. Physical global key activation and other open 16.1 tasks are not claimed complete."
+    },
     {
       "version": "0.5.0-beta.80",
       "tag": "v0.5.0-beta.80",
