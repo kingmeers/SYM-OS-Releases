@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.79",
+    "preview": "0.5.0-beta.80",
     "stable": null,
-    "windows_preview": "0.5.0-beta.79"
+    "windows_preview": "0.5.0-beta.80"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.80",
+      "tag": "v0.5.0-beta.80",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.80/RELEASE-VERIFICATION.md",
+      "source_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.80-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.80/Sym-0.5.0-beta.80-linux-amd64.deb",
+          "sha256": "4c9c1febfcb5b7ad582c70d394966143fa984411795fdc2d4dedde78b3138e6b",
+          "size_bytes": 158606984,
+          "source_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "runtime_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.80-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.80/Sym-0.5.0-beta.80-linux-x86_64.AppImage",
+          "sha256": "2a19e5d487f03a42fa89f7105766e031da8b0dba6b97838727a96de1eee3695a",
+          "size_bytes": 199272272,
+          "source_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "runtime_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.80-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.80/Sym-0.5.0-beta.80-macos-arm64.dmg",
+          "sha256": "fb27a38b7825f47dcd7db355784a802aba6d2e54099404b9d1b31acef44a8a95",
+          "size_bytes": 215112208,
+          "source_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "runtime_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.80-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.80/Sym-0.5.0-beta.80-macos-x64.dmg",
+          "sha256": "de4fb6606f92ccd49c0cda24984ca9f86254e01c1060b7aa8290b978af81bb4f",
+          "size_bytes": 221642543,
+          "source_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "runtime_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.80-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.80/Sym-Setup-0.5.0-beta.80-windows-x64.exe",
+          "sha256": "08340ebd51920d204d07f299c97872a6305b3e87db213a84993aedef0f585231",
+          "size_bytes": 269142574,
+          "source_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "runtime_commit": "06d45ad083649c76dcfbb58d6c841c3c76ca09f4",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Approval queue reads and live refresh run independently of history, messages and presence. Five installed package UI suites passed 50 states; four authenticated installed hosts report beta.80 ready. Real approval badge create/cancel passed on Linux and Windows; measured 5.8\u20138.3s create latency remains tracked. Macs signed/notarized; native ARM PTY passed; Windows unsigned preview. Desktop notification navigation and other open 16.1 tasks are not claimed complete."
+    },
     {
       "version": "0.5.0-beta.79",
       "tag": "v0.5.0-beta.79",
