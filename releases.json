@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.78",
+    "preview": "0.5.0-beta.79",
     "stable": null,
-    "windows_preview": "0.5.0-beta.78"
+    "windows_preview": "0.5.0-beta.79"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.79",
+      "tag": "v0.5.0-beta.79",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.79/RELEASE-VERIFICATION.md",
+      "source_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.79-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.79/Sym-0.5.0-beta.79-linux-amd64.deb",
+          "sha256": "cf72bc679dd237f13b8f27d742a9aaaf9e46c0efa2f90b9c81a7bea5ac738753",
+          "size_bytes": 158606680,
+          "source_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "runtime_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.79-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.79/Sym-0.5.0-beta.79-linux-x86_64.AppImage",
+          "sha256": "af0c97b93fbb6ce7e632126ed80badf9094fc7b1c0a405bb63da6f5073fb2d02",
+          "size_bytes": 199272180,
+          "source_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "runtime_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.79-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.79/Sym-0.5.0-beta.79-macos-arm64.dmg",
+          "sha256": "b854373399e76dcd3c98fbac9695f883cd652a2855a16a460432a04fd04b3557",
+          "size_bytes": 216970218,
+          "source_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "runtime_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.79-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.79/Sym-0.5.0-beta.79-macos-x64.dmg",
+          "sha256": "f2455e7f4ebd41dce2f702b8d1f35538fed04d4dbfaec3ab441dd6f58668a1f0",
+          "size_bytes": 221711676,
+          "source_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "runtime_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.79-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.79/Sym-Setup-0.5.0-beta.79-windows-x64.exe",
+          "sha256": "0d9c565ac01d11f28e2fb60cc00a91c6274536082cd9bc068e43d31b5c63dd00",
+          "size_bytes": 269142267,
+          "source_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "runtime_commit": "3d6637e35f09a2d399379b5f3d45ec4b7a979a9f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Releases recording reservations after failed starts and classifies Linux password-confirmation errors accurately. All five installed package UI suites passed 50 states; own-account live checks and private Chrome plugin lifecycle checks passed on all four machines. Macs signed/notarized; Windows unsigned preview. Compatible extension rollout and other open16.1 scope remain separate. Runtime3d6637e and CI4db7e89 differ only in the excluded crash-test fixture."
+    },
     {
       "version": "0.5.0-beta.78",
       "tag": "v0.5.0-beta.78",
