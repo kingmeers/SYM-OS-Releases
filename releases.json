@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.84",
+    "preview": "0.5.0-beta.85",
     "stable": null,
-    "windows_preview": "0.5.0-beta.84"
+    "windows_preview": "0.5.0-beta.85"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.85",
+      "tag": "v0.5.0-beta.85",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.85/RELEASE-VERIFICATION.md",
+      "source_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.85-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.85/Sym-0.5.0-beta.85-linux-amd64.deb",
+          "sha256": "ffe314905180cc23c446b3ed46a2847f133c6f16bf19e3fc3394455d2f1031dc",
+          "size_bytes": 158618744,
+          "source_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "runtime_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.85-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.85/Sym-0.5.0-beta.85-linux-x86_64.AppImage",
+          "sha256": "85d8460f91dd2073264840c363f2eb12116c93690581a0923dbd996227c88643",
+          "size_bytes": 199292829,
+          "source_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "runtime_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.85-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.85/Sym-0.5.0-beta.85-macos-arm64.dmg",
+          "sha256": "8f83d4be3b0006117617892fc5a16119cd23b6d8fe50a6814ce52d5ac4d243f8",
+          "size_bytes": 213998076,
+          "source_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "runtime_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.85-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.85/Sym-0.5.0-beta.85-macos-x64.dmg",
+          "sha256": "7792b97139e9866909081b72e9d510605c2d474c0c82add557d0d524d0e53ace",
+          "size_bytes": 220966380,
+          "source_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "runtime_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.85-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.85/Sym-Setup-0.5.0-beta.85-windows-x64.exe",
+          "sha256": "f27b4a78340bba6cccf3876af913e62331b4560dde0b4d03c02b151f17b295ad",
+          "size_bytes": 269154664,
+          "source_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "runtime_commit": "24e8887c7ce1b56ca9aeba37ea3ab65d811b9a9d",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Companion resource controls, version pin enforcement and administrator request-budget fixes. Current installed UI, readiness and signed Mac receipts verified. Apple Silicon Quick focus/blur repeat remains incomplete on locked desktop; unchanged module evidence is retained separately. Windows unsigned preview; customer acceptance and public-feed verification remain separate."
+    },
     {
       "version": "0.5.0-beta.84",
       "tag": "v0.5.0-beta.84",
