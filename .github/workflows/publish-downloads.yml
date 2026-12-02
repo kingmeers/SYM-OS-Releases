@@ -60,7 +60,12 @@ jobs:
           ref: ${{ github.event_name == 'push' && github.sha || 'main' }}
           path: archive
           persist-credentials: false
+      - name: Select relevant release event
+        id: release_event
+        working-directory: archive
+        run: python3 scripts/check-release-event.py
       - name: Checkout reviewed private publisher using read-only deploy key
+        if: ${{ steps.release_event.outputs.publish == 'true' }}
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: Doghouse-Labs-inc/sym-ai-downloads-proxy
@@ -70,19 +75,21 @@ jobs:
           ssh-key: ${{ secrets.PUBLISHER_DEPLOY_KEY }}
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        if: ${{ steps.release_event.outputs.publish == 'true' }}
         with:
           node-version: '22'
           cache: npm
           cache-dependency-path: publisher/package-lock.json
       - name: Validate selected preview aliases before transferring installers
-        if: ${{ !inputs.plugin_version && !inputs.publish_only_version && !inputs.diagnose_alias && !inputs.diagnose_expected_sha256 }}
+        if: ${{ steps.release_event.outputs.publish == 'true' && !inputs.plugin_version && !inputs.publish_only_version && !inputs.diagnose_alias && !inputs.diagnose_expected_sha256 }}
         working-directory: archive
         run: node scripts/check-selected-aliases.mjs
       - name: Verify publisher from clean dependencies
+        if: ${{ steps.release_event.outputs.publish == 'true' }}
         working-directory: publisher
         run: npm ci --ignore-scripts && node scripts/bundle-serving.js --check && npm test
       - name: Diagnose one frozen public alias (read only)
-        if: ${{ inputs.diagnose_alias || inputs.diagnose_expected_sha256 }}
+        if: ${{ steps.release_event.outputs.publish == 'true' && (inputs.diagnose_alias || inputs.diagnose_expected_sha256) }}
         working-directory: archive
         env:
           DIAGNOSTIC_ALIAS: ${{ inputs.diagnose_alias }}
@@ -90,7 +97,7 @@ jobs:
           DIAGNOSTIC_CONFLICT: ${{ inputs.publish_only_version || inputs.plugin_version || inputs.recover_version || inputs.recover_expected_sha256 }}
         run: node scripts/diagnose-public-alias.mjs
       - name: Publish approved inventory and atomically promote preview
-        if: ${{ !inputs.diagnose_alias && !inputs.diagnose_expected_sha256 }}
+        if: ${{ steps.release_event.outputs.publish == 'true' && !inputs.diagnose_alias && !inputs.diagnose_expected_sha256 }}
         working-directory: archive
         env:
           GH_SOURCE_TOKEN: ${{ github.token }}
@@ -149,7 +156,7 @@ jobs:
           fi
           node ../publisher/scripts/sync-approved.js
       - name: Keep sanitized operation receipts
-        if: always()
+        if: ${{ always() && steps.release_event.outputs.publish == 'true' }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: downloads-publication-${{ github.run_id }}
