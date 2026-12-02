@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.0-beta.83",
+  "runtime_source": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+  "source_merge": "1a826034ec050c1c12637e98fb5573f189c02d60",
+  "source_pr": 176,
+  "ci_run": 46835113046,
+  "ci_source": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+  "ci_jobs": [
+    {
+      "name": "policy (macos-15-intel)",
+      "conclusion": "success"
+    },
+    {
+      "name": "policy (windows-latest)",
+      "conclusion": "success"
+    },
+    {
+      "name": "policy (ubuntu-latest)",
+      "conclusion": "success"
+    }
+  ],
+  "installed_ui_acceptance": {
+    "linux": {
+      "nativeStartup": true,
+      "platform": "linux",
+      "arch": "x64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": {
+        "wmClass": "WM_CLASS(STRING) = \"symposium-bridge\", \"symposium-bridge\"",
+        "icon": true,
+        "launcher": true
+      },
+      "receiptSha256": "1ad2fc7d6a891d44c2a03da32cf80fc2d6e016d9539772f7eb29568a5e8b6b75"
+    },
+    "appimage": {
+      "nativeStartup": true,
+      "platform": "linux",
+      "arch": "x64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": {
+        "wmClass": "WM_CLASS(STRING) = \"symposium-bridge\", \"symposium-bridge\"",
+        "icon": true,
+        "launcher": true
+      },
+      "receiptSha256": "cb382a5c7255e7fb21ee6a7886ad6032d63975e921e5e50d6aba9cb3b833245e"
+    },
+    "windows": {
+      "nativeStartup": true,
+      "platform": "win32",
+      "arch": "x64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": null,
+      "receiptSha256": "49c5335260addfa9352849207272eef47629d05bcc85c67cba3aa6a05ab933c0"
+    },
+    "intel": {
+      "nativeStartup": true,
+      "platform": "darwin",
+      "arch": "x64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": null,
+      "receiptSha256": "e341bf6faad544001c41a24288236b9f46bb99225ccec952e90ece229ed6edf9"
+    },
+    "silicon": {
+      "nativeStartup": true,
+      "platform": "darwin",
+      "arch": "arm64",
+      "packaged": true,
+      "fixtureScreens": 50,
+      "linux": null,
+      "receiptSha256": "ce57fd227e8f2981e5ff972e10316375293587ce73dcc4f659c6a6c210e9ab42"
+    }
+  },
+  "installed_quick_window": {
+    "linux": {
+      "platform": "linux",
+      "arch": "x64",
+      "checks": [
+        "sandbox and active-display placement",
+        "Escape hides",
+        "blur hides"
+      ],
+      "stage": "complete",
+      "version": "0.5.0-beta.83",
+      "startup": {
+        "booting": true,
+        "error": "",
+        "localServiceError": false
+      },
+      "startupRejections": 1,
+      "registration": {
+        "shortcut": "Control+Alt+Shift+F11",
+        "registered": true,
+        "error": null
+      },
+      "ok": true,
+      "nativeShortcut": "not_run"
+    },
+    "windows": {
+      "platform": "win32",
+      "arch": "x64",
+      "checks": [
+        "sandbox and active-display placement",
+        "Escape hides",
+        "blur hides"
+      ],
+      "stage": "complete",
+      "version": "0.5.0-beta.83",
+      "startup": {
+        "booting": true,
+        "error": "",
+        "localServiceError": false
+      },
+      "startupRejections": 11,
+      "registration": {
+        "shortcut": "Control+Alt+Shift+F11",
+        "registered": true,
+        "error": null
+      },
+      "ok": true,
+      "nativeShortcut": "not_run"
+    },
+    "intel": {
+      "platform": "darwin",
+      "arch": "x64",
+      "checks": [
+        "sandbox and active-display placement",
+        "Escape hides",
+        "blur hides"
+      ],
+      "stage": "complete",
+      "version": "0.5.0-beta.83",
+      "startup": {
+        "booting": true,
+        "error": "",
+        "localServiceError": false
+      },
+      "startupRejections": 1,
+      "registration": {
+        "shortcut": "Control+Alt+Shift+F11",
+        "registered": true,
+        "error": null
+      },
+      "ok": true,
+      "nativeShortcut": "not_run"
+    },
+    "silicon": {
+      "platform": "darwin",
+      "arch": "arm64",
+      "checks": [
+        "sandbox and active-display placement",
+        "Escape hides",
+        "blur hides"
+      ],
+      "stage": "complete",
+      "version": "0.5.0-beta.83",
+      "startup": {
+        "booting": true,
+        "error": "",
+        "localServiceError": false
+      },
+      "startupRejections": 1,
+      "registration": {
+        "shortcut": "Control+Alt+Shift+F11",
+        "registered": true,
+        "error": null
+      },
+      "ok": true,
+      "nativeShortcut": "not_run"
+    }
+  },
+  "mac_notarization": {
+    "x64": {
+      "version": "0.5.0-beta.83",
+      "source": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+      "arch": "x64",
+      "unsigned_sha256": "1d4b6617d66bf9379b1706d28658c752baec006fad33f05c78b49292eaac5f7e",
+      "published": false,
+      "installedAcceptance": false,
+      "app": {
+        "sha256": "b4ea2ff3f0ab6529048e9e41fb0b56ff011fb8bf246e0edd1e5e5386037cb670",
+        "submission_started": true,
+        "id": "a65ae21f-e7b9-4f6c-83af-6b1eed0dd487",
+        "status": "Accepted"
+      },
+      "dmg": {
+        "sha256": "d8401a2cb2d3ee0f9d7e2b6f9b3a4d10662c065f768b9b6bc46af74a99108540",
+        "submission_started": true,
+        "id": "1dee0766-41af-4be1-92bc-4a8634d1ceb7",
+        "status": "Accepted"
+      },
+      "artifacts": [
+        {
+          "name": "Sym-0.5.0-beta.83-macos-x64.zip",
+          "bytes": 183934968,
+          "sha256": "e32a0f572e3e96a362473aeb18526f3738c6bc23bf536ff8b5550efbe1436a56"
+        },
+        {
+          "name": "Sym-0.5.0-beta.83-macos-x64.dmg",
+          "bytes": 222456921,
+          "sha256": "00ffde10dbc49a5b10075e0b8a5063cb626b872fb90f47f9086d344cc12c793d"
+        }
+      ],
+      "trustVerified": true
+    },
+    "arm64": {
+      "version": "0.5.0-beta.83",
+      "source": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+      "arch": "arm64",
+      "unsigned_sha256": "765f520dacb39681b5371eb4f71c7fed2d6a69a88541351d9a77f9cc74325eeb",
+      "published": false,
+      "installedAcceptance": false,
+      "app": {
+        "sha256": "36ad6e71edeb48d46acc738571c05910573040fe541a0b73bc92d1d637116a20",
+        "submission_started": true,
+        "id": "3dfd11e4-4044-49ef-a891-c40f47a5dc95",
+        "status": "Accepted"
+      },
+      "dmg": {
+        "sha256": "262e8a256870be4eaa4c336e27166b53bb5a15eacca7add5e9957a537afedb87",
+        "submission_started": true,
+        "id": "932de689-8412-4acb-8bb4-f7c30793facc",
+        "status": "Accepted"
+      },
+      "artifacts": [
+        {
+          "name": "Sym-0.5.0-beta.83-macos-arm64.zip",
+          "bytes": 177706945,
+          "sha256": "738a703d09812e2cf6b209edd331332d015370be184dec913112881291d2d3c5"
+        },
+        {
+          "name": "Sym-0.5.0-beta.83-macos-arm64.dmg",
+          "bytes": 214228587,
+          "sha256": "3f0607268119dc76511a24e29a2dc901522a34a237c1f3b5d4d44fd017ab4e75"
+        }
+      ],
+      "trustVerified": true
+    }
+  },
+  "native_arm64_pty": {
+    "signature": "verified",
+    "runtime": "passed",
+    "arch": "arm64",
+    "hostArch": "arm64"
+  },
+  "native_arm64_pty_receipt_sha256": "b6fb4d9106cc516b83c434fab2822500a865c0926cac085ee0cddbb62c62f1ef",
+  "ci_receipt_sha256": "79a008b73854f5c68a40331e2a2f0169735c5e49b37a1cdccb51e38156dbdd25",
+  "liveAccountReadback": {
+    "linux": {
+      "version": "0.5.0-beta.83",
+      "ready": true,
+      "checks": [
+        {
+          "name": "local_service",
+          "ok": true
+        },
+        {
+          "name": "signed_in",
+          "ok": true
+        },
+        {
+          "name": "browser_access",
+          "ok": true,
+          "requested": true
+        },
+        {
+          "name": "browser_extension",
+          "ok": true
+        }
+      ],
+      "receiptSha256": "3053430c5f5c2d04dade7304110c580718fc98277461fde4f94c940faca1a529"
+    },
+    "windows": {
+      "version": "0.5.0-beta.83",
+      "ready": true,
+      "checks": [
+        {
+          "name": "local_service",
+          "ok": true
+        },
+        {
+          "name": "signed_in",
+          "ok": true
+        },
+        {
+          "name": "browser_access",
+          "ok": true,
+          "requested": true
+        },
+        {
+          "name": "browser_extension",
+          "ok": true
+        }
+      ],
+      "receiptSha256": "9a223b52f583c46c19f3d3a440b4bd4ab7b473ada48af01d458c8eb5c3abdf76"
+    },
+    "intel": {
+      "version": "0.5.0-beta.83",
+      "ready": true,
+      "checks": [
+        {
+          "name": "local_service",
+          "ok": true
+        },
+        {
+          "name": "signed_in",
+          "ok": true
+        },
+        {
+          "name": "browser_access",
+          "ok": true,
+          "requested": true
+        },
+        {
+          "name": "browser_extension",
+          "ok": true
+        }
+      ],
+      "receiptSha256": "a6f7cec61f507a2da866d21bc3a6d7d5be2b9661f59695934303469cf4d3a6fa"
+    },
+    "silicon": {
+      "version": "0.5.0-beta.83",
+      "ready": true,
+      "checks": [
+        {
+          "name": "local_service",
+          "ok": true
+        },
+        {
+          "name": "signed_in",
+          "ok": true
+        },
+        {
+          "name": "browser_access",
+          "ok": true,
+          "requested": true
+        },
+        {
+          "name": "browser_extension",
+          "ok": true
+        }
+      ],
+      "receiptSha256": "cf1c7df67ff653c829b7c3313973b4969fdd5243cbfc78e64e2d2aa3e161086d"
+    }
+  },
+  "customerAcceptance": false,
+  "artifacts": [
+    {
+      "filename": "Sym-0.5.0-beta.83-macos-x64.zip",
+      "sha256": "e32a0f572e3e96a362473aeb18526f3738c6bc23bf536ff8b5550efbe1436a56",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict; Apple notarytool Accepted; stapler validate; spctl assess; hdiutil verify for DMG",
+      "appNotarizationId": "a65ae21f-e7b9-4f6c-83af-6b1eed0dd487",
+      "dmgNotarizationId": "1dee0766-41af-4be1-92bc-4a8634d1ceb7"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.83-macos-x64.dmg",
+      "sha256": "00ffde10dbc49a5b10075e0b8a5063cb626b872fb90f47f9086d344cc12c793d",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict; Apple notarytool Accepted; stapler validate; spctl assess; hdiutil verify for DMG",
+      "appNotarizationId": "a65ae21f-e7b9-4f6c-83af-6b1eed0dd487",
+      "dmgNotarizationId": "1dee0766-41af-4be1-92bc-4a8634d1ceb7"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.83-macos-arm64.zip",
+      "sha256": "738a703d09812e2cf6b209edd331332d015370be184dec913112881291d2d3c5",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict; Apple notarytool Accepted; stapler validate; spctl assess; hdiutil verify for DMG",
+      "appNotarizationId": "3dfd11e4-4044-49ef-a891-c40f47a5dc95",
+      "dmgNotarizationId": "932de689-8412-4acb-8bb4-f7c30793facc"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.83-macos-arm64.dmg",
+      "sha256": "3f0607268119dc76511a24e29a2dc901522a34a237c1f3b5d4d44fd017ab4e75",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict; Apple notarytool Accepted; stapler validate; spctl assess; hdiutil verify for DMG",
+      "appNotarizationId": "3dfd11e4-4044-49ef-a891-c40f47a5dc95",
+      "dmgNotarizationId": "932de689-8412-4acb-8bb4-f7c30793facc"
+    }
+  ]
+}
