@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.82",
+    "preview": "0.5.0-beta.83",
     "stable": null,
-    "windows_preview": "0.5.0-beta.82"
+    "windows_preview": "0.5.0-beta.83"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.83",
+      "tag": "v0.5.0-beta.83",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.83/RELEASE-VERIFICATION.md",
+      "source_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.83-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.83/Sym-0.5.0-beta.83-linux-amd64.deb",
+          "sha256": "4e928dea68d3192d72b0c33136e43277cfcf0a2f698b0550554ec1e824dad03e",
+          "size_bytes": 158607940,
+          "source_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "runtime_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.83-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.83/Sym-0.5.0-beta.83-linux-x86_64.AppImage",
+          "sha256": "59874f4b3c44626b3880ae5f339c79e79d7efafbc3c212331e78492dfd855070",
+          "size_bytes": 199276494,
+          "source_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "runtime_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.83-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.83/Sym-0.5.0-beta.83-macos-arm64.dmg",
+          "sha256": "3f0607268119dc76511a24e29a2dc901522a34a237c1f3b5d4d44fd017ab4e75",
+          "size_bytes": 214228587,
+          "source_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "runtime_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.83-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.83/Sym-0.5.0-beta.83-macos-x64.dmg",
+          "sha256": "00ffde10dbc49a5b10075e0b8a5063cb626b872fb90f47f9086d344cc12c793d",
+          "size_bytes": 222456921,
+          "source_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "runtime_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.83-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.83/Sym-Setup-0.5.0-beta.83-windows-x64.exe",
+          "sha256": "7d27c901b912557dde7e50824f43b7c92e644c6ee0110c9bf4085ca346b91a53",
+          "size_bytes": 269144580,
+          "source_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "runtime_commit": "974bb0eb4a5f00f32ddf180f19f6ec3eeeefa9e9",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Coordinated Companion plugin platform update with Chrome API2 host support and preserved API1 compatibility. Current installed UI, quick-window, readiness and signed Mac receipts verified. Windows unsigned preview; customer acceptance and public-feed verification remain separate."
+    },
     {
       "version": "0.5.0-beta.82",
       "tag": "v0.5.0-beta.82",
