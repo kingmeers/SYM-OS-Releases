@@ -1,0 +1,74 @@
+name: Publish reviewed beta88 immutable assets only
+on:
+  workflow_dispatch:
+    inputs:
+      approval_ref:
+        description: Full reviewed main-branch commit containing exact immutable-assets approval and evidence
+        required: true
+        type: string
+      dry_run:
+        description: Verify without writing immutable storage
+        required: true
+        default: true
+        type: boolean
+permissions:
+  contents: read
+concurrency:
+  group: sym-downloads-preview
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: [self-hosted, Linux, X64, sam-linux-queued, 'sym-job-${{ github.run_id }}-${{ github.run_attempt }}-publish']
+    timeout-minutes: 120
+    environment: sym-publisher-preview
+    steps:
+      - name: Validate exact approval commit
+        env:
+          APPROVAL_REF: ${{ inputs.approval_ref }}
+        run: node -e 'if(!/^[a-f0-9]{40}$/.test(process.env.APPROVAL_REF||""))process.exit(1)'
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ inputs.approval_ref }}
+          fetch-depth: 0
+          path: archive
+          persist-credentials: false
+      - name: Require reviewed main history
+        working-directory: archive
+        env:
+          APPROVAL_REF: ${{ inputs.approval_ref }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$APPROVAL_REF"
+          git merge-base --is-ancestor "$APPROVAL_REF" refs/remotes/origin/main
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: Doghouse-Labs-inc/sym-ai-downloads-proxy
+          ref: 8b1d1d2dfed0ffedecab74daacf86feaafd708ca
+          fetch-depth: 0
+          path: publisher
+          ssh-key: ${{ secrets.PUBLISHER_DEPLOY_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Validate pinned publisher
+        working-directory: publisher
+        run: npm ci --ignore-scripts && npm test && npm run check
+      - name: Publish immutable assets without catalogue or channel changes
+        working-directory: archive
+        env:
+          APPROVAL_REF: ${{ inputs.approval_ref }}
+          BOOTSTRAP_DRY_RUN: ${{ inputs.dry_run }}
+          GH_SOURCE_TOKEN: ${{ github.token }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
+          CLOUDFLARE_R2_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}
+        run: node scripts/publish-immutable-assets.mjs
+      - name: Preserve operation receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: beta88-immutable-assets-${{ github.run_id }}-${{ github.run_attempt }}
+          path: archive/receipts/
+          retention-days: 30
+          if-no-files-found: warn

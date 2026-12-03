@@ -73,3 +73,11 @@ Fully quit the existing app, including its tray/menu-bar process, before install
 See `releases.json` for machine-readable platform status and checksums. Older releases remain available for rollback.
 
 Current releases use the reviewed automatic delivery workflow described above. Historical release notes may describe older manual rollout contracts; they do not override the current catalog and verified channel pointer.
+
+## Beta88 immutable asset bootstrap
+
+`publish-immutable-assets.yml` is a manual, protected operation that publishes only the reviewed beta88 immutable assets. It uses the existing self-hosted queue and publisher deploy key, pins publisher `8b1d1d2dfed0ffedecab74daacf86feaafd708ca`, and requires an exact approval commit in main's history. Dry-run defaults on.
+
+The fixed `release-approvals/0.5.0-beta.88-immutable-assets.json` and its hash-bound scope record authorize native GUI-qualified installer bytes. The native evidence explicitly records the four installed beta87 helper baselines and unchanged helper source; it does not claim beta88 helper acceptance. Beta88 must remain absent from `releases.json` for this operation. The workflow has no promotion or catalogue-write operation.
+
+After canonical immutable assets exist, the supported typed helper update can fetch them. All four actual beta88 helper reports, applied revisions, God mode OFF, and exact asset provenance must pass the separate final promotion gate before a reviewed catalogue update or channel promotion. Immutable bootstrap evidence is preserved unchanged; final acceptance is recorded separately. Existing publish-only and normal promotion workflows retain their original requirements.
