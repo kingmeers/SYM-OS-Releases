@@ -26,7 +26,8 @@ jobs:
       - name: Validate exact approval commit
         env:
           APPROVAL_REF: ${{ inputs.approval_ref }}
-        run: node -e 'if(!/^[a-f0-9]{40}$/.test(process.env.APPROVAL_REF||""))process.exit(1)'
+        shell: bash
+        run: '[[ "$APPROVAL_REF" =~ ^[a-f0-9]{40}$ ]]'
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: ${{ inputs.approval_ref }}
