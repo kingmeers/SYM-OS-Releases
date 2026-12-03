@@ -1,4 +1,4 @@
-name: Publish reviewed beta89 immutable assets only
+name: Publish reviewed beta90 immutable assets only
 on:
   workflow_dispatch:
     inputs:
@@ -69,7 +69,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: beta89-immutable-assets-${{ github.run_id }}-${{ github.run_attempt }}
+          name: beta90-immutable-assets-${{ github.run_id }}-${{ github.run_attempt }}
           path: archive/receipts/
           retention-days: 30
           if-no-files-found: warn
