@@ -1,0 +1,211 @@
+{
+  "kind": "sym.release.candidate-review",
+  "version": "0.5.0-beta.90",
+  "draftReleaseId": 468450419,
+  "draft": true,
+  "finalized": false,
+  "releaseSignoff": false,
+  "finalTargetQualified": false,
+  "temporaryTarget": "444e4a3d8ab09ca5eaad32d65c0fb74e4d020958",
+  "requiredNextSteps": [
+    "Merge reviewed native evidence and candidate metadata",
+    "Create or verify final version tag at exact reviewed archive merge; never force a conflicting tag",
+    "Retarget unpublished draft to exact reviewed merge and verify target",
+    "Publish only within existing release authorization after review",
+    "Publish immutable canonical assets only; do not add beta90 to releases.json or promote feeds yet; finish supported typed helper90 upgrade on all four hosts; require separate strict final promotion proof before catalogue approval",
+    "Run controlled first-party publication and postrelease verification"
+  ],
+  "qualificationPhase": "immutable_assets_prepublication",
+  "channelPromotionQualified": false,
+  "runtimeSource": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+  "linuxSource": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+  "windowsSource": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+  "reviewedSource": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+  "sourceMerge": "207dd752fb6e3e87c5b45b02be72429553039d59",
+  "publisherCommit": "8b1d1d2dfed0ffedecab74daacf86feaafd708ca",
+  "assetVerification": "All 30 independently downloaded from private GitHub draft and verified by immutable asset ID, byte size and SHA256",
+  "assets": [
+    {
+      "id": 829423325,
+      "name": "beta-AppImage-linux.yml",
+      "size": 461,
+      "sha256": "c5617c8e9fb8e9335c45b394f626d34289cfdd3bd34afae185eea4dff3a94eed"
+    },
+    {
+      "id": 829423397,
+      "name": "beta-arm64-mac.yml",
+      "size": 644,
+      "sha256": "fa88000bf0c3612bd60c8327e72633fb9d4f9b41486c67e81afe7606cf8953f4"
+    },
+    {
+      "id": 829423521,
+      "name": "beta-deb-linux.yml",
+      "size": 449,
+      "sha256": "ff6ed6b864387d77b646854ec3cecf3e10bdd6c3a2e146713b67d5876c04d0ab"
+    },
+    {
+      "id": 829423615,
+      "name": "beta-x64-mac.yml",
+      "size": 638,
+      "sha256": "0433e240848244bfe9d537279b94d55fcabc6406eaabec25f34bfdadfb243428"
+    },
+    {
+      "id": 829423704,
+      "name": "beta.yml",
+      "size": 461,
+      "sha256": "189215cda90ff88c08e5a14600839c9f0e5526e6b40c9e709251960a737c64ed"
+    },
+    {
+      "id": 829423797,
+      "name": "helper-manifest-darwin-arm64-35affba4b89cde7600767144f2a6fab1c410cc9bba4e88e889ebbe0e42739d7c.json",
+      "size": 918211,
+      "sha256": "c4568c3646791123be80fd44d906e82dbc46ca28cb105081fbedc28a7ed2187f"
+    },
+    {
+      "id": 829423890,
+      "name": "helper-manifest-darwin-arm64-eef0105ccf686d9191ab56614af6d72608ba4aa984a49b611cf0209867561392.json",
+      "size": 918211,
+      "sha256": "b16b7c5a0eb07fa59d35ae28917df2ad662185ee95dd90ea1fbd9005e64013e1"
+    },
+    {
+      "id": 829424013,
+      "name": "helper-manifest-darwin-x64-051d730e70ad9057b9b68a71c95d907a2e4f6e383d416e2c8118221075cc6757.json",
+      "size": 918205,
+      "sha256": "fa58a53153e91e25474941ffa82e1c34672f18ad68829fdc07801e9dd7c9e8f6"
+    },
+    {
+      "id": 829424100,
+      "name": "helper-manifest-darwin-x64-4cac17b3a2bab55f94a55261e8a51979ab560b08c19638ea9d77ce0a9d243aef.json",
+      "size": 918205,
+      "sha256": "7777f98d8530f3cd6b519d8c0d34c584704f7e8bfc2e9c95804e32d8f5d00fb6"
+    },
+    {
+      "id": 829424233,
+      "name": "helper-manifest-linux-x64-42d97639fdd506d7224e9aaf03a7df48cb927f3cfe75011187840240c3c59ecb.json",
+      "size": 812593,
+      "sha256": "3f384f2ff30de553534987033e30572c493cc08bbd2063af1c10caa0e984a582"
+    },
+    {
+      "id": 829424322,
+      "name": "helper-manifest-linux-x64-d36857f17cce377182dd7d848d4585cb87fc582335e3663c6427279b4402d72e.json",
+      "size": 812875,
+      "sha256": "f7b963058e6802b32ce327c59bd6a61211293121ec6551dad8badb2651a03875"
+    },
+    {
+      "id": 829424399,
+      "name": "helper-manifest-win32-x64-84ec7fd89cd6e00228b92fb5187d25ba458624236ff45dc8fb0893882af85b15.json",
+      "size": 222635,
+      "sha256": "f670498385c0ca50e9e916aeded0a8fde1a99c66642888791eec85afa9e35ae8"
+    },
+    {
+      "id": 829424482,
+      "name": "native-verification.json",
+      "size": 16126,
+      "sha256": "8e655e7316106db280af8b02fc2d5f0c4a1b210ebea8f6ae414f2eb7915bae23"
+    },
+    {
+      "id": 829424545,
+      "name": "release-manifest.json",
+      "size": 1254,
+      "sha256": "e73c7c2ac7af1a049a62e025def5f76b89e8819096eae0105dd90e7ee4031050"
+    },
+    {
+      "id": 829409152,
+      "name": "RELEASE-VERIFICATION.md",
+      "size": 446,
+      "sha256": "916ef616d8b8651208f8b16fd2b92eb5f80b451106466e0fec9f7a7bc217669d"
+    },
+    {
+      "id": 829409165,
+      "name": "SHA256SUMS-FIRST-PARTY.txt",
+      "size": 3228,
+      "sha256": "89dffd7816df40c6f1b85462ffed75964bced47514f5cf34599eced3a09a859a"
+    },
+    {
+      "id": 829409162,
+      "name": "Sym-0.5.0-beta.90-linux-amd64.deb",
+      "size": 158663628,
+      "sha256": "d36857f17cce377182dd7d848d4585cb87fc582335e3663c6427279b4402d72e"
+    },
+    {
+      "id": 829409148,
+      "name": "Sym-0.5.0-beta.90-linux-x86_64.AppImage",
+      "size": 199358408,
+      "sha256": "42d97639fdd506d7224e9aaf03a7df48cb927f3cfe75011187840240c3c59ecb"
+    },
+    {
+      "id": 829409147,
+      "name": "Sym-0.5.0-beta.90-macos-arm64.dmg",
+      "size": 216467392,
+      "sha256": "eef0105ccf686d9191ab56614af6d72608ba4aa984a49b611cf0209867561392"
+    },
+    {
+      "id": 829409207,
+      "name": "Sym-0.5.0-beta.90-macos-arm64.zip",
+      "size": 177797110,
+      "sha256": "35affba4b89cde7600767144f2a6fab1c410cc9bba4e88e889ebbe0e42739d7c"
+    },
+    {
+      "id": 829409213,
+      "name": "Sym-0.5.0-beta.90-macos-x64.dmg",
+      "size": 222985339,
+      "sha256": "051d730e70ad9057b9b68a71c95d907a2e4f6e383d416e2c8118221075cc6757"
+    },
+    {
+      "id": 829415820,
+      "name": "Sym-0.5.0-beta.90-macos-x64.zip",
+      "size": 184025086,
+      "sha256": "4cac17b3a2bab55f94a55261e8a51979ab560b08c19638ea9d77ce0a9d243aef"
+    },
+    {
+      "id": 829417569,
+      "name": "Sym-Setup-0.5.0-beta.90-windows-x64.exe",
+      "size": 263334522,
+      "sha256": "84ec7fd89cd6e00228b92fb5187d25ba458624236ff45dc8fb0893882af85b15"
+    },
+    {
+      "id": 829421769,
+      "name": "Sym-Setup-0.5.0-beta.90-windows-x64.exe.blockmap",
+      "size": 265965,
+      "sha256": "c816c8e1aa8b4db82884e57183777f8a33bd2ada24b90d4a51d17ff03d010711"
+    },
+    {
+      "id": 829421873,
+      "name": "THIRD-PARTY-NOTICES-PART1.txt",
+      "size": 12582912,
+      "sha256": "4b45a7038eab9a538adb8fa12a12e1177550ce66df1d32a02a53040b6eff7f60"
+    },
+    {
+      "id": 829422298,
+      "name": "THIRD-PARTY-NOTICES-PART2.txt",
+      "size": 12582912,
+      "sha256": "07a67d17250d4019dcdd81fbfb75ac0403fc51b8a131f100be215c6800a49388"
+    },
+    {
+      "id": 829422685,
+      "name": "THIRD-PARTY-NOTICES-PART3.txt",
+      "size": 12582912,
+      "sha256": "b28caff062aea97ca5b1905e65dab9b8abc9774357e90de8eb7e0c52356e23bd"
+    },
+    {
+      "id": 829423019,
+      "name": "THIRD-PARTY-NOTICES-PART4.txt",
+      "size": 6826299,
+      "sha256": "ee93b4c4675858f2715700f7f84320bfc3afc8cee4b7704048eda3306e85e360"
+    },
+    {
+      "id": 829424632,
+      "name": "third-party-notices-provenance.json",
+      "size": 113071,
+      "sha256": "7f82c547785c3a977809daa3d90f8a65de723468b2bc20b64874e8f9a4b8ddd1"
+    },
+    {
+      "id": 829423201,
+      "name": "THIRD-PARTY-NOTICES.txt",
+      "size": 208,
+      "sha256": "b6fa62eaf9b390776dc10f88f1c7ef9fcefbc05d46d88e67e4c20a1cb0ad7796"
+    }
+  ],
+  "nativeEvidenceSha256": "8e655e7316106db280af8b02fc2d5f0c4a1b210ebea8f6ae414f2eb7915bae23",
+  "githubReadbackProofSha256": "d5783f925170dbae042fbf319ce0e49cdf066cf1249c5653315d58e9dfaa8fab"
+}
