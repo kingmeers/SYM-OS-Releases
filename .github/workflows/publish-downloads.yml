@@ -123,6 +123,7 @@ jobs:
             exit 0
           fi
           node scripts/check-beta89-final-promotion.mjs
+          node scripts/check-beta90-final-promotion.mjs
           if [ -n "$RECOVERY_VERSION$RECOVERY_EXPECTED" ]; then
             mkdir -p receipts
             node --input-type=module <<'NODE'
