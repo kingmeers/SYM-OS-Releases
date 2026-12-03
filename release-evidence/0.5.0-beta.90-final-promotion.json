@@ -1,0 +1,14 @@
+{
+  "kind": "sym.final-promotion",
+  "version": "0.5.0-beta.90",
+  "runtimeSource": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+  "sourceMerge": "207dd752fb6e3e87c5b45b02be72429553039d59",
+  "releaseId": 468450419,
+  "tagTarget": "28205e1be6af0f83d8efd012eafd9b1e79282baf",
+  "apiSpec": 111,
+  "shellSha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a",
+  "immutableApprovalSha256": "c789e23e52f4cf77de0a347dd99ea265bc4957aea65fa314dee1d87a7b311ecd",
+  "immutableNativeSha256": "8e655e7316106db280af8b02fc2d5f0c4a1b210ebea8f6ae414f2eb7915bae23",
+  "finalEvidenceSha256": "c6870e92046bf26572ba488902591b656bef8da92d6c3b76d288ff2d22040918",
+  "rawReadbacksSha256": "72b2bf3b66227f0895c134828bb20716715a2c627f99f2513ec2f22a3e3e4c22"
+}

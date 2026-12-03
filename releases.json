@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.86",
+    "preview": "0.5.0-beta.90",
     "stable": null,
-    "windows_preview": "0.5.0-beta.86"
+    "windows_preview": "0.5.0-beta.90"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.90",
+      "tag": "v0.5.0-beta.90",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.90/RELEASE-VERIFICATION.md",
+      "source_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.90-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.90/Sym-0.5.0-beta.90-linux-amd64.deb",
+          "sha256": "d36857f17cce377182dd7d848d4585cb87fc582335e3663c6427279b4402d72e",
+          "size_bytes": 158663628,
+          "source_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "runtime_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.90-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.90/Sym-0.5.0-beta.90-linux-x86_64.AppImage",
+          "sha256": "42d97639fdd506d7224e9aaf03a7df48cb927f3cfe75011187840240c3c59ecb",
+          "size_bytes": 199358408,
+          "source_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "runtime_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.90-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.90/Sym-0.5.0-beta.90-macos-arm64.dmg",
+          "sha256": "eef0105ccf686d9191ab56614af6d72608ba4aa984a49b611cf0209867561392",
+          "size_bytes": 216467392,
+          "source_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "runtime_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.90-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.90/Sym-0.5.0-beta.90-macos-x64.dmg",
+          "sha256": "051d730e70ad9057b9b68a71c95d907a2e4f6e383d416e2c8118221075cc6757",
+          "size_bytes": 222985339,
+          "source_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "runtime_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.90-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.90/Sym-Setup-0.5.0-beta.90-windows-x64.exe",
+          "sha256": "84ec7fd89cd6e00228b92fb5187d25ba458624236ff45dc8fb0893882af85b15",
+          "size_bytes": 263334522,
+          "source_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "runtime_commit": "f0b17179b34ee5f2a4f897248c5bfcc26081b91f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Fix Windows administrator helper upgrade launch and expose bounded failure diagnostics. Add verified repair for a previously interrupted upgrade. Ordinary approval answers do not require an operating-system password. Final owned-helper acceptance is separate from immutable prepublication evidence. Windows preview installer is unsigned; customer-wide acceptance is not claimed."
+    },
     {
       "version": "0.5.0-beta.86",
       "tag": "v0.5.0-beta.86",

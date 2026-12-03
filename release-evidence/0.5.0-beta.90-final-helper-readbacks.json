@@ -1,0 +1,71 @@
+{
+  "kind": "sym.sanitized-helper-final-proof",
+  "version": "0.5.0-beta.90",
+  "apiSpec": 111,
+  "platforms": {
+    "linux": {
+      "deviceSha256": "d3d642d8f22a65c5ac7283e886799ab9326aa19769399217152e73f435d021a5",
+      "status": "succeeded",
+      "httpStatus": 200,
+      "helperReady": true,
+      "attestation": "native_reported",
+      "godModeEnabled": false,
+      "applyState": "applied",
+      "revision": 32,
+      "appliedRevision": 32,
+      "runtime": {
+        "version": "0.5.0-beta.90",
+        "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+      },
+      "originalReceiptSha256": "14966219521086b9b7b1a05927bad7ec1636c28b34aaa4ea49007eb9f4d0c712"
+    },
+    "windows": {
+      "deviceSha256": "7269a5f6e3bb5191c9b0be0a16c07a38206df697bbcfc0a2e65953c321d919e6",
+      "status": "succeeded",
+      "httpStatus": 200,
+      "helperReady": true,
+      "attestation": "native_reported",
+      "godModeEnabled": false,
+      "applyState": "applied",
+      "revision": 41,
+      "appliedRevision": 41,
+      "runtime": {
+        "version": "0.5.0-beta.90",
+        "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+      },
+      "originalReceiptSha256": "fbf89a173e31e75928435857f7d0d9e7f25db0823b7516d47d4f00672c09a30a"
+    },
+    "intel": {
+      "deviceSha256": "fc8a9548811b77e84a95d256122d228b6396fde08e7c5e5e46110179e786a141",
+      "status": "succeeded",
+      "httpStatus": 200,
+      "helperReady": true,
+      "attestation": "native_reported",
+      "godModeEnabled": false,
+      "applyState": "applied",
+      "revision": 40,
+      "appliedRevision": 40,
+      "runtime": {
+        "version": "0.5.0-beta.90",
+        "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+      },
+      "originalReceiptSha256": "9631daa4cb33e5137786a28ff138675c0ad16a39004e44e789607712946f9481"
+    },
+    "silicon": {
+      "deviceSha256": "80b6a1c7b08ddff822108eb209b06adffadde4f5caea68f5891d60aa1fd3c481",
+      "status": "succeeded",
+      "httpStatus": 200,
+      "helperReady": true,
+      "attestation": "native_reported",
+      "godModeEnabled": false,
+      "applyState": "applied",
+      "revision": 28,
+      "appliedRevision": 28,
+      "runtime": {
+        "version": "0.5.0-beta.90",
+        "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+      },
+      "originalReceiptSha256": "2dcb89fc2ac22ce7465b42bcacf66bebe70c947a0942a7bf2017c3c25b5cd68e"
+    }
+  }
+}
