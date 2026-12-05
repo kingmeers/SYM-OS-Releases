@@ -125,6 +125,7 @@ jobs:
           node scripts/check-beta89-final-promotion.mjs
           node scripts/check-beta90-final-promotion.mjs
           node scripts/check-beta91-final-promotion.mjs
+          node scripts/check-beta92-final-promotion.mjs
           if [ -n "$RECOVERY_VERSION$RECOVERY_EXPECTED" ]; then
             mkdir -p receipts
             node --input-type=module <<'NODE'
