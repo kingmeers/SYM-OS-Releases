@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.0-beta.92",
+  "runtime_source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+  "linux_build_source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+  "windows_build_source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+  "source_merge": "213e676cef06b31582616f19055cf6c825da8328",
+  "source_pr": 191,
+  "ci_run": 47571234294,
+  "ci_source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+  "source_equivalence": {
+    "ok": true,
+    "runtimeSource": "282da8b889f54e37a0b73822e36a93b03783d75f",
+    "reviewSource": "282da8b889f54e37a0b73822e36a93b03783d75f",
+    "changedFiles": []
+  },
+  "ci_jobs": [
+    {
+      "name": "policy (windows-latest)",
+      "conclusion": "success"
+    },
+    {
+      "name": "policy (ubuntu-latest)",
+      "conclusion": "success"
+    },
+    {
+      "name": "policy (macos-15-intel)",
+      "conclusion": "success"
+    }
+  ],
+  "installed_ui_acceptance": {
+    "linux": {
+      "nativeStartup": true,
+      "packaged": true,
+      "fixtureScreens": 75,
+      "platform": "linux",
+      "arch": "x64",
+      "receiptSha256": "15e3425302dfd7bfa5f5c57efcc0ae0b673419fc951453211042264c5d73711f"
+    },
+    "appimage": {
+      "nativeStartup": true,
+      "packaged": true,
+      "fixtureScreens": 75,
+      "platform": "linux",
+      "arch": "x64",
+      "receiptSha256": "4af60cdb39f0651d5ce18583e8d572dc685aeac1ae651b3683d5833ceebdd57e"
+    },
+    "windows": {
+      "nativeStartup": true,
+      "packaged": true,
+      "fixtureScreens": 75,
+      "platform": "win32",
+      "arch": "x64",
+      "receiptSha256": "1b29626f51b4aba90b1a92cc5ebb9c2a661299b9cad41515c61a4dd391a84e41"
+    },
+    "intel": {
+      "nativeStartup": true,
+      "packaged": true,
+      "fixtureScreens": 75,
+      "platform": "darwin",
+      "arch": "x64",
+      "receiptSha256": "56eb8fa5b25ce086cda397eaf0171b00c464827633b24db0f218d146a84b7c5f"
+    },
+    "silicon": {
+      "nativeStartup": true,
+      "packaged": true,
+      "fixtureScreens": 75,
+      "platform": "darwin",
+      "arch": "arm64",
+      "receiptSha256": "dae6cf0d4c9ae0ab1793919b7429441fae2d125148a982485255f76d154fdf2f"
+    }
+  },
+  "installed_quick_window": {
+    "linux": {
+      "version": "0.5.0-beta.92",
+      "status": "passed",
+      "checks": [
+        "sandbox and active-display placement",
+        "Escape hides",
+        "blur hides"
+      ],
+      "nativeShortcut": "not_run",
+      "receiptSha256": "95b8a043eebf77f769ff3b247ddfe3bc7bdefc0ffd8deb5c0ffe9952e5515bca"
+    },
+    "windows": {
+      "version": "0.5.0-beta.92",
+      "status": "passed",
+      "checks": [
+        "sandbox and active-display placement",
+        "Escape hides",
+        "blur hides"
+      ],
+      "nativeShortcut": "not_run",
+      "receiptSha256": "87230eeb3539e6ca678e56105fa46900b41d6468c0afd317cd5749c29dd74550"
+    },
+    "intel": {
+      "version": "0.5.0-beta.92",
+      "status": "passed",
+      "checks": [
+        "sandbox and active-display placement",
+        "Escape hides",
+        "blur hides"
+      ],
+      "nativeShortcut": "not_run",
+      "receiptSha256": "cd965e0a3ee114b109fe94800c0ddbfc07e722a2ffed2b8f72630365a0d414be"
+    },
+    "silicon": {
+      "version": "0.5.0-beta.92",
+      "status": "passed",
+      "checks": [
+        "sandbox and active-display placement",
+        "Escape hides",
+        "blur hides"
+      ],
+      "nativeShortcut": "not_run",
+      "receiptSha256": "311580ca2dfcdfe2bbd0e70182f68a9aa917f34ae7b1f1ced5a55ab6c1560380"
+    }
+  },
+  "mac_notarization": {
+    "x64": {
+      "source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+      "trustVerified": true,
+      "app": {
+        "status": "Accepted",
+        "id": "19e85c7f-a302-4956-a9c0-11d32a646bac"
+      },
+      "dmg": {
+        "status": "Accepted",
+        "id": "e07bd68b-94f2-420d-8cbf-d350c580a54e"
+      },
+      "artifacts": [
+        {
+          "name": "Sym-0.5.0-beta.92-macos-x64.zip",
+          "bytes": 202665588,
+          "sha256": "ea0cde2ff53d0be8491494a3397189e7b378a8e73fe7639ff7fe4a7b40514c0c"
+        },
+        {
+          "name": "Sym-0.5.0-beta.92-macos-x64.dmg",
+          "bytes": 232534520,
+          "sha256": "eedbdd3421bd1ce205e1270425b97870b811be2d4716943fd2a008347b1c046b"
+        }
+      ]
+    },
+    "arm64": {
+      "source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+      "trustVerified": true,
+      "app": {
+        "status": "Accepted",
+        "id": "f036fd33-31ff-410e-bf80-a552b37d84b9"
+      },
+      "dmg": {
+        "status": "Accepted",
+        "id": "50ec7671-af90-4d9e-a37c-3a51214ce499"
+      },
+      "artifacts": [
+        {
+          "name": "Sym-0.5.0-beta.92-macos-arm64.zip",
+          "bytes": 195137056,
+          "sha256": "997ee745b4a9f9afad077dd0a088f3f2ea803af397a32f74c9f51c0b631c6074"
+        },
+        {
+          "name": "Sym-0.5.0-beta.92-macos-arm64.dmg",
+          "bytes": 225958216,
+          "sha256": "c5009fc2f42bca8aa797df0c41288fab2d7a118ef24fb94e902bd2cdf55ffd04"
+        }
+      ]
+    }
+  },
+  "native_arm64_pty": {
+    "signature": "verified",
+    "runtime": "passed",
+    "arch": "arm64",
+    "hostArch": "arm64"
+  },
+  "native_arm64_pty_receipt_sha256": "b6fb4d9106cc516b83c434fab2822500a865c0926cac085ee0cddbb62c62f1ef",
+  "liveAccountReadback": {
+    "linux": {
+      "version": "0.5.0-beta.92",
+      "ready": true,
+      "checks": [
+        {
+          "name": "installed version",
+          "ok": true
+        },
+        {
+          "name": "host ready",
+          "ok": true
+        },
+        {
+          "name": "browser access",
+          "ok": true
+        }
+      ],
+      "receiptSha256": "32683a1f14249a81c10772b50c8e9d9099c1c7e439e7c3199347146dcaa5b929"
+    },
+    "windows": {
+      "version": "0.5.0-beta.92",
+      "ready": true,
+      "checks": [
+        {
+          "name": "installed version",
+          "ok": true
+        },
+        {
+          "name": "host ready",
+          "ok": true
+        },
+        {
+          "name": "browser access",
+          "ok": true
+        }
+      ],
+      "receiptSha256": "98dff767b2809dfdfb33fbea56e2148836ab588f82d6fb92da15a10d8aae6264"
+    },
+    "intel": {
+      "version": "0.5.0-beta.92",
+      "ready": true,
+      "checks": [
+        {
+          "name": "installed version",
+          "ok": true
+        },
+        {
+          "name": "host ready",
+          "ok": true
+        },
+        {
+          "name": "browser access",
+          "ok": true
+        }
+      ],
+      "receiptSha256": "52784380a47ef7a5c0bf0440271d84524957561412670cd16f595f5a09ae3c13"
+    },
+    "silicon": {
+      "version": "0.5.0-beta.92",
+      "ready": true,
+      "checks": [
+        {
+          "name": "installed version",
+          "ok": true
+        },
+        {
+          "name": "host ready",
+          "ok": true
+        },
+        {
+          "name": "browser access",
+          "ok": true
+        }
+      ],
+      "receiptSha256": "bf39fb1376f466e193bed25e562b23833d2e5c92c90668fcd11906b313b3f2e1"
+    }
+  },
+  "customerAcceptance": false,
+  "artifacts": [
+    {
+      "filename": "Sym-0.5.0-beta.92-macos-x64.zip",
+      "sha256": "ea0cde2ff53d0be8491494a3397189e7b378a8e73fe7639ff7fe4a7b40514c0c",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict; notarytool Accepted; stapler validate; spctl assess; hdiutil verify",
+      "appNotarizationId": "19e85c7f-a302-4956-a9c0-11d32a646bac",
+      "dmgNotarizationId": "e07bd68b-94f2-420d-8cbf-d350c580a54e"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.92-macos-x64.dmg",
+      "sha256": "eedbdd3421bd1ce205e1270425b97870b811be2d4716943fd2a008347b1c046b",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict; notarytool Accepted; stapler validate; spctl assess; hdiutil verify",
+      "appNotarizationId": "19e85c7f-a302-4956-a9c0-11d32a646bac",
+      "dmgNotarizationId": "e07bd68b-94f2-420d-8cbf-d350c580a54e"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.92-macos-arm64.zip",
+      "sha256": "997ee745b4a9f9afad077dd0a088f3f2ea803af397a32f74c9f51c0b631c6074",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict; notarytool Accepted; stapler validate; spctl assess; hdiutil verify",
+      "appNotarizationId": "f036fd33-31ff-410e-bf80-a552b37d84b9",
+      "dmgNotarizationId": "50ec7671-af90-4d9e-a37c-3a51214ce499"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.92-macos-arm64.dmg",
+      "sha256": "c5009fc2f42bca8aa797df0c41288fab2d7a118ef24fb94e902bd2cdf55ffd04",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign strict; notarytool Accepted; stapler validate; spctl assess; hdiutil verify",
+      "appNotarizationId": "f036fd33-31ff-410e-bf80-a552b37d84b9",
+      "dmgNotarizationId": "50ec7671-af90-4d9e-a37c-3a51214ce499"
+    }
+  ],
+  "installed_source_acceptance": {
+    "verified": true,
+    "guiSourceFiles": 24,
+    "platforms": {
+      "linux": {
+        "source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+        "archiveSha256": "a6374fc56f4a3125ff5c1cb3f130f88fd19295e83002242b7b57ba5d93c01aa5",
+        "installedProofSha256": "97e28a3a976b467f41462d4e5c92a0407e7ec24ffe25f306a237a2128c6ebe57",
+        "sourceParityProofSha256": "56707beec897ce243718d9298da48f6e6555d618319ab16ba208c0030690ffa2",
+        "nativeCandidateProofSha256": "f5290c9e5ee0760e30ad8e832bc5f15bae719e2b709f812d4b078bccda6c5a45"
+      },
+      "windows": {
+        "source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+        "archiveSha256": "abc1ed4552c5889eac944cc0e208a740fd84344d157427e5c14bf6566ad7aed0",
+        "installedProofSha256": "4124130c0a752c5ced7c359dc08404653edb1b6afb044aeaac6e3d649fb9810f",
+        "sourceParityProofSha256": "b872255b1aebb00c7911ff328f2d3b9315942ae0481271b2bee26c2a2eff56ac",
+        "nativeCandidateProofSha256": "5cd7626db2eb69bc4fda69ec38764569c53952578cc08962c4dd852405322104"
+      },
+      "intel": {
+        "source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+        "archiveSha256": "87658ade95dcf1484557b1bcb643e1383ec04f96298bd09b6c5e5038fca8b5ac",
+        "installedProofSha256": "523dbbff996e7cc1bdc3d8bc8ad19845b8380f5651fa9e395e60bd6efa07505b",
+        "sourceParityProofSha256": "bc919749780903bfd79b8fdbd43a0118ca53200dfbaeccd402834c32eeff60a6",
+        "nativeCandidateProofSha256": "7a1b23504e5e0eab8b8232c5cf00f05f3e1c3bb75ca0582976669a292d1fdfa3"
+      },
+      "silicon": {
+        "source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+        "archiveSha256": "87658ade95dcf1484557b1bcb643e1383ec04f96298bd09b6c5e5038fca8b5ac",
+        "installedProofSha256": "f56581f2ba112fa2227be2e1a924eb1dbfe1746bf694b912809e059d200cc081",
+        "sourceParityProofSha256": "bc919749780903bfd79b8fdbd43a0118ca53200dfbaeccd402834c32eeff60a6",
+        "nativeCandidateProofSha256": "6267a5de646d53353d29d8c555c139a557fe5853568cb1d58b4f3b9b955e17e5"
+      }
+    },
+    "scope": "Actual installed ASAR equals the exact frozen-source native candidate; version alone is insufficient."
+  },
+  "qualificationPhase": "immutable_assets_prepublication",
+  "channelPromotionQualified": false,
+  "ordinary_approval_acceptance": {
+    "linux": {
+      "scope": "Actual installed source modules under matching Electron runtime; packaged startup separately qualified",
+      "ordinaryApprovalNoOsPassword": true,
+      "osConfirmationStubbed": false,
+      "productionRequests": 0,
+      "duplicateBlocked": true,
+      "receiptSha256": "a76c952261d9c73b22d0fe64f8fa858c5b9e12108f07ba18147220a61233bef9"
+    },
+    "windows": {
+      "scope": "Actual installed source modules under matching Electron runtime; packaged startup separately qualified",
+      "ordinaryApprovalNoOsPassword": true,
+      "osConfirmationStubbed": false,
+      "productionRequests": 0,
+      "duplicateBlocked": true,
+      "receiptSha256": "a76c952261d9c73b22d0fe64f8fa858c5b9e12108f07ba18147220a61233bef9"
+    },
+    "intel": {
+      "scope": "Actual installed source modules under matching Electron runtime; packaged startup separately qualified",
+      "ordinaryApprovalNoOsPassword": true,
+      "osConfirmationStubbed": false,
+      "productionRequests": 0,
+      "duplicateBlocked": true,
+      "receiptSha256": "a76c952261d9c73b22d0fe64f8fa858c5b9e12108f07ba18147220a61233bef9"
+    },
+    "silicon": {
+      "scope": "Actual installed source modules under matching Electron runtime; packaged startup separately qualified",
+      "ordinaryApprovalNoOsPassword": true,
+      "osConfirmationStubbed": false,
+      "productionRequests": 0,
+      "duplicateBlocked": true,
+      "receiptSha256": "a76c952261d9c73b22d0fe64f8fa858c5b9e12108f07ba18147220a61233bef9"
+    }
+  },
+  "installed_privileged_helper_acceptance": {
+    "platforms": {
+      "linux": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "aab64a21e428e15886e6e41e946570b890cd89f4da4fac4c97231d9186f9ebc7"
+      },
+      "windows": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "5f2d2041b0aa67970f9b9b4245ee6c5cef38b3ca4e71f675d2eeba9206b0ff0f"
+      },
+      "intel": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "6d34e9b45c831a23aab41ee99b16ad4252dfad02442f1f8112303d9b43b3fab2"
+      },
+      "silicon": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "14814d361720e37f3c291f0283648360f9136cdb6f5e7a11f5b312d70f84709a"
+      }
+    },
+    "apiSpec": 113,
+    "scope": "Immutable asset bootstrap only: actual prior helper versions recorded per host. Candidate helper code differs; no source equivalence or helper92 acceptance claimed. Four typed helper92 upgrades and final raw-proof gate remain required."
+  },
+  "backend_parser_acceptance": {
+    "source": "c2a32bf2ed330af833f3f94742601e4ecd1ead31",
+    "target": "production",
+    "ready": true,
+    "proofKind": "sym.backend.public-route-proof",
+    "hostingAliasVerified": false,
+    "publicRouteVerified": true,
+    "scope": "Actual public Companion account route and activated canonical backend parser; no hosting alias assignment claim.",
+    "hostedContractAcceptance": {
+      "verified": true,
+      "origin": "https://cosmise.com",
+      "oldOverview": true,
+      "compactOverview": true,
+      "receiptSha256": "cbb36ace2e2b5888ef97740e9b1f5bf864657c692497b10bbfe43df9d05cfd5c",
+      "deploymentKind": "same-source",
+      "hostedMerge": "9a14984d5d85ee74a3f69cf03c0622cccde71b77",
+      "canonicalBackendMerge": "9a14984d5d85ee74a3f69cf03c0622cccde71b77"
+    },
+    "receiptSha256": "030fb15aef18dfb9e1b22711dbc7ebff1f8bc0fbd9a79a347940b5e175250b9f",
+    "nativeReportAcceptance": "Verified by four actual helper runtime reports above."
+  },
+  "installed_chrome_acceptance": {
+    "platforms": {
+      "linux": {
+        "version": "0.4.0",
+        "generation": 3,
+        "state": "current",
+        "installed": true,
+        "enabled": true,
+        "available": true
+      },
+      "windows": {
+        "version": "0.4.0",
+        "generation": 3,
+        "state": "current",
+        "installed": true,
+        "enabled": true,
+        "available": true
+      },
+      "intel": {
+        "version": "0.4.0",
+        "generation": 3,
+        "state": "current",
+        "installed": true,
+        "enabled": true,
+        "available": true
+      },
+      "silicon": {
+        "version": "0.4.0",
+        "generation": 3,
+        "state": "current",
+        "installed": true,
+        "enabled": true,
+        "available": true
+      }
+    },
+    "connectorSpec": 113,
+    "sourceReceiptSha256": "f482d3303e0082e3c4b05926449950ca3b8244470007738281cab6c451d98c2e",
+    "sourceReceiptScope": "Aggregate bound to four independently verified device receipts."
+  }
+}
