@@ -1,0 +1,12 @@
+{
+  "kind": "sym.immutable-assets-bootstrap",
+  "version": "0.5.0-beta.91",
+  "operation": "publish",
+  "nativeGuiAcceptance": true,
+  "finalHelperAcceptance": false,
+  "channelPromotionApproved": false,
+  "runtimeSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+  "approvalSha256": "bf454b3cc2ed7cedd72c4f75878284286f8fc625d01122df71ed27dada25bf42",
+  "nativeEvidenceSha256": "35f7f5a3dd1411327f97d7465cdbad5e234601df893e1da77b66e883f04c048a",
+  "meaning": "Reviewed immutable installer bytes and actual native GUI acceptance only. Actual prior helper versions are recorded without candidate-source equivalence; all four supported helper91 upgrades and final raw-proof gate remain required before any catalogue selection or feed promotion."
+}
