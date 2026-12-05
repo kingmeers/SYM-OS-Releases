@@ -1,0 +1,875 @@
+{
+  "schemaVersion": 1,
+  "repository": "kingmeers/SYM-OS-Releases",
+  "tag": "v0.5.0-beta.92",
+  "releaseId": 470704167,
+  "revision": "5939af392586bf05b56fd53d255a0564a93ef101",
+  "finalized": true,
+  "nativeAcceptance": true,
+  "releaseSignoff": true,
+  "release": {
+    "schemaVersion": 1,
+    "kind": "sym.release",
+    "product": "Sym",
+    "version": "0.5.0-beta.92",
+    "eligibility": [
+      "preview"
+    ],
+    "scope": [
+      "windows-x64.exe",
+      "linux-x64.AppImage",
+      "linux-x64.deb",
+      "macos-x64.dmg",
+      "macos-arm64.dmg"
+    ],
+    "updates": [
+      {
+        "target": "windows-x64.exe",
+        "mode": "electron",
+        "feed": "beta.yml"
+      },
+      {
+        "target": "linux-x64.AppImage",
+        "mode": "electron",
+        "feed": "beta-AppImage-linux.yml"
+      },
+      {
+        "target": "linux-x64.deb",
+        "mode": "electron",
+        "feed": "beta-deb-linux.yml"
+      },
+      {
+        "target": "macos-x64.dmg",
+        "mode": "electron",
+        "feed": "beta-x64-mac.yml"
+      },
+      {
+        "target": "macos-arm64.dmg",
+        "mode": "electron",
+        "feed": "beta-arm64-mac.yml"
+      }
+    ],
+    "notes": "Remove automatic approval polling from desktop. Load approvals on opening or manual refresh; native iOS is unchanged.",
+    "assets": [
+      {
+        "target": "linux-x64.AppImage",
+        "role": "feed",
+        "os": "linux",
+        "arch": "x64",
+        "format": "yml",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "Linux x64; package dependencies apply",
+        "version": "0.5.0-beta.92",
+        "filename": "beta-AppImage-linux.yml",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/beta-AppImage-linux.yml",
+        "size": 461,
+        "sha256": "95a7648350b03f7b028b0479c1a49b0ff174f833752784440ff7a429c39172fa"
+      },
+      {
+        "target": "macos-arm64.dmg",
+        "role": "feed",
+        "os": "macos",
+        "arch": "arm64",
+        "format": "yml",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "macOS preview; minimum OS version not independently qualified",
+        "version": "0.5.0-beta.92",
+        "filename": "beta-arm64-mac.yml",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/beta-arm64-mac.yml",
+        "size": 644,
+        "sha256": "19ce314e6691b009fae9ef3791c68b7eddc51f6ea89966abfb5b98b2ca8a7b49"
+      },
+      {
+        "target": "linux-x64.deb",
+        "role": "feed",
+        "os": "linux",
+        "arch": "x64",
+        "format": "yml",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "Linux x64; package dependencies apply",
+        "version": "0.5.0-beta.92",
+        "filename": "beta-deb-linux.yml",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/beta-deb-linux.yml",
+        "size": 449,
+        "sha256": "7d0868ad161673b41fbcc9b1586e17674f9f9a973a83e2c24da2ce07fc27a921"
+      },
+      {
+        "target": "macos-x64.dmg",
+        "role": "feed",
+        "os": "macos",
+        "arch": "x64",
+        "format": "yml",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "macOS preview; minimum OS version not independently qualified",
+        "version": "0.5.0-beta.92",
+        "filename": "beta-x64-mac.yml",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/beta-x64-mac.yml",
+        "size": 638,
+        "sha256": "30dfcf0fe47498aa5a8523a32c1c65d70061dba977cdde1252b7cc30b14892e1"
+      },
+      {
+        "target": "windows-x64.exe",
+        "role": "feed",
+        "os": "windows",
+        "arch": "x64",
+        "format": "yml",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "Windows x64 preview; minimum OS version not independently qualified",
+        "version": "0.5.0-beta.92",
+        "filename": "beta.yml",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/beta.yml",
+        "size": 461,
+        "sha256": "b8c65bfe8046e0e262053cc2432ca1396858ddc6c790c729643ca4be9cb1478e"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym-admin-runtime-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "helper-manifest-darwin-arm64-997ee745b4a9f9afad077dd0a088f3f2ea803af397a32f74c9f51c0b631c6074.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/helper-manifest-darwin-arm64-997ee745b4a9f9afad077dd0a088f3f2ea803af397a32f74c9f51c0b631c6074.json",
+        "size": 918581,
+        "sha256": "96bac0718e6d6aa975f99fadcb3a52f5c0db8442bdf7bce5fd7c3636ca98c403"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym-admin-runtime-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "helper-manifest-darwin-arm64-c5009fc2f42bca8aa797df0c41288fab2d7a118ef24fb94e902bd2cdf55ffd04.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/helper-manifest-darwin-arm64-c5009fc2f42bca8aa797df0c41288fab2d7a118ef24fb94e902bd2cdf55ffd04.json",
+        "size": 918581,
+        "sha256": "b954d142dec995c2a3d56fb7532b1ff4790b5e46ff537f3608174f64d6963323"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym-admin-runtime-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "helper-manifest-darwin-x64-ea0cde2ff53d0be8491494a3397189e7b378a8e73fe7639ff7fe4a7b40514c0c.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/helper-manifest-darwin-x64-ea0cde2ff53d0be8491494a3397189e7b378a8e73fe7639ff7fe4a7b40514c0c.json",
+        "size": 918575,
+        "sha256": "1248149dea94f79b1b51bdb3f0c26dea1ab02b9d93ceab912d42117904395f98"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym-admin-runtime-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "helper-manifest-darwin-x64-eedbdd3421bd1ce205e1270425b97870b811be2d4716943fd2a008347b1c046b.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/helper-manifest-darwin-x64-eedbdd3421bd1ce205e1270425b97870b811be2d4716943fd2a008347b1c046b.json",
+        "size": 918575,
+        "sha256": "fa1a8f551918369f24692ca3596fa676090b2e9cd58f6384748ef7b756712740"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym-admin-runtime-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "helper-manifest-linux-x64-89dbe74958cd3e07212fa5942939d2b4516ea0e6440c7191f2995c9d20a926a4.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/helper-manifest-linux-x64-89dbe74958cd3e07212fa5942939d2b4516ea0e6440c7191f2995c9d20a926a4.json",
+        "size": 813366,
+        "sha256": "78681418558956e539208bb416f738fff2ddef57eb10b22405874297996d6be5"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym-admin-runtime-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "helper-manifest-linux-x64-db6e73b0e6add85910f300c4536cc5254302a8a26fbc5c58e9fde3af9713daa8.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/helper-manifest-linux-x64-db6e73b0e6add85910f300c4536cc5254302a8a26fbc5c58e9fde3af9713daa8.json",
+        "size": 814557,
+        "sha256": "4bdb5fc878ca06029932995d56ec62a07a42104c56655225199446950d2fe9bf"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym-admin-runtime-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "helper-manifest-win32-x64-9797aaa3f8a8d9db9226cd170fd8168dd2ee23922cff3ea2542d96de7da2cb74.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/helper-manifest-win32-x64-9797aaa3f8a8d9db9226cd170fd8168dd2ee23922cff3ea2542d96de7da2cb74.json",
+        "size": 222635,
+        "sha256": "47d2196d1d5aab23d5d2b4f6cfc28e2652b546751746eace11434749524fec22"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "native-verification.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/native-verification.json",
+        "size": 17642,
+        "sha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "release-manifest.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/release-manifest.json",
+        "size": 1254,
+        "sha256": "f1f0bb173e5a64570b469b4d4d96e6a0cc60130e108307ae8d64e51cd96dd17c"
+      },
+      {
+        "target": "shared",
+        "role": "verification",
+        "os": "shared",
+        "arch": "none",
+        "format": "md",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "RELEASE-VERIFICATION.md",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/RELEASE-VERIFICATION.md",
+        "size": 478,
+        "sha256": "661fae568221c5df90777e4c7091bd1f68e01a95ad45aea99ba0e032a901b0ea"
+      },
+      {
+        "target": "shared",
+        "role": "checksum",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "SHA256SUMS-FIRST-PARTY.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/SHA256SUMS-FIRST-PARTY.txt",
+        "size": 3228,
+        "sha256": "c1d50eea7e9e04053729a19adcaff2eae110d95d09644f98664c5fbf4d4d2a0d"
+      },
+      {
+        "target": "linux-x64.deb",
+        "role": "installer",
+        "os": "linux",
+        "arch": "x64",
+        "format": "deb",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "Linux x64; package dependencies apply",
+        "version": "0.5.0-beta.92",
+        "filename": "Sym-0.5.0-beta.92-linux-amd64.deb",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/Sym-0.5.0-beta.92-linux-amd64.deb",
+        "size": 158672808,
+        "sha256": "89dbe74958cd3e07212fa5942939d2b4516ea0e6440c7191f2995c9d20a926a4"
+      },
+      {
+        "target": "linux-x64.AppImage",
+        "role": "installer",
+        "os": "linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "Linux x64; package dependencies apply",
+        "version": "0.5.0-beta.92",
+        "filename": "Sym-0.5.0-beta.92-linux-x86_64.AppImage",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/Sym-0.5.0-beta.92-linux-x86_64.AppImage",
+        "size": 199370718,
+        "sha256": "db6e73b0e6add85910f300c4536cc5254302a8a26fbc5c58e9fde3af9713daa8"
+      },
+      {
+        "target": "macos-arm64.dmg",
+        "role": "installer",
+        "os": "macos",
+        "arch": "arm64",
+        "format": "dmg",
+        "signing": {
+          "status": "verified",
+          "notarized": true,
+          "evidenceSha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3"
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "macOS preview; minimum OS version not independently qualified",
+        "version": "0.5.0-beta.92",
+        "filename": "Sym-0.5.0-beta.92-macos-arm64.dmg",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/Sym-0.5.0-beta.92-macos-arm64.dmg",
+        "size": 225958216,
+        "sha256": "c5009fc2f42bca8aa797df0c41288fab2d7a118ef24fb94e902bd2cdf55ffd04"
+      },
+      {
+        "target": "macos-arm64.dmg",
+        "role": "updater",
+        "os": "macos",
+        "arch": "arm64",
+        "format": "zip",
+        "signing": {
+          "status": "verified",
+          "notarized": true,
+          "evidenceSha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3"
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "macOS preview; minimum OS version not independently qualified",
+        "version": "0.5.0-beta.92",
+        "filename": "Sym-0.5.0-beta.92-macos-arm64.zip",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/Sym-0.5.0-beta.92-macos-arm64.zip",
+        "size": 195137056,
+        "sha256": "997ee745b4a9f9afad077dd0a088f3f2ea803af397a32f74c9f51c0b631c6074"
+      },
+      {
+        "target": "macos-x64.dmg",
+        "role": "installer",
+        "os": "macos",
+        "arch": "x64",
+        "format": "dmg",
+        "signing": {
+          "status": "verified",
+          "notarized": true,
+          "evidenceSha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3"
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "macOS preview; minimum OS version not independently qualified",
+        "version": "0.5.0-beta.92",
+        "filename": "Sym-0.5.0-beta.92-macos-x64.dmg",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/Sym-0.5.0-beta.92-macos-x64.dmg",
+        "size": 232534520,
+        "sha256": "eedbdd3421bd1ce205e1270425b97870b811be2d4716943fd2a008347b1c046b"
+      },
+      {
+        "target": "macos-x64.dmg",
+        "role": "updater",
+        "os": "macos",
+        "arch": "x64",
+        "format": "zip",
+        "signing": {
+          "status": "verified",
+          "notarized": true,
+          "evidenceSha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3"
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "macOS preview; minimum OS version not independently qualified",
+        "version": "0.5.0-beta.92",
+        "filename": "Sym-0.5.0-beta.92-macos-x64.zip",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/Sym-0.5.0-beta.92-macos-x64.zip",
+        "size": 202665588,
+        "sha256": "ea0cde2ff53d0be8491494a3397189e7b378a8e73fe7639ff7fe4a7b40514c0c"
+      },
+      {
+        "target": "windows-x64.exe",
+        "role": "installer",
+        "os": "windows",
+        "arch": "x64",
+        "format": "exe",
+        "signing": {
+          "status": "unsigned",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "Windows x64 preview; minimum OS version not independently qualified",
+        "version": "0.5.0-beta.92",
+        "filename": "Sym-Setup-0.5.0-beta.92-windows-x64.exe",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/Sym-Setup-0.5.0-beta.92-windows-x64.exe",
+        "size": 263342988,
+        "sha256": "9797aaa3f8a8d9db9226cd170fd8168dd2ee23922cff3ea2542d96de7da2cb74"
+      },
+      {
+        "target": "windows-x64.exe",
+        "role": "updater",
+        "os": "windows",
+        "arch": "x64",
+        "format": "blockmap",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "sym.management.v1"
+        ],
+        "minimumOS": "Windows x64 preview; minimum OS version not independently qualified",
+        "version": "0.5.0-beta.92",
+        "filename": "Sym-Setup-0.5.0-beta.92-windows-x64.exe.blockmap",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/Sym-Setup-0.5.0-beta.92-windows-x64.exe.blockmap",
+        "size": 265993,
+        "sha256": "0207dd786a105ce13a0f522b92f81c2bae27fd028f3d67b74f99ec3d3a5b71da"
+      },
+      {
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "THIRD-PARTY-NOTICES-PART1.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/THIRD-PARTY-NOTICES-PART1.txt",
+        "size": 12582912,
+        "sha256": "f11f24942390e93348c7986b522cb37b839bd1af4d83f7a6be851b82adae1f82"
+      },
+      {
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "THIRD-PARTY-NOTICES-PART2.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/THIRD-PARTY-NOTICES-PART2.txt",
+        "size": 12582912,
+        "sha256": "a7a15b486060994acfeb0d4653715f54f30db76242995445ffa164cd19b50cc1"
+      },
+      {
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "THIRD-PARTY-NOTICES-PART3.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/THIRD-PARTY-NOTICES-PART3.txt",
+        "size": 12582912,
+        "sha256": "453cd3c3be650567ad57d43356496f5ce566bf08038ad340c347592f9e870fc5"
+      },
+      {
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "THIRD-PARTY-NOTICES-PART4.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/THIRD-PARTY-NOTICES-PART4.txt",
+        "size": 6824421,
+        "sha256": "a134d3458dddb0960dc6a533d2cda389f11259d3ad7f1abf01de3b19c932a3a2"
+      },
+      {
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "json",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "third-party-notices-provenance.json",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/third-party-notices-provenance.json",
+        "size": 111193,
+        "sha256": "79c77ebb2751be7ee4134d909d1acfa19791b6cad564f7e984279d57fc8534e7"
+      },
+      {
+        "target": "shared",
+        "role": "notice",
+        "os": "shared",
+        "arch": "none",
+        "format": "txt",
+        "signing": {
+          "status": "not-applicable",
+          "notarized": false,
+          "evidenceSha256": null
+        },
+        "apiCompatibility": [
+          "release-metadata-1"
+        ],
+        "minimumOS": "Not applicable",
+        "version": "0.5.0-beta.92",
+        "filename": "THIRD-PARTY-NOTICES.txt",
+        "url": "https://downloads.sym.so/releases/0.5.0-beta.92/THIRD-PARTY-NOTICES.txt",
+        "size": 208,
+        "sha256": "57c6887578d15ca89d7ceb3f5b47d18a57df64d6590f2118c298cf02721bad7c"
+      }
+    ]
+  },
+  "approvedAssets": [
+    {
+      "name": "RELEASE-VERIFICATION.md",
+      "id": 838489510,
+      "size": 478,
+      "sha256": "661fae568221c5df90777e4c7091bd1f68e01a95ad45aea99ba0e032a901b0ea"
+    },
+    {
+      "name": "SHA256SUMS-FIRST-PARTY.txt",
+      "id": 838489517,
+      "size": 3228,
+      "sha256": "c1d50eea7e9e04053729a19adcaff2eae110d95d09644f98664c5fbf4d4d2a0d"
+    },
+    {
+      "name": "Sym-0.5.0-beta.92-linux-amd64.deb",
+      "id": 838489513,
+      "size": 158672808,
+      "sha256": "89dbe74958cd3e07212fa5942939d2b4516ea0e6440c7191f2995c9d20a926a4"
+    },
+    {
+      "name": "Sym-0.5.0-beta.92-linux-x86_64.AppImage",
+      "id": 838489511,
+      "size": 199370718,
+      "sha256": "db6e73b0e6add85910f300c4536cc5254302a8a26fbc5c58e9fde3af9713daa8"
+    },
+    {
+      "name": "Sym-0.5.0-beta.92-macos-arm64.dmg",
+      "id": 838489508,
+      "size": 225958216,
+      "sha256": "c5009fc2f42bca8aa797df0c41288fab2d7a118ef24fb94e902bd2cdf55ffd04"
+    },
+    {
+      "name": "Sym-0.5.0-beta.92-macos-arm64.zip",
+      "id": 838489616,
+      "size": 195137056,
+      "sha256": "997ee745b4a9f9afad077dd0a088f3f2ea803af397a32f74c9f51c0b631c6074"
+    },
+    {
+      "name": "Sym-0.5.0-beta.92-macos-x64.dmg",
+      "id": 838489604,
+      "size": 232534520,
+      "sha256": "eedbdd3421bd1ce205e1270425b97870b811be2d4716943fd2a008347b1c046b"
+    },
+    {
+      "name": "Sym-0.5.0-beta.92-macos-x64.zip",
+      "id": 838494830,
+      "size": 202665588,
+      "sha256": "ea0cde2ff53d0be8491494a3397189e7b378a8e73fe7639ff7fe4a7b40514c0c"
+    },
+    {
+      "name": "Sym-Setup-0.5.0-beta.92-windows-x64.exe",
+      "id": 838496057,
+      "size": 263342988,
+      "sha256": "9797aaa3f8a8d9db9226cd170fd8168dd2ee23922cff3ea2542d96de7da2cb74"
+    },
+    {
+      "name": "Sym-Setup-0.5.0-beta.92-windows-x64.exe.blockmap",
+      "id": 838500259,
+      "size": 265993,
+      "sha256": "0207dd786a105ce13a0f522b92f81c2bae27fd028f3d67b74f99ec3d3a5b71da"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES-PART1.txt",
+      "id": 838500337,
+      "size": 12582912,
+      "sha256": "f11f24942390e93348c7986b522cb37b839bd1af4d83f7a6be851b82adae1f82"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES-PART2.txt",
+      "id": 838500621,
+      "size": 12582912,
+      "sha256": "a7a15b486060994acfeb0d4653715f54f30db76242995445ffa164cd19b50cc1"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES-PART3.txt",
+      "id": 838501072,
+      "size": 12582912,
+      "sha256": "453cd3c3be650567ad57d43356496f5ce566bf08038ad340c347592f9e870fc5"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES-PART4.txt",
+      "id": 838501329,
+      "size": 6824421,
+      "sha256": "a134d3458dddb0960dc6a533d2cda389f11259d3ad7f1abf01de3b19c932a3a2"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.txt",
+      "id": 838501556,
+      "size": 208,
+      "sha256": "57c6887578d15ca89d7ceb3f5b47d18a57df64d6590f2118c298cf02721bad7c"
+    },
+    {
+      "name": "beta-AppImage-linux.yml",
+      "id": 838501646,
+      "size": 461,
+      "sha256": "95a7648350b03f7b028b0479c1a49b0ff174f833752784440ff7a429c39172fa"
+    },
+    {
+      "name": "beta-arm64-mac.yml",
+      "id": 838501705,
+      "size": 644,
+      "sha256": "19ce314e6691b009fae9ef3791c68b7eddc51f6ea89966abfb5b98b2ca8a7b49"
+    },
+    {
+      "name": "beta-deb-linux.yml",
+      "id": 838501802,
+      "size": 449,
+      "sha256": "7d0868ad161673b41fbcc9b1586e17674f9f9a973a83e2c24da2ce07fc27a921"
+    },
+    {
+      "name": "beta-x64-mac.yml",
+      "id": 838501861,
+      "size": 638,
+      "sha256": "30dfcf0fe47498aa5a8523a32c1c65d70061dba977cdde1252b7cc30b14892e1"
+    },
+    {
+      "name": "beta.yml",
+      "id": 838501920,
+      "size": 461,
+      "sha256": "b8c65bfe8046e0e262053cc2432ca1396858ddc6c790c729643ca4be9cb1478e"
+    },
+    {
+      "name": "helper-manifest-darwin-arm64-997ee745b4a9f9afad077dd0a088f3f2ea803af397a32f74c9f51c0b631c6074.json",
+      "id": 838501979,
+      "size": 918581,
+      "sha256": "96bac0718e6d6aa975f99fadcb3a52f5c0db8442bdf7bce5fd7c3636ca98c403"
+    },
+    {
+      "name": "helper-manifest-darwin-arm64-c5009fc2f42bca8aa797df0c41288fab2d7a118ef24fb94e902bd2cdf55ffd04.json",
+      "id": 838502020,
+      "size": 918581,
+      "sha256": "b954d142dec995c2a3d56fb7532b1ff4790b5e46ff537f3608174f64d6963323"
+    },
+    {
+      "name": "helper-manifest-darwin-x64-ea0cde2ff53d0be8491494a3397189e7b378a8e73fe7639ff7fe4a7b40514c0c.json",
+      "id": 838502101,
+      "size": 918575,
+      "sha256": "1248149dea94f79b1b51bdb3f0c26dea1ab02b9d93ceab912d42117904395f98"
+    },
+    {
+      "name": "helper-manifest-darwin-x64-eedbdd3421bd1ce205e1270425b97870b811be2d4716943fd2a008347b1c046b.json",
+      "id": 838502204,
+      "size": 918575,
+      "sha256": "fa1a8f551918369f24692ca3596fa676090b2e9cd58f6384748ef7b756712740"
+    },
+    {
+      "name": "helper-manifest-linux-x64-89dbe74958cd3e07212fa5942939d2b4516ea0e6440c7191f2995c9d20a926a4.json",
+      "id": 838502308,
+      "size": 813366,
+      "sha256": "78681418558956e539208bb416f738fff2ddef57eb10b22405874297996d6be5"
+    },
+    {
+      "name": "helper-manifest-linux-x64-db6e73b0e6add85910f300c4536cc5254302a8a26fbc5c58e9fde3af9713daa8.json",
+      "id": 838502406,
+      "size": 814557,
+      "sha256": "4bdb5fc878ca06029932995d56ec62a07a42104c56655225199446950d2fe9bf"
+    },
+    {
+      "name": "helper-manifest-win32-x64-9797aaa3f8a8d9db9226cd170fd8168dd2ee23922cff3ea2542d96de7da2cb74.json",
+      "id": 838502506,
+      "size": 222635,
+      "sha256": "47d2196d1d5aab23d5d2b4f6cfc28e2652b546751746eace11434749524fec22"
+    },
+    {
+      "name": "native-verification.json",
+      "id": 838502589,
+      "size": 17642,
+      "sha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3"
+    },
+    {
+      "name": "release-manifest.json",
+      "id": 838502699,
+      "size": 1254,
+      "sha256": "f1f0bb173e5a64570b469b4d4d96e6a0cc60130e108307ae8d64e51cd96dd17c"
+    },
+    {
+      "name": "third-party-notices-provenance.json",
+      "id": 838502820,
+      "size": 111193,
+      "sha256": "79c77ebb2751be7ee4134d909d1acfa19791b6cad564f7e984279d57fc8534e7"
+    }
+  ],
+  "excludedAssets": [],
+  "evidence": [
+    {
+      "file": "0.5.0-beta.92-native-platforms.json",
+      "sha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3"
+    }
+  ]
+}
