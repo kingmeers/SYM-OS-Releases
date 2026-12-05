@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.90",
+    "preview": "0.5.0-beta.91",
     "stable": null,
-    "windows_preview": "0.5.0-beta.90"
+    "windows_preview": "0.5.0-beta.91"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.91",
+      "tag": "v0.5.0-beta.91",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.91/RELEASE-VERIFICATION.md",
+      "source_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.91-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.91/Sym-0.5.0-beta.91-linux-amd64.deb",
+          "sha256": "dacbce6a4b72774b668e14402d14a65c59ea0af8d3654e422244202d1fe8082e",
+          "size_bytes": 158674428,
+          "source_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "runtime_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.91-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.91/Sym-0.5.0-beta.91-linux-x86_64.AppImage",
+          "sha256": "ac19c2b77dc662d2e7a7c5b35a6d3c34e2c21879eaba45fd87f31df497bd58c2",
+          "size_bytes": 199370756,
+          "source_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "runtime_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.91-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.91/Sym-0.5.0-beta.91-macos-arm64.dmg",
+          "sha256": "fbf546ad1967625b2b5de9d7d5d42d80eff0c8ee9f2f75af9607788ade69a992",
+          "size_bytes": 229078820,
+          "source_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "runtime_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.91-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.91/Sym-0.5.0-beta.91-macos-x64.dmg",
+          "sha256": "815810d7dc3007287407f860abcc5d1628941a1bcba2f0f82e59f6acb011f233",
+          "size_bytes": 234123495,
+          "source_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "runtime_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.91-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.91/Sym-Setup-0.5.0-beta.91-windows-x64.exe",
+          "sha256": "dbbb338058ef229fadbc9490e25c8704e5f622ab0b9b28013117666d50e2adf8",
+          "size_bytes": 263343314,
+          "source_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "runtime_commit": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Keep sign-in stable, choose visible apps per installation, and improve approvals, scrolling and sidebar rendering. Final owned-helper acceptance is separate from immutable prepublication evidence. Windows preview installer is unsigned; customer-wide acceptance is not claimed."
+    },
     {
       "version": "0.5.0-beta.90",
       "tag": "v0.5.0-beta.90",
