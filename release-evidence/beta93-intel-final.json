@@ -1,0 +1,18 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "intel",
+  "testFamily": "final",
+  "originalPrivateReceiptSha256": "0b2dad9a3a31acfb5edcadbad39f1210de5ec689171eeb5606100569902dbcd2",
+  "result": {
+    "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+    "version": "0.5.0-beta.93",
+    "arch": "x64",
+    "suite": true,
+    "network": true,
+    "hiddenWindow": true,
+    "payloadParity": true,
+    "dmgSha256": "207fd0c87999b6f973cc3dc2be4b1bbfd784884059e15e619a6e3a54eded243d"
+  }
+}

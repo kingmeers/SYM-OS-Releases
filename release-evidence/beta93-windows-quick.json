@@ -1,0 +1,22 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "windows",
+  "testFamily": "quick",
+  "originalPrivateReceiptSha256": "a3b3dc38a99e36a06fc5869069cfdf3653dd241fe49e3b5c4cc04bc93aea6139",
+  "result": {
+    "platform": "win32",
+    "arch": "x64",
+    "checks": [
+      "sandbox and active-display placement",
+      "Escape hides",
+      "blur hides"
+    ],
+    "stage": "complete",
+    "version": "0.5.0-beta.93",
+    "ok": true,
+    "nativeShortcut": "not_run",
+    "registered": true
+  }
+}

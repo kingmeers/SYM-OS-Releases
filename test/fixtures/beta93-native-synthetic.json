@@ -1,0 +1,435 @@
+{
+  "version": "0.5.0-beta.93",
+  "runtime_source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "source_merge": "60c2fd922d46373fb65a492df3b251c538b304ba",
+  "ci_source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "ci_run": 47915843332,
+  "qualificationPhase": "scoped_native_dependency_equivalence",
+  "channelPromotionQualified": false,
+  "customerAcceptance": false,
+  "dependencyEquivalenceSha256": "8a2195f3ebb984bce8ea21e057ff4d87e964eeeac1614bcfad1d7955dc540d7e",
+  "cached_dependency_acceptance": {
+    "scope": "Cached beta92 dependency qualification only; not fresh helper or Chrome host status",
+    "source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+    "fileCount": 325,
+    "evidenceSha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3",
+    "helperBaselines": {
+      "linux": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "aab64a21e428e15886e6e41e946570b890cd89f4da4fac4c97231d9186f9ebc7"
+      },
+      "windows": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "5f2d2041b0aa67970f9b9b4245ee6c5cef38b3ca4e71f675d2eeba9206b0ff0f"
+      },
+      "intel": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "6d34e9b45c831a23aab41ee99b16ad4252dfad02442f1f8112303d9b43b3fab2"
+      },
+      "silicon": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "14814d361720e37f3c291f0283648360f9136cdb6f5e7a11f5b312d70f84709a"
+      }
+    },
+    "chrome": {
+      "platforms": {
+        "linux": {
+          "version": "0.4.0",
+          "generation": 3,
+          "state": "current",
+          "installed": true,
+          "enabled": true,
+          "available": true
+        },
+        "windows": {
+          "version": "0.4.0",
+          "generation": 3,
+          "state": "current",
+          "installed": true,
+          "enabled": true,
+          "available": true
+        },
+        "intel": {
+          "version": "0.4.0",
+          "generation": 3,
+          "state": "current",
+          "installed": true,
+          "enabled": true,
+          "available": true
+        },
+        "silicon": {
+          "version": "0.4.0",
+          "generation": 3,
+          "state": "current",
+          "installed": true,
+          "enabled": true,
+          "available": true
+        }
+      },
+      "connectorSpec": 113,
+      "sourceReceiptSha256": "f482d3303e0082e3c4b05926449950ca3b8244470007738281cab6c451d98c2e",
+      "sourceReceiptScope": "Aggregate bound to four independently verified device receipts."
+    }
+  },
+  "platform_acceptance": {
+    "linux": {
+      "ready": true,
+      "version": "0.5.0-beta.93",
+      "archiveSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "checks": [
+        {
+          "name": "installed-resources",
+          "ok": true
+        },
+        {
+          "name": "installed-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-plugin-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-readable",
+          "ok": true
+        },
+        {
+          "name": "installed-quick",
+          "ok": true
+        },
+        {
+          "name": "installed-visibility",
+          "ok": true
+        },
+        {
+          "name": "installed-design-pick",
+          "ok": true
+        },
+        {
+          "name": "installed-approval",
+          "ok": true
+        },
+        {
+          "name": "installed-notices",
+          "ok": true
+        }
+      ],
+      "evidence": {
+        "suite": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "resources": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "final": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "quick": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "hidden": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "pass_regressions": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    "windows": {
+      "ready": true,
+      "version": "0.5.0-beta.93",
+      "archiveSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "checks": [
+        {
+          "name": "installed-resources",
+          "ok": true
+        },
+        {
+          "name": "installed-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-plugin-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-readable",
+          "ok": true
+        },
+        {
+          "name": "installed-quick",
+          "ok": true
+        },
+        {
+          "name": "installed-visibility",
+          "ok": true
+        },
+        {
+          "name": "installed-design-pick",
+          "ok": true
+        },
+        {
+          "name": "installed-approval",
+          "ok": true
+        },
+        {
+          "name": "installed-notices",
+          "ok": true
+        }
+      ],
+      "evidence": {
+        "suite": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "resources": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "final": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "quick": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "hidden": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "pass_regressions": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    "intel": {
+      "ready": true,
+      "version": "0.5.0-beta.93",
+      "archiveSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "checks": [
+        {
+          "name": "installed-resources",
+          "ok": true
+        },
+        {
+          "name": "installed-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-plugin-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-readable",
+          "ok": true
+        },
+        {
+          "name": "installed-quick",
+          "ok": true
+        },
+        {
+          "name": "installed-visibility",
+          "ok": true
+        },
+        {
+          "name": "installed-design-pick",
+          "ok": true
+        },
+        {
+          "name": "installed-approval",
+          "ok": true
+        },
+        {
+          "name": "installed-notices",
+          "ok": true
+        }
+      ],
+      "evidence": {
+        "suite": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "resources": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "final": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "quick": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "hidden": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "pass_regressions": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    "silicon": {
+      "ready": true,
+      "version": "0.5.0-beta.93",
+      "archiveSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "checks": [
+        {
+          "name": "installed-resources",
+          "ok": true
+        },
+        {
+          "name": "installed-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-plugin-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-readable",
+          "ok": true
+        },
+        {
+          "name": "installed-quick",
+          "ok": true
+        },
+        {
+          "name": "installed-visibility",
+          "ok": true
+        },
+        {
+          "name": "installed-design-pick",
+          "ok": true
+        },
+        {
+          "name": "installed-approval",
+          "ok": true
+        },
+        {
+          "name": "installed-notices",
+          "ok": true
+        }
+      ],
+      "evidence": {
+        "suite": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "resources": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "final": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "quick": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "hidden": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "pass_regressions": {
+          "file": "fixture.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    }
+  },
+  "ci_jobs": [
+    {
+      "name": "policy (ubuntu-latest)",
+      "conclusion": "success"
+    },
+    {
+      "name": "policy (macos-15-intel)",
+      "conclusion": "success"
+    },
+    {
+      "name": "policy (windows-latest)",
+      "conclusion": "success"
+    }
+  ],
+  "live_arm_acceptance": {
+    "installed": true,
+    "readOnlyBrowser": true,
+    "accountPreserved": true,
+    "evidenceSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "mac_notarization": {
+    "arm64": {
+      "trustVerified": true,
+      "app": {
+        "status": "Accepted"
+      },
+      "dmg": {
+        "status": "Accepted"
+      }
+    },
+    "x64": {
+      "trustVerified": true,
+      "app": {
+        "status": "Accepted"
+      },
+      "dmg": {
+        "status": "Accepted"
+      }
+    }
+  },
+  "backend_parser_acceptance": {
+    "source": "c9c76287d1e6a6c7bdfcc82f0ef14ebac6df2932",
+    "ready": true,
+    "target": "production",
+    "nativeTrafficVerified": true,
+    "credentialGuardsVerified": true
+  }
+}

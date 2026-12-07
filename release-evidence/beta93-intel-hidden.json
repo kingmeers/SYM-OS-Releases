@@ -1,0 +1,38 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "intel",
+  "testFamily": "hidden",
+  "originalPrivateReceiptSha256": "18b9ebdd96e046917ee52e15f166a3aaec903a290daa5d27c177eab3002a1a74",
+  "result": {
+    "version": "0.5.0-beta.93",
+    "first": {
+      "gets": 1,
+      "cloud": 0,
+      "snapshots": 0,
+      "visible": false
+    },
+    "hidden": {
+      "gets": 2,
+      "cloud": 0,
+      "snapshots": 0,
+      "passes": 0,
+      "deletedCount": 1
+    },
+    "shown": {
+      "gets": 2,
+      "cloud": 1,
+      "snapshots": 1,
+      "visible": true
+    },
+    "afterSleepGap": {
+      "gets": 3,
+      "cloud": 2,
+      "snapshots": 1
+    },
+    "realWindowVisibility": true,
+    "clockAdvanced": true,
+    "productionRequests": 0
+  }
+}

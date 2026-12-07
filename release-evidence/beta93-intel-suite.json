@@ -1,0 +1,90 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "intel",
+  "testFamily": "suite",
+  "originalPrivateReceiptSha256": "e3bf7e0a0eadf232cd00d817335cfe8487d4d7cc0a26b3b43dcb3d39c8f80c45",
+  "result": {
+    "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+    "version": "0.5.0-beta.93",
+    "platform": "darwin",
+    "arch": "x64",
+    "syntheticAccount": true,
+    "liveAccountAcceptance": false,
+    "stages": [
+      {
+        "name": "installed-resources",
+        "status": "passed",
+        "startedAt": "2026-12-07T21:37:17.591Z",
+        "exitCode": 0,
+        "signal": null,
+        "finishedAt": "2026-12-07T21:37:46.951Z"
+      },
+      {
+        "name": "installed-ui",
+        "status": "passed",
+        "startedAt": "2026-12-07T21:37:47.104Z",
+        "exitCode": 0,
+        "signal": null,
+        "finishedAt": "2026-12-07T21:38:13.166Z"
+      },
+      {
+        "name": "installed-plugin-ui",
+        "status": "passed",
+        "startedAt": "2026-12-07T21:38:13.167Z",
+        "exitCode": 0,
+        "signal": null,
+        "finishedAt": "2026-12-07T21:38:39.425Z"
+      },
+      {
+        "name": "installed-readable",
+        "status": "passed",
+        "startedAt": "2026-12-07T21:38:39.426Z",
+        "exitCode": 0,
+        "signal": null,
+        "finishedAt": "2026-12-07T21:38:45.426Z"
+      },
+      {
+        "name": "installed-quick",
+        "status": "passed",
+        "startedAt": "2026-12-07T21:38:45.427Z",
+        "exitCode": 0,
+        "signal": null,
+        "finishedAt": "2026-12-07T21:38:53.260Z"
+      },
+      {
+        "name": "installed-visibility",
+        "status": "passed",
+        "startedAt": "2026-12-07T21:38:53.261Z",
+        "exitCode": 0,
+        "signal": null,
+        "finishedAt": "2026-12-07T21:39:00.550Z"
+      },
+      {
+        "name": "installed-design-pick",
+        "status": "passed",
+        "startedAt": "2026-12-07T21:39:00.550Z",
+        "exitCode": 0,
+        "signal": null,
+        "finishedAt": "2026-12-07T21:39:06.301Z"
+      },
+      {
+        "name": "installed-approval",
+        "status": "passed",
+        "startedAt": "2026-12-07T21:39:06.315Z",
+        "exitCode": 0,
+        "signal": null,
+        "finishedAt": "2026-12-07T21:39:27.228Z"
+      },
+      {
+        "name": "installed-notices",
+        "status": "passed",
+        "startedAt": "2026-12-07T21:39:27.245Z",
+        "exitCode": 0,
+        "signal": null,
+        "finishedAt": "2026-12-07T21:39:27.895Z"
+      }
+    ]
+  }
+}

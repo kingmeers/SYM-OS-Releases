@@ -1,0 +1,24 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "windows",
+  "testFamily": "pass_regressions",
+  "originalPrivateReceiptSha256": "398e3e58f90c26e4dc9532767a3021803f4f0860f503dd334e57fabda9cb8aed",
+  "result": {
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "securityCases": [
+      "\u2714 hidden maintenance runs silent reconciliation without presentation or cloud settings work (2.2563ms)",
+      "\u2714 five-second snapshots keep Pass inventory local for five minutes (6.8965ms)",
+      "\u2714 inventory is isolated by account/device credential and errors are never cached (1.0121ms)",
+      "\u2714 create and revoke mutations invalidate inventory immediately (1.2196ms)",
+      "\u2714 account switch while inventory loads cannot expose old-account metadata (0.4972ms)",
+      "\u2714 silent maintenance expires cached inventory and removes revoked local keys without a snapshot (0.5305ms)",
+      "\u2714 account switch during local deletion cannot overwrite the new account keys (0.2704ms)",
+      "\u2714 failed inventory fetch never deletes local keys (2.1891ms)",
+      "\u2714 invalidation after inventory resolution fences reconciliation before any local deletion (0.3227ms)"
+    ]
+  }
+}

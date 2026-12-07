@@ -1,0 +1,26 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "intel",
+  "testFamily": "pass_regressions",
+  "originalPrivateReceiptSha256": "86f323ee072645c9a2e88c99b3e79d4850dd178300f2960775bd9edec2a374ff",
+  "result": {
+    "passed": 106,
+    "failed": 0,
+    "skipped": 0,
+    "securityCases": [
+      "\u2714 hidden maintenance runs silent reconciliation without presentation or cloud settings work (79.230843ms)",
+      "\u2714 management exposure inventory states exact local CLI recovery prerequisites (1.55462ms)",
+      "\u2714 account switch or unverified connection cannot report completed (0.305003ms)",
+      "\u2714 five-second snapshots keep Pass inventory local for five minutes (9.850145ms)",
+      "\u2714 inventory is isolated by account/device credential and errors are never cached (1.42001ms)",
+      "\u2714 create and revoke mutations invalidate inventory immediately (1.548978ms)",
+      "\u2714 account switch while inventory loads cannot expose old-account metadata (0.516241ms)",
+      "\u2714 silent maintenance expires cached inventory and removes revoked local keys without a snapshot (0.744405ms)",
+      "\u2714 account switch during local deletion cannot overwrite the new account keys (0.294713ms)",
+      "\u2714 failed inventory fetch never deletes local keys (19.426673ms)",
+      "\u2714 invalidation after inventory resolution fences reconciliation before any local deletion (0.314038ms)"
+    ]
+  }
+}

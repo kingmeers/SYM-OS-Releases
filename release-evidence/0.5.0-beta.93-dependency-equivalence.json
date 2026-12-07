@@ -1,0 +1,1344 @@
+{
+  "baseline_source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+  "candidate_source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "scopes": [
+    "gui/admin",
+    "gui/plugin-adapters",
+    "extension",
+    "connector",
+    "src",
+    "native"
+  ],
+  "files": {
+    "gui/admin/configuration-path.js": {
+      "baseline": "ae0d9a72a4e6a75b4ee72490fd1dac303486e51744e63ed157c8d92a693f440c",
+      "candidate": "ae0d9a72a4e6a75b4ee72490fd1dac303486e51744e63ed157c8d92a693f440c"
+    },
+    "gui/admin/enroll-service.js": {
+      "baseline": "fc3381472175ef244638bb322f91fd0e5514af23f22ecea046dce6d34a64af07",
+      "candidate": "fc3381472175ef244638bb322f91fd0e5514af23f22ecea046dce6d34a64af07"
+    },
+    "gui/admin/enrollment-status.js": {
+      "baseline": "57c77ad068a17194eb649f8f51ae7be596e20c8b1bf82734820b66409c95fd9e",
+      "candidate": "57c77ad068a17194eb649f8f51ae7be596e20c8b1bf82734820b66409c95fd9e"
+    },
+    "gui/admin/helper-client.js": {
+      "baseline": "fc247d37e2ea945a3f72ee61f8b1aed61d32b1ff0ce88c8049f751ae316a00b7",
+      "candidate": "fc247d37e2ea945a3f72ee61f8b1aed61d32b1ff0ce88c8049f751ae316a00b7"
+    },
+    "gui/admin/helper-controller.js": {
+      "baseline": "a591bae3a952db1c67b2084c850b6f9cddfc3cd7a543fa88df600cadf84d557d",
+      "candidate": "a591bae3a952db1c67b2084c850b6f9cddfc3cd7a543fa88df600cadf84d557d"
+    },
+    "gui/admin/helper-identity.js": {
+      "baseline": "eeb2e68275a4762d7483a1555247b833c0f95032b2b612d024ebb5e4f298013a",
+      "candidate": "eeb2e68275a4762d7483a1555247b833c0f95032b2b612d024ebb5e4f298013a"
+    },
+    "gui/admin/helper-runtime.js": {
+      "baseline": "3bd98f5d72ef5a14f97ef02e51c64a6c1da39cf222e623a5ad76a655f1fb3810",
+      "candidate": "3bd98f5d72ef5a14f97ef02e51c64a6c1da39cf222e623a5ad76a655f1fb3810"
+    },
+    "gui/admin/helper-server.js": {
+      "baseline": "e95626313d269ace871a6eec8324aa8ad1596f8be6dcc7ea0ae86eccd6121b4a",
+      "candidate": "e95626313d269ace871a6eec8324aa8ad1596f8be6dcc7ea0ae86eccd6121b4a"
+    },
+    "gui/admin/helper-service.js": {
+      "baseline": "b445efd1b4736af3569cbc8d8b41a08354e4bf5f1bf5e8d8d3840c5a7e87ecb4",
+      "candidate": "b445efd1b4736af3569cbc8d8b41a08354e4bf5f1bf5e8d8d3840c5a7e87ecb4"
+    },
+    "gui/admin/install-linux.sh": {
+      "baseline": "ddccdec6e500e42e531eea103b6efac37db07aff19e1560515bea452e25e3366",
+      "candidate": "ddccdec6e500e42e531eea103b6efac37db07aff19e1560515bea452e25e3366"
+    },
+    "gui/admin/installed-configuration.js": {
+      "baseline": "ed15bfdcab4a1650baa77ea65032f97a1ce09d7ca3e635d41e0a092e5b880bd5",
+      "candidate": "ed15bfdcab4a1650baa77ea65032f97a1ce09d7ca3e635d41e0a092e5b880bd5"
+    },
+    "gui/admin/installed-management.js": {
+      "baseline": "9a19f6b40f7d1e44210bb11170c57a96b21ad0598a68c5d70a3580a92b3863ff",
+      "candidate": "9a19f6b40f7d1e44210bb11170c57a96b21ad0598a68c5d70a3580a92b3863ff"
+    },
+    "gui/admin/linux-enrollment-runtime.js": {
+      "baseline": "5bac14f3de500697ef6414a7952568c170503ceeefb4ed911eecc5bb6dde6797",
+      "candidate": "5bac14f3de500697ef6414a7952568c170503ceeefb4ed911eecc5bb6dde6797"
+    },
+    "gui/admin/linux-enrollment.js": {
+      "baseline": "e1ee3586993a1cc07d6fc7fd5876a99e07e0b5ca9cb1763925af674b48043ab7",
+      "candidate": "e1ee3586993a1cc07d6fc7fd5876a99e07e0b5ca9cb1763925af674b48043ab7"
+    },
+    "gui/admin/mac-enrollment.js": {
+      "baseline": "a61227ec388f86d950f96f6e2505689ec4ce0efd37e1e1ecba19a0fef27f676b",
+      "candidate": "a61227ec388f86d950f96f6e2505689ec4ce0efd37e1e1ecba19a0fef27f676b"
+    },
+    "gui/admin/management-route.js": {
+      "baseline": "201e40e7f48ea11f0bc1718557022a88b58fccbbf7f50010f5dc404c5e0d03b3",
+      "candidate": "201e40e7f48ea11f0bc1718557022a88b58fccbbf7f50010f5dc404c5e0d03b3"
+    },
+    "gui/admin/physical-fs.js": {
+      "baseline": "8177be01fce2630b684d2114b809c878bfbcf095e6efa52f539fb4a1ae563283",
+      "candidate": "8177be01fce2630b684d2114b809c878bfbcf095e6efa52f539fb4a1ae563283"
+    },
+    "gui/admin/policy-client.js": {
+      "baseline": "a747cac726a63ceb0ba6556fd754a45c482e576fb9073c0a8b7fb7d2b6bec261",
+      "candidate": "a747cac726a63ceb0ba6556fd754a45c482e576fb9073c0a8b7fb7d2b6bec261"
+    },
+    "gui/admin/pty-process.js": {
+      "baseline": "de0f9256d4211bdf7ba78d07f21e45d5108b545f242f89ecec530ce7a6acb1dc",
+      "candidate": "de0f9256d4211bdf7ba78d07f21e45d5108b545f242f89ecec530ce7a6acb1dc"
+    },
+    "gui/admin/runtime-info.js": {
+      "baseline": "b62af14aab043123da0aca0a0de0614e0c278cbbb5fa5b9e225caa0b6243c5d9",
+      "candidate": "b62af14aab043123da0aca0a0de0614e0c278cbbb5fa5b9e225caa0b6243c5d9"
+    },
+    "gui/admin/service-entry.js": {
+      "baseline": "7227e2c32e9de394ae1666c1298e7281de6301a6092b5df9d959491f427605ac",
+      "candidate": "7227e2c32e9de394ae1666c1298e7281de6301a6092b5df9d959491f427605ac"
+    },
+    "gui/admin/shell-journal.js": {
+      "baseline": "8f8174941eb0342519918d73429b76421ddfad4671072c438fd7c2ad71fb3095",
+      "candidate": "8f8174941eb0342519918d73429b76421ddfad4671072c438fd7c2ad71fb3095"
+    },
+    "gui/admin/shell-sessions.js": {
+      "baseline": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a",
+      "candidate": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+    },
+    "gui/admin/so.sym.companion.enroll.policy": {
+      "baseline": "cd796f7dd993b6231f8bb1b848f76823bd91e040c65a99e41e10ff5a12699133",
+      "candidate": "cd796f7dd993b6231f8bb1b848f76823bd91e040c65a99e41e10ff5a12699133"
+    },
+    "gui/admin/unix-service-install.js": {
+      "baseline": "9ed1e1465d220586ac8d53e9da3d0b424a769832596e7b6890e07dca4579f40a",
+      "candidate": "9ed1e1465d220586ac8d53e9da3d0b424a769832596e7b6890e07dca4579f40a"
+    },
+    "gui/admin/unix-socket.js": {
+      "baseline": "7ac39e91d367763e03ea4f56b3d161ecb2a77e11617b4428a1a2b97fc6257c3d",
+      "candidate": "7ac39e91d367763e03ea4f56b3d161ecb2a77e11617b4428a1a2b97fc6257c3d"
+    },
+    "gui/admin/upgrade-coordinator.js": {
+      "baseline": "eac91302e5815f66cd2c42a2e8b23ff61436df336d49cbb660d2612c8eb52fa1",
+      "candidate": "eac91302e5815f66cd2c42a2e8b23ff61436df336d49cbb660d2612c8eb52fa1"
+    },
+    "gui/admin/upgrade-entry.js": {
+      "baseline": "1fd057aa8218c665d0e2337c8fa815cab35d6e3a9383ac5c333b661aa2566f10",
+      "candidate": "1fd057aa8218c665d0e2337c8fa815cab35d6e3a9383ac5c333b661aa2566f10"
+    },
+    "gui/admin/upgrade-fence.js": {
+      "baseline": "6e453d142207027936e4e5677a71d2b7be418f36dc1fe8d3e6c510b720201c5b",
+      "candidate": "6e453d142207027936e4e5677a71d2b7be418f36dc1fe8d3e6c510b720201c5b"
+    },
+    "gui/admin/upgrade-handover.js": {
+      "baseline": "96daef0ab6f0ae6b2b3157fc3989439e412e52a6a7d107b9fa931238e1c56c9b",
+      "candidate": "96daef0ab6f0ae6b2b3157fc3989439e412e52a6a7d107b9fa931238e1c56c9b"
+    },
+    "gui/admin/upgrade-job-windows.js": {
+      "baseline": "8a36233fabcf06729ab1e3752857b9833b46debc178f1b240fc585adba8bd746",
+      "candidate": "8a36233fabcf06729ab1e3752857b9833b46debc178f1b240fc585adba8bd746"
+    },
+    "gui/admin/upgrade-job.js": {
+      "baseline": "816676bca1d41cd8752fd37a5bb18297304ddde19d7987ebf50aceabf96cf9a5",
+      "candidate": "816676bca1d41cd8752fd37a5bb18297304ddde19d7987ebf50aceabf96cf9a5"
+    },
+    "gui/admin/upgrade-layout.js": {
+      "baseline": "b20627b037b8e9d02391fe1205cd6aa80381948d4bf2a167f206360349d61e21",
+      "candidate": "b20627b037b8e9d02391fe1205cd6aa80381948d4bf2a167f206360349d61e21"
+    },
+    "gui/admin/upgrade-manifest.js": {
+      "baseline": "b311b2a8df8cf048c62b6584b29588a5b6e69898cf0fbad9d6f2fc2202db6aaf",
+      "candidate": "b311b2a8df8cf048c62b6584b29588a5b6e69898cf0fbad9d6f2fc2202db6aaf"
+    },
+    "gui/admin/upgrade-payload.js": {
+      "baseline": "354d5a2e0ab64cec59f255e9dcaa078801b334577ca349b552174e5e4565bc1a",
+      "candidate": "354d5a2e0ab64cec59f255e9dcaa078801b334577ca349b552174e5e4565bc1a"
+    },
+    "gui/admin/upgrade-plan.js": {
+      "baseline": "81a803c7fbce67ee9fd3ec6e7bd8de27fc3b7c215afdaec78cce063edd58217e",
+      "candidate": "81a803c7fbce67ee9fd3ec6e7bd8de27fc3b7c215afdaec78cce063edd58217e"
+    },
+    "gui/admin/upgrade-platform-trust.js": {
+      "baseline": "7c5a95ad551faaa6785c0c94f9480d1105a32bd7167fd4d2657cc87f2cb6abf9",
+      "candidate": "7c5a95ad551faaa6785c0c94f9480d1105a32bd7167fd4d2657cc87f2cb6abf9"
+    },
+    "gui/admin/upgrade-reconcile.js": {
+      "baseline": "30048de16e2b0f824a87e84705de470f1f666180f8554c72f0789059e65fed4b",
+      "candidate": "30048de16e2b0f824a87e84705de470f1f666180f8554c72f0789059e65fed4b"
+    },
+    "gui/admin/upgrade-release-keys.js": {
+      "baseline": "c7a4920cbf8f9b46491ba1cb5495e88665039fb9a0e0a969ea093bd024c32ff3",
+      "candidate": "c7a4920cbf8f9b46491ba1cb5495e88665039fb9a0e0a969ea093bd024c32ff3"
+    },
+    "gui/admin/upgrade-release.js": {
+      "baseline": "ce19067463c357c29342b92017a7ddc3c8030cfeddea00f539c8845ff7647ade",
+      "candidate": "ce19067463c357c29342b92017a7ddc3c8030cfeddea00f539c8845ff7647ade"
+    },
+    "gui/admin/upgrade-repair.js": {
+      "baseline": "61bcb16602d2a387f0ccdfed6cd1ceb44a7062d55b4af923366a966f5fbace83",
+      "candidate": "61bcb16602d2a387f0ccdfed6cd1ceb44a7062d55b4af923366a966f5fbace83"
+    },
+    "gui/admin/upgrade-replace-unix.js": {
+      "baseline": "bd66f1b7190b0b1177609f91560db77a6203839586f2a71827817395e73f0bc4",
+      "candidate": "bd66f1b7190b0b1177609f91560db77a6203839586f2a71827817395e73f0bc4"
+    },
+    "gui/admin/upgrade-replace-windows.js": {
+      "baseline": "1ce96ae9c51ea5db473b2170b93620e40fea2bc81d9bf07989714e91aeacbd18",
+      "candidate": "1ce96ae9c51ea5db473b2170b93620e40fea2bc81d9bf07989714e91aeacbd18"
+    },
+    "gui/admin/upgrade-request-id.js": {
+      "baseline": "cc8d4e947eb7cccf8d67ab872ae9fb334f7c0e6e6587068ca809b0979e9ffc51",
+      "candidate": "cc8d4e947eb7cccf8d67ab872ae9fb334f7c0e6e6587068ca809b0979e9ffc51"
+    },
+    "gui/admin/upgrade-service-state.js": {
+      "baseline": "04b5d9d2700a8226913d3ad450eb85c599ea856f5afe6f79174285e49dbbc5b2",
+      "candidate": "04b5d9d2700a8226913d3ad450eb85c599ea856f5afe6f79174285e49dbbc5b2"
+    },
+    "gui/admin/upgrade-service.js": {
+      "baseline": "133a35adf16b4788b9e6727b72e569e0482f0e59045766f1dcd43a4dbaacd08d",
+      "candidate": "133a35adf16b4788b9e6727b72e569e0482f0e59045766f1dcd43a4dbaacd08d"
+    },
+    "gui/admin/upgrade-stage-unix.js": {
+      "baseline": "1a154a8c27f13a9d4c1aefed219fccc7aed45e1ce55c02f089e40b7531ed059e",
+      "candidate": "1a154a8c27f13a9d4c1aefed219fccc7aed45e1ce55c02f089e40b7531ed059e"
+    },
+    "gui/admin/upgrade-stage-windows.js": {
+      "baseline": "da7905043e32eba8ce09b072fca3d28458bebed92a130e147f09f81a41e2770d",
+      "candidate": "da7905043e32eba8ce09b072fca3d28458bebed92a130e147f09f81a41e2770d"
+    },
+    "gui/admin/windows-configuration-write.js": {
+      "baseline": "bc4689b4a9967aedc3bf6a1243bde39ab0062e8ae8f0b7aca703bd52cddca90e",
+      "candidate": "bc4689b4a9967aedc3bf6a1243bde39ab0062e8ae8f0b7aca703bd52cddca90e"
+    },
+    "gui/admin/windows-enrollment-repair.js": {
+      "baseline": "651176e4213bc45f8db453f03f097d57cde5b378312e3a0dbc8bbd12b393632b",
+      "candidate": "651176e4213bc45f8db453f03f097d57cde5b378312e3a0dbc8bbd12b393632b"
+    },
+    "gui/admin/windows-enrollment.js": {
+      "baseline": "563fb18e599967fce21c07f2bdf2bee8ddcc25b9c310f875241c3e07d387da01",
+      "candidate": "563fb18e599967fce21c07f2bdf2bee8ddcc25b9c310f875241c3e07d387da01"
+    },
+    "gui/admin/windows-job-process.js": {
+      "baseline": "9702df3c4598b4f1ec62539d782a73a4b3e6f7229c54ea288fd15a3effeaa2fd",
+      "candidate": "9702df3c4598b4f1ec62539d782a73a4b3e6f7229c54ea288fd15a3effeaa2fd"
+    },
+    "gui/admin/windows-path-batch.js": {
+      "baseline": "a013d3e556b703422ec35d0435ca33835a3e7caf86eb8183fbe1c4e6d99eefa9",
+      "candidate": "a013d3e556b703422ec35d0435ca33835a3e7caf86eb8183fbe1c4e6d99eefa9"
+    },
+    "gui/admin/windows-service-install.js": {
+      "baseline": "de0e18989e2f2d7ea6aa5959f76a1ffe9cfebc40bf7dd96c5deaa8fb2f6862ed",
+      "candidate": "de0e18989e2f2d7ea6aa5959f76a1ffe9cfebc40bf7dd96c5deaa8fb2f6862ed"
+    },
+    "gui/admin/windows-upgrade-absence.js": {
+      "baseline": "be1185c3fbdbd51d7bba45c5d1cd20ade5a5a5482e5d5a711bf6258e6529db49",
+      "candidate": "be1185c3fbdbd51d7bba45c5d1cd20ade5a5a5482e5d5a711bf6258e6529db49"
+    },
+    "gui/plugin-adapters/import-review.js": {
+      "baseline": "b75103feaced6afb45524c351391d58d4f57c4ff943f61ecd765a9eeda5c4d07",
+      "candidate": "b75103feaced6afb45524c351391d58d4f57c4ff943f61ecd765a9eeda5c4d07"
+    },
+    "gui/plugin-adapters/imported-runtime.js": {
+      "baseline": "c99d52c3d323aa4bba78eb53411666fa3d5b700bd1ec201c3958c73236cd4238",
+      "candidate": "c99d52c3d323aa4bba78eb53411666fa3d5b700bd1ec201c3958c73236cd4238"
+    },
+    "gui/plugin-adapters/mcp.js": {
+      "baseline": "cdceed1594e1a44dd27ff1eb26aa20942f26c0fbde9e4b494a7aaedad707527d",
+      "candidate": "cdceed1594e1a44dd27ff1eb26aa20942f26c0fbde9e4b494a7aaedad707527d"
+    },
+    "gui/plugin-adapters/openapi.js": {
+      "baseline": "dbf18489559a1d49daa349d94802b28c402c3d50c88aa3065cf43d614cf0bba2",
+      "candidate": "dbf18489559a1d49daa349d94802b28c402c3d50c88aa3065cf43d614cf0bba2"
+    },
+    "gui/plugin-adapters/presentation.js": {
+      "baseline": "edff840ea9a69ce963c923f8facfc43a1d67802d3f602920a2aab7f46bfe6a0a",
+      "candidate": "edff840ea9a69ce963c923f8facfc43a1d67802d3f602920a2aab7f46bfe6a0a"
+    },
+    "gui/plugin-adapters/source-package.js": {
+      "baseline": "9b3042bbfd584c26c4995a27bb353d8b0a1cca72377eb61355eaea011439a79e",
+      "candidate": "9b3042bbfd584c26c4995a27bb353d8b0a1cca72377eb61355eaea011439a79e"
+    },
+    "gui/plugin-adapters/source-publishing.js": {
+      "baseline": "ab7d9daa01b46908049fd39ede537dd8bcd5cf7ad251af2bb3aee46b923cff43",
+      "candidate": "ab7d9daa01b46908049fd39ede537dd8bcd5cf7ad251af2bb3aee46b923cff43"
+    },
+    "gui/plugin-adapters/source-queue.js": {
+      "baseline": "150ef219fb527531e994630ccf931b76160ec344a63f11218232e3ed2e4a3da9",
+      "candidate": "150ef219fb527531e994630ccf931b76160ec344a63f11218232e3ed2e4a3da9"
+    },
+    "gui/plugin-adapters/source-restore.js": {
+      "baseline": "cf8ab27985e417d7d4cdba3c199f481f690000531e00f8eeddca7a33af9ffcd2",
+      "candidate": "cf8ab27985e417d7d4cdba3c199f481f690000531e00f8eeddca7a33af9ffcd2"
+    },
+    "gui/plugin-adapters/source-upload.js": {
+      "baseline": "c18818cd31faf52b4daca8dd3ce4a5fc38f93ced3fdc404c3362ee77f66cb246",
+      "candidate": "c18818cd31faf52b4daca8dd3ce4a5fc38f93ced3fdc404c3362ee77f66cb246"
+    },
+    "extension/README.md": {
+      "baseline": "0e9e14bb737ded1ec519c59c0f3da5b530b9ea429df98f76ea97d1e063731f8a",
+      "candidate": "0e9e14bb737ded1ec519c59c0f3da5b530b9ea429df98f76ea97d1e063731f8a"
+    },
+    "extension/account-auth.js": {
+      "baseline": "354c004a05667945966853584ac2b7f9559da529f607137b27793300b7bd134a",
+      "candidate": "354c004a05667945966853584ac2b7f9559da529f607137b27793300b7bd134a"
+    },
+    "extension/ai-setup.js": {
+      "baseline": "d6fed4719e1c079a9e75e63eefd344b3e3e8cb2c2e0c0ab529d7d3d55928c529",
+      "candidate": "d6fed4719e1c079a9e75e63eefd344b3e3e8cb2c2e0c0ab529d7d3d55928c529"
+    },
+    "extension/assets/README.md": {
+      "baseline": "6bbdd8a737045c62acab20f03dbeb6279431e620237d58a7d6138f2f4d8bda44",
+      "candidate": "6bbdd8a737045c62acab20f03dbeb6279431e620237d58a7d6138f2f4d8bda44"
+    },
+    "extension/assets/cursor-source.svg": {
+      "baseline": "7e76edea00ff1e5adc86aa80de6ac59f239c7a00dc8602bd72501e716f302a32",
+      "candidate": "7e76edea00ff1e5adc86aa80de6ac59f239c7a00dc8602bd72501e716f302a32"
+    },
+    "extension/bookmarks.js": {
+      "baseline": "e875d7c684decca491ed47ada51cf12f24224223de08f48a1f06a73ef2b94205",
+      "candidate": "e875d7c684decca491ed47ada51cf12f24224223de08f48a1f06a73ef2b94205"
+    },
+    "extension/close-tab.js": {
+      "baseline": "52479573c91926c5e230c6c1bf42eb53dc5bffd92cd3d8f0d4928e30bd7f7c19",
+      "candidate": "52479573c91926c5e230c6c1bf42eb53dc5bffd92cd3d8f0d4928e30bd7f7c19"
+    },
+    "extension/cloud-site-maps.mjs": {
+      "baseline": "1ce8c901f2ad0b0d248ab53365371ce6e4cba6160ca609f0c696731c80901b71",
+      "candidate": "1ce8c901f2ad0b0d248ab53365371ce6e4cba6160ca609f0c696731c80901b71"
+    },
+    "extension/controls.js": {
+      "baseline": "25ac2b7bc0a6abfb778ccb0f9e06125ab39efc410afa6a442b03d0f6a991f1dc",
+      "candidate": "25ac2b7bc0a6abfb778ccb0f9e06125ab39efc410afa6a442b03d0f6a991f1dc"
+    },
+    "extension/dom.js": {
+      "baseline": "4a808c82b59a442fc85522f0771680e96140c1993faf21bbe48649cd8d0dae8b",
+      "candidate": "4a808c82b59a442fc85522f0771680e96140c1993faf21bbe48649cd8d0dae8b"
+    },
+    "extension/extension-confirm.html": {
+      "baseline": "ed16c3284a971cf8d78c78f570bbbe5f54a125745b3443992fcc7aacc547f21d",
+      "candidate": "ed16c3284a971cf8d78c78f570bbbe5f54a125745b3443992fcc7aacc547f21d"
+    },
+    "extension/extension-confirm.js": {
+      "baseline": "7f64330c0463e6fa979a972da20586d10aa32346c278b82a8ce7112db6cc8043",
+      "candidate": "7f64330c0463e6fa979a972da20586d10aa32346c278b82a8ce7112db6cc8043"
+    },
+    "extension/extension-management.js": {
+      "baseline": "5de3f63f56eb1d9f1fb41faebe32543b33553ce73aa3202bb86746fad8e42634",
+      "candidate": "5de3f63f56eb1d9f1fb41faebe32543b33553ce73aa3202bb86746fad8e42634"
+    },
+    "extension/face-engine.js": {
+      "baseline": "a6baa11e248ab90ed776a82e54387652f3a85c685e423175bda459be55fcc2a7",
+      "candidate": "a6baa11e248ab90ed776a82e54387652f3a85c685e423175bda459be55fcc2a7"
+    },
+    "extension/failure.js": {
+      "baseline": "05312c5c388a46bc4d15d39f25a4069aef14defeae0c1e15dd451808f785df74",
+      "candidate": "05312c5c388a46bc4d15d39f25a4069aef14defeae0c1e15dd451808f785df74"
+    },
+    "extension/file-controls.js": {
+      "baseline": "b2926c30ed6171e08287a78eddf1e57bef28fcbdab18ce7f49eec7458bd4b450",
+      "candidate": "b2926c30ed6171e08287a78eddf1e57bef28fcbdab18ce7f49eec7458bd4b450"
+    },
+    "extension/file-upload-ui.js": {
+      "baseline": "ece1ae982097af41bec512a9c7fad025e609504a9421fc7db755c9dcf30f35b8",
+      "candidate": "ece1ae982097af41bec512a9c7fad025e609504a9421fc7db755c9dcf30f35b8"
+    },
+    "extension/file-upload.html": {
+      "baseline": "c32d52b48a5116fc019830c55e14255ba50d33498f3b7b71dc85d1009b93878c",
+      "candidate": "c32d52b48a5116fc019830c55e14255ba50d33498f3b7b71dc85d1009b93878c"
+    },
+    "extension/fonts/Inter-OFL.txt": {
+      "baseline": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "candidate": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    "extension/fonts/InterVariable.woff2": {
+      "baseline": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+      "candidate": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    "extension/fonts/Space-Grotesk-OFL.txt": {
+      "baseline": "c6dec685825f73b18c20926fddc65e8315642e12986f15db0699170940a09efc",
+      "candidate": "c6dec685825f73b18c20926fddc65e8315642e12986f15db0699170940a09efc"
+    },
+    "extension/fonts/space-grotesk.ttf": {
+      "baseline": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+      "candidate": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72"
+    },
+    "extension/frame-map.js": {
+      "baseline": "1a388f13bed2c9f145a1f28ae737163e2cebb3d140bf88337c94d631c2e271d8",
+      "candidate": "1a388f13bed2c9f145a1f28ae737163e2cebb3d140bf88337c94d631c2e271d8"
+    },
+    "extension/gmail-sender.js": {
+      "baseline": "6a8b7a5ded4f023f4d9d4e3d3148513099c5fdf4611d92cb6fd268b3718ba57e",
+      "candidate": "6a8b7a5ded4f023f4d9d4e3d3148513099c5fdf4611d92cb6fd268b3718ba57e"
+    },
+    "extension/home-frame.js": {
+      "baseline": "90fb69661919f351d9595f3f9a7fb77844758d37261917ec05a726aceee3d5d4",
+      "candidate": "90fb69661919f351d9595f3f9a7fb77844758d37261917ec05a726aceee3d5d4"
+    },
+    "extension/home-search.mjs": {
+      "baseline": "fd010c71d1cc647a28465987396c27c6a0c87f65bf45f14c8d1cfc67d47c66e4",
+      "candidate": "fd010c71d1cc647a28465987396c27c6a0c87f65bf45f14c8d1cfc67d47c66e4"
+    },
+    "extension/home-session.mjs": {
+      "baseline": "af8c72d3c6a11b872f591baa7998055edb0b7d4920dd40855328451d385c8224",
+      "candidate": "af8c72d3c6a11b872f591baa7998055edb0b7d4920dd40855328451d385c8224"
+    },
+    "extension/home-snapshot.mjs": {
+      "baseline": "3c131cf791d8bc42852dd8e4ae42a0fc263785b93735e03eef844b240f8be74b",
+      "candidate": "3c131cf791d8bc42852dd8e4ae42a0fc263785b93735e03eef844b240f8be74b"
+    },
+    "extension/home-ui.mjs": {
+      "baseline": "f3630a4a58e874319daa37708ccbeaecdc9bea44619d440afdb4b58fdbc93c28",
+      "candidate": "f3630a4a58e874319daa37708ccbeaecdc9bea44619d440afdb4b58fdbc93c28"
+    },
+    "extension/home.css": {
+      "baseline": "f134cff85eb440d99fa629378bbdbc3eaaf65462b3bfe0e8deaf28ab739167e5",
+      "candidate": "f134cff85eb440d99fa629378bbdbc3eaaf65462b3bfe0e8deaf28ab739167e5"
+    },
+    "extension/home.html": {
+      "baseline": "7aefc5239b249732850f470c167de191bd87055951e6e6aec08460f06d81f953",
+      "candidate": "7aefc5239b249732850f470c167de191bd87055951e6e6aec08460f06d81f953"
+    },
+    "extension/hosted-content.js": {
+      "baseline": "8480335fccb8c8ba47f130f908e65092a64da13244a385d5b2a8d95cabe569e2",
+      "candidate": "8480335fccb8c8ba47f130f908e65092a64da13244a385d5b2a8d95cabe569e2"
+    },
+    "extension/icons/icon-128.png": {
+      "baseline": "2ada2d6c33bd6ffacf3514d5531622eb452e9ec57f7a0b1f5c3979fe1ce9f35a",
+      "candidate": "2ada2d6c33bd6ffacf3514d5531622eb452e9ec57f7a0b1f5c3979fe1ce9f35a"
+    },
+    "extension/icons/icon-16.png": {
+      "baseline": "5c3a9d6fe2abb517fa8f4af5f10549f81aee6b8efeb7a16e35cf3557b1276be3",
+      "candidate": "5c3a9d6fe2abb517fa8f4af5f10549f81aee6b8efeb7a16e35cf3557b1276be3"
+    },
+    "extension/icons/icon-32.png": {
+      "baseline": "f815f2791ad45865e6c54abe5997ec4ce7a387627fa5c49f346ca1023f8f1233",
+      "candidate": "f815f2791ad45865e6c54abe5997ec4ce7a387627fa5c49f346ca1023f8f1233"
+    },
+    "extension/icons/icon-48.png": {
+      "baseline": "9ee038d0812e979e95fc7f7ba67de5b3fdf88399db15994a904fa9c1696460d2",
+      "candidate": "9ee038d0812e979e95fc7f7ba67de5b3fdf88399db15994a904fa9c1696460d2"
+    },
+    "extension/icons/sym-mark.svg": {
+      "baseline": "2c0ed291eef1f186411da3737fb685534dcb628a0423c682e294be8ede861aa1",
+      "candidate": "2c0ed291eef1f186411da3737fb685534dcb628a0423c682e294be8ede861aa1"
+    },
+    "extension/icons/symposium-logo.svg": {
+      "baseline": "2c0ed291eef1f186411da3737fb685534dcb628a0423c682e294be8ede861aa1",
+      "candidate": "2c0ed291eef1f186411da3737fb685534dcb628a0423c682e294be8ede861aa1"
+    },
+    "extension/lessons/api-client.js": {
+      "baseline": "e189292b9c44cbebb632bcf09c3958cdb9542c5ba3e4dc045ed3c02a1a8ea088",
+      "candidate": "e189292b9c44cbebb632bcf09c3958cdb9542c5ba3e4dc045ed3c02a1a8ea088"
+    },
+    "extension/lessons/audio.js": {
+      "baseline": "8e72f432afbcc680a136d6493aac9d46fb27990d5a7334e7f2801663c13e24de",
+      "candidate": "8e72f432afbcc680a136d6493aac9d46fb27990d5a7334e7f2801663c13e24de"
+    },
+    "extension/lessons/browser.js": {
+      "baseline": "b4c404393f1d25ed6c348fdc9a846f791b292d6462c877a08b69878a982de315",
+      "candidate": "b4c404393f1d25ed6c348fdc9a846f791b292d6462c877a08b69878a982de315"
+    },
+    "extension/lessons/controller.js": {
+      "baseline": "21b750abbb51cd4f0f53e849d61fee2706ab35b44f782acf5e72e3015fc2904b",
+      "candidate": "21b750abbb51cd4f0f53e849d61fee2706ab35b44f782acf5e72e3015fc2904b"
+    },
+    "extension/lessons/engine.js": {
+      "baseline": "843288c69e29ed60ee29b00cf5c7ef31b5df27855b66078e8b60c4ee633f27dd",
+      "candidate": "843288c69e29ed60ee29b00cf5c7ef31b5df27855b66078e8b60c4ee633f27dd"
+    },
+    "extension/lessons/schema.json": {
+      "baseline": "3391548bac719462dc267ca7246776b475eb843e8a2670cb11776c63e52c9000",
+      "candidate": "3391548bac719462dc267ca7246776b475eb843e8a2670cb11776c63e52c9000"
+    },
+    "extension/lessons/templates.js": {
+      "baseline": "47eb80aef082a3f184573ff8f1d71091cec372010291c50281df517773ac8f1d",
+      "candidate": "47eb80aef082a3f184573ff8f1d71091cec372010291c50281df517773ac8f1d"
+    },
+    "extension/lessons/templates/calendar.json": {
+      "baseline": "e68908764fa3dcd5525db77e6d18c0b8adcd7ca59c3bd44d46a932661fd2255d",
+      "candidate": "e68908764fa3dcd5525db77e6d18c0b8adcd7ca59c3bd44d46a932661fd2255d"
+    },
+    "extension/lessons/templates/email.json": {
+      "baseline": "a0575baac031459df745e2abc51918d649e00cb22332650b6630f0c1d27e5435",
+      "candidate": "a0575baac031459df745e2abc51918d649e00cb22332650b6630f0c1d27e5435"
+    },
+    "extension/lessons/templates/files.json": {
+      "baseline": "0ed08b72240c51f155cf2a3eddc0072597a4bfe19aecfc5ede43e9b73fd1da80",
+      "candidate": "0ed08b72240c51f155cf2a3eddc0072597a4bfe19aecfc5ede43e9b73fd1da80"
+    },
+    "extension/lessons/templates/messages.json": {
+      "baseline": "d4da55e50f6cc7990d85c7486f5f9ee8a2d7585252877cb7abf6861503f5bc6d",
+      "candidate": "d4da55e50f6cc7990d85c7486f5f9ee8a2d7585252877cb7abf6861503f5bc6d"
+    },
+    "extension/lessons/transport.js": {
+      "baseline": "4cd1ff9e9da6ec7a419740d6c349f6e0c9f011af3a326d9911fc2e6d5f4407b6",
+      "candidate": "4cd1ff9e9da6ec7a419740d6c349f6e0c9f011af3a326d9911fc2e6d5f4407b6"
+    },
+    "extension/lessons/ui.css": {
+      "baseline": "353ce208462085bd892e434cd5bae23a26cb41cae0e54458601015f9ca154d78",
+      "candidate": "353ce208462085bd892e434cd5bae23a26cb41cae0e54458601015f9ca154d78"
+    },
+    "extension/lessons/ui.js": {
+      "baseline": "802f8ad25b7295e9fd92b76b5a758faba261d796ebd2b1af84bc2fd4f46eaae4",
+      "candidate": "802f8ad25b7295e9fd92b76b5a758faba261d796ebd2b1af84bc2fd4f46eaae4"
+    },
+    "extension/manifest.json": {
+      "baseline": "ffe7aeb37027daf971e3976b7fed9d7e7507690280ab62ecf3ea6d28645bbf79",
+      "candidate": "ffe7aeb37027daf971e3976b7fed9d7e7507690280ab62ecf3ea6d28645bbf79"
+    },
+    "extension/memory-observer.js": {
+      "baseline": "81620eda7b555f19f0ddcae07e29214b37350389073f18aa41971e7462bbf0b2",
+      "candidate": "81620eda7b555f19f0ddcae07e29214b37350389073f18aa41971e7462bbf0b2"
+    },
+    "extension/memory-redaction.js": {
+      "baseline": "0997e47b32ae12647ac5927771832223343abd0487490aced56e70640b34a3fe",
+      "candidate": "0997e47b32ae12647ac5927771832223343abd0487490aced56e70640b34a3fe"
+    },
+    "extension/offscreen-host.js": {
+      "baseline": "2636cf46757ba0e76a12cfad7732965eaaa022b9b5dd1b195d6224a01c188af1",
+      "candidate": "2636cf46757ba0e76a12cfad7732965eaaa022b9b5dd1b195d6224a01c188af1"
+    },
+    "extension/package.json": {
+      "baseline": "5a065fe7d8eab2a582f428e11c2ea63aaf70607a54f69cfd5c711b5c53d91b32",
+      "candidate": "5a065fe7d8eab2a582f428e11c2ea63aaf70607a54f69cfd5c711b5c53d91b32"
+    },
+    "extension/page-references.js": {
+      "baseline": "c1313b71aee5077be25254d0b4c632e7ffdbe9ac3e8b8353c0944fbfec44d483",
+      "candidate": "c1313b71aee5077be25254d0b4c632e7ffdbe9ac3e8b8353c0944fbfec44d483"
+    },
+    "extension/person-lookup-frame.js": {
+      "baseline": "ec237410d5b1f9a613cabb40177dcd4088ec255c4ee033370b04db9e1a730e64",
+      "candidate": "ec237410d5b1f9a613cabb40177dcd4088ec255c4ee033370b04db9e1a730e64"
+    },
+    "extension/person-lookup-offscreen.js": {
+      "baseline": "286eea92e900666f0df1cac043a2b1a084cfbfe810580ee0ad0d8e1acf8b4330",
+      "candidate": "286eea92e900666f0df1cac043a2b1a084cfbfe810580ee0ad0d8e1acf8b4330"
+    },
+    "extension/person-lookup.mjs": {
+      "baseline": "16b8d105ab6ca1e8a230fd375b2d8318c5b17dbde4f59ab89da57d673fd3f00b",
+      "candidate": "16b8d105ab6ca1e8a230fd375b2d8318c5b17dbde4f59ab89da57d673fd3f00b"
+    },
+    "extension/person-overlay.js": {
+      "baseline": "7249f52c4477f97e05d357182a0ef435fb675bdeb454ce55cffb5c19020702e4",
+      "candidate": "7249f52c4477f97e05d357182a0ef435fb675bdeb454ce55cffb5c19020702e4"
+    },
+    "extension/platform-icons/additional-sources.json": {
+      "baseline": "3c7231d6c290efd513783d8cd226e0c04db472e2d5a68b70498b2373b7eadbbd",
+      "candidate": "3c7231d6c290efd513783d8cd226e0c04db472e2d5a68b70498b2373b7eadbbd"
+    },
+    "extension/platform-icons/chatgpt.png": {
+      "baseline": "8d5575ee667ff715cd3e3074d5296edc68d5aadd89720d203e13131b68b22a04",
+      "candidate": "8d5575ee667ff715cd3e3074d5296edc68d5aadd89720d203e13131b68b22a04"
+    },
+    "extension/platform-icons/claude.png": {
+      "baseline": "4004381309500f25e49a1ae639912ce307ea81da74cc383954a1ac8b9d343fe6",
+      "candidate": "4004381309500f25e49a1ae639912ce307ea81da74cc383954a1ac8b9d343fe6"
+    },
+    "extension/platform-icons/cursor.png": {
+      "baseline": "bfef6274a469b9888cee38f095aa659bf4d11d96651596a3805f91dc0cbf4dd7",
+      "candidate": "bfef6274a469b9888cee38f095aa659bf4d11d96651596a3805f91dc0cbf4dd7"
+    },
+    "extension/platform-icons/gemini.png": {
+      "baseline": "5e7cfecaa53f4f65a313fe89b0f389548126544a78fad8489510c70ae641a4a1",
+      "candidate": "5e7cfecaa53f4f65a313fe89b0f389548126544a78fad8489510c70ae641a4a1"
+    },
+    "extension/platform-icons/github-copilot.png": {
+      "baseline": "1bedd6a1948971f07970414717012503805309f25af0b2c542dbc3524b5880e9",
+      "candidate": "1bedd6a1948971f07970414717012503805309f25af0b2c542dbc3524b5880e9"
+    },
+    "extension/platform-icons/grok.png": {
+      "baseline": "768cbbf7a7528d6e7b3af8112d7cde43eb6c9c8989ad9b06be8047dae1227463",
+      "candidate": "768cbbf7a7528d6e7b3af8112d7cde43eb6c9c8989ad9b06be8047dae1227463"
+    },
+    "extension/platform-icons/microsoft-365.png": {
+      "baseline": "87547088ebfbe90de71a7005befcb49de9744c09cd2546a4864f92e090300837",
+      "candidate": "87547088ebfbe90de71a7005befcb49de9744c09cd2546a4864f92e090300837"
+    },
+    "extension/platform-icons/microsoft-copilot.png": {
+      "baseline": "87547088ebfbe90de71a7005befcb49de9744c09cd2546a4864f92e090300837",
+      "candidate": "87547088ebfbe90de71a7005befcb49de9744c09cd2546a4864f92e090300837"
+    },
+    "extension/platform-icons/other.svg": {
+      "baseline": "0a06ae266fe0cb2900ede09dd761a30e4288f572484771519898b3626df25af8",
+      "candidate": "0a06ae266fe0cb2900ede09dd761a30e4288f572484771519898b3626df25af8"
+    },
+    "extension/platform-icons/perplexity.png": {
+      "baseline": "0f310164224f649803cf1ae586cd1d881a718e899a86716b5ebf7b878f5be29c",
+      "candidate": "0f310164224f649803cf1ae586cd1d881a718e899a86716b5ebf7b878f5be29c"
+    },
+    "extension/recorder-audio.js": {
+      "baseline": "82db599272d0287531731b5d57a09d64fa6804349bf05c2d63e588502abbac53",
+      "candidate": "82db599272d0287531731b5d57a09d64fa6804349bf05c2d63e588502abbac53"
+    },
+    "extension/recorder-auto-answer.js": {
+      "baseline": "56937851310fc83d477f87cca8c1c16161660e20d66812707788b8c09c4cd158",
+      "candidate": "56937851310fc83d477f87cca8c1c16161660e20d66812707788b8c09c4cd158"
+    },
+    "extension/recorder-content.js": {
+      "baseline": "ae17f04ef4e7fb4a4d7589b11b185db2f9332b4bdee8cbda7c66241cc3deb743",
+      "candidate": "ae17f04ef4e7fb4a4d7589b11b185db2f9332b4bdee8cbda7c66241cc3deb743"
+    },
+    "extension/recorder-db.js": {
+      "baseline": "5df652e8d953634a1956456ec48b14b9ec0d94992e91efccb39130ebbcd77e22",
+      "candidate": "5df652e8d953634a1956456ec48b14b9ec0d94992e91efccb39130ebbcd77e22"
+    },
+    "extension/recorder-name.js": {
+      "baseline": "37cc4cbefa558c8dab3125a58b73297539548314fa7e7da77ea75621e6655a23",
+      "candidate": "37cc4cbefa558c8dab3125a58b73297539548314fa7e7da77ea75621e6655a23"
+    },
+    "extension/recorder-offscreen.html": {
+      "baseline": "b6745929f1e03786e4bb3b4b6acf24195022f3b7af6a78e8da0e53a8743d54a3",
+      "candidate": "b6745929f1e03786e4bb3b4b6acf24195022f3b7af6a78e8da0e53a8743d54a3"
+    },
+    "extension/recorder-timeline.js": {
+      "baseline": "c8133f9e6a73de9e4ed29728ece280ff0a56cb4cc305c9b8b50ea9ea85a850c5",
+      "candidate": "c8133f9e6a73de9e4ed29728ece280ff0a56cb4cc305c9b8b50ea9ea85a850c5"
+    },
+    "extension/recorder-ui.js": {
+      "baseline": "3f0351f17905723baab04fd40892becc99b26fadbf3d25dcbfeda9ee5951eb55",
+      "candidate": "3f0351f17905723baab04fd40892becc99b26fadbf3d25dcbfeda9ee5951eb55"
+    },
+    "extension/recorder-upload.js": {
+      "baseline": "590e97566f9bf59a08392604ccdec286a8c4e4a3afe0752451d896d7e606c53a",
+      "candidate": "590e97566f9bf59a08392604ccdec286a8c4e4a3afe0752451d896d7e606c53a"
+    },
+    "extension/recorder.css": {
+      "baseline": "39bf0ebacb24a393a9daaa46c56a55d794120f5d6527ef4aa05856228a570e42",
+      "candidate": "39bf0ebacb24a393a9daaa46c56a55d794120f5d6527ef4aa05856228a570e42"
+    },
+    "extension/recorder.html": {
+      "baseline": "50a701b123370b9bbc830d03fc1034cbf472bab6324ff4b903ae1e008382f0f6",
+      "candidate": "50a701b123370b9bbc830d03fc1034cbf472bab6324ff4b903ae1e008382f0f6"
+    },
+    "extension/recorder.js": {
+      "baseline": "cc1c3190a23d86c2769271fb41d67ff7b3d954c0227cb87842a5cd39a104ccfe",
+      "candidate": "cc1c3190a23d86c2769271fb41d67ff7b3d954c0227cb87842a5cd39a104ccfe"
+    },
+    "extension/reference-clipboard.js": {
+      "baseline": "d1afa41404b5960fe04a46c34748207861942a6165d7c6a62ccd17416d0abaf2",
+      "candidate": "d1afa41404b5960fe04a46c34748207861942a6165d7c6a62ccd17416d0abaf2"
+    },
+    "extension/safe-screenshot.js": {
+      "baseline": "709ffeb0131fc5ed1980ee0c36ac59ee23f14e46f09088a794223ffd9a735150",
+      "candidate": "709ffeb0131fc5ed1980ee0c36ac59ee23f14e46f09088a794223ffd9a735150"
+    },
+    "extension/site-extraction.js": {
+      "baseline": "849a1fe25c68d405d2599cfbb3d87106f60df889d1f4af5412d9c4027b6a5b3b",
+      "candidate": "849a1fe25c68d405d2599cfbb3d87106f60df889d1f4af5412d9c4027b6a5b3b"
+    },
+    "extension/site-map-contract.js": {
+      "baseline": "582e8c40d05308bd5983ecc1535287d006acdc5b3f74096eae0d14437fddeadc",
+      "candidate": "582e8c40d05308bd5983ecc1535287d006acdc5b3f74096eae0d14437fddeadc"
+    },
+    "extension/site-map-keys.mjs": {
+      "baseline": "6e45a29ac35a16ef1d6ff1bbe4ff95b46c0cdbccb5b8c55c88f7a8da47e9bd63",
+      "candidate": "6e45a29ac35a16ef1d6ff1bbe4ff95b46c0cdbccb5b8c55c88f7a8da47e9bd63"
+    },
+    "extension/site-maps.js": {
+      "baseline": "761fd0be935429d45a01407ac719fc27b7a57ae691344456fb408754f5ea16c8",
+      "candidate": "761fd0be935429d45a01407ac719fc27b7a57ae691344456fb408754f5ea16c8"
+    },
+    "extension/site-overlay.js": {
+      "baseline": "3b8b1ba8cbd485624a5930b6083ac2252a0ca03cf23779eda91b943b3497399a",
+      "candidate": "3b8b1ba8cbd485624a5930b6083ac2252a0ca03cf23779eda91b943b3497399a"
+    },
+    "extension/site-plugin-state.mjs": {
+      "baseline": "27dcb4f4fcf8e22df7e0e530d60a6117872802e640173a2faefc7ff89ec9d06c",
+      "candidate": "27dcb4f4fcf8e22df7e0e530d60a6117872802e640173a2faefc7ff89ec9d06c"
+    },
+    "extension/sw.js": {
+      "baseline": "f51c07b0e11facd33582097f00642a18a86e9d39617a8f33145351bc43bd0f17",
+      "candidate": "f51c07b0e11facd33582097f00642a18a86e9d39617a8f33145351bc43bd0f17"
+    },
+    "extension/teach-open.mjs": {
+      "baseline": "773a4808564200e68036a6be313459ccb3e961f0c01d4ea3a90f225a30ee1767",
+      "candidate": "773a4808564200e68036a6be313459ccb3e961f0c01d4ea3a90f225a30ee1767"
+    },
+    "extension/teach-request.js": {
+      "baseline": "f73851b739d529aaef8ab238f3fff31c1f228db607ba2fee208c5ee79c1769b5",
+      "candidate": "f73851b739d529aaef8ab238f3fff31c1f228db607ba2fee208c5ee79c1769b5"
+    },
+    "extension/terminate-execution.mjs": {
+      "baseline": "ab5fc3f2697d1f6b8b9c42726427e9756eabf255abddf26ef7e66cb2961701c1",
+      "candidate": "ab5fc3f2697d1f6b8b9c42726427e9756eabf255abddf26ef7e66cb2961701c1"
+    },
+    "extension/visual.js": {
+      "baseline": "8ac916da875137c02dcc9a6ef844b478ce4a419c8db747f82a1a4b9b25af1a9a",
+      "candidate": "8ac916da875137c02dcc9a6ef844b478ce4a419c8db747f82a1a4b9b25af1a9a"
+    },
+    "extension/watchers/content.js": {
+      "baseline": "00e9dc61f083e18464a7412c7583baa38365c611973233881a3580a4eed49d9a",
+      "candidate": "00e9dc61f083e18464a7412c7583baa38365c611973233881a3580a4eed49d9a"
+    },
+    "extension/watchers/credentials.mjs": {
+      "baseline": "9f52e9716848ff5233751b8ff73d001bae725429eb836717ea196e55f87a4baf",
+      "candidate": "9f52e9716848ff5233751b8ff73d001bae725429eb836717ea196e55f87a4baf"
+    },
+    "extension/watchers/dom.mjs": {
+      "baseline": "57ff785f251f18b1a7f14b6fd14e45727f7968d18e7e85e14c865b0afe291c60",
+      "candidate": "57ff785f251f18b1a7f14b6fd14e45727f7968d18e7e85e14c865b0afe291c60"
+    },
+    "extension/watchers/gmail.mjs": {
+      "baseline": "dbcabc75165acf226bf8bc7c6dbb8fe9288c00a7defcaf358a12a17aa9016536",
+      "candidate": "dbcabc75165acf226bf8bc7c6dbb8fe9288c00a7defcaf358a12a17aa9016536"
+    },
+    "extension/watchers/install.mjs": {
+      "baseline": "815b65001ff3919228c9fcc36fe4bf2335501f4669fc2340b76ca6ff22d7812e",
+      "candidate": "815b65001ff3919228c9fcc36fe4bf2335501f4669fc2340b76ca6ff22d7812e"
+    },
+    "extension/watchers/journal.mjs": {
+      "baseline": "4b1487124451f73a7adf391733b29e73187593299bbd0cea05ea18c3bb02df20",
+      "candidate": "4b1487124451f73a7adf391733b29e73187593299bbd0cea05ea18c3bb02df20"
+    },
+    "extension/watchers/observer.mjs": {
+      "baseline": "75aea00d17e13e247226b0c66c92f1c71c6068deb478d262fbe6226509a425d2",
+      "candidate": "75aea00d17e13e247226b0c66c92f1c71c6068deb478d262fbe6226509a425d2"
+    },
+    "extension/watchers/runtime.mjs": {
+      "baseline": "a49141a272e92a7cd40885668a5a9878e24e6de849a8a147a63edb0373f1e698",
+      "candidate": "a49141a272e92a7cd40885668a5a9878e24e6de849a8a147a63edb0373f1e698"
+    },
+    "extension/work-sessions.js": {
+      "baseline": "b4df4dd5cf3f08780c40eb183496519e121609c09b1822752b2b04ce04621566",
+      "candidate": "b4df4dd5cf3f08780c40eb183496519e121609c09b1822752b2b04ce04621566"
+    },
+    "connector/DEPLOYMENT.md": {
+      "baseline": "5f2600e0ea02c977be6b484f81b41f5fd9ceff03588b014883156950aafdb562",
+      "candidate": "5f2600e0ea02c977be6b484f81b41f5fd9ceff03588b014883156950aafdb562"
+    },
+    "connector/admin-deadline.test.cjs": {
+      "baseline": "790c8f256ab491a987d7bd8af71b84a23c3406ecb52c3324d0a76c62749df8a6",
+      "candidate": "790c8f256ab491a987d7bd8af71b84a23c3406ecb52c3324d0a76c62749df8a6"
+    },
+    "connector/agent-contract.js": {
+      "baseline": "9beabbe215fe90889e90a2d73215fb71c7bb124ec2e93399929be5430b91d9ad",
+      "candidate": "9beabbe215fe90889e90a2d73215fb71c7bb124ec2e93399929be5430b91d9ad"
+    },
+    "connector/app-management-contract.js": {
+      "baseline": "60a07a870c369c0f5077807221084563c9c9052069f18e63fa3a32dc68a18b46",
+      "candidate": "60a07a870c369c0f5077807221084563c9c9052069f18e63fa3a32dc68a18b46"
+    },
+    "connector/availability.js": {
+      "baseline": "1c98384453016bddbf1ca80edc5f3aca0a53c9b1bb0d1593f3333c10e5bf6248",
+      "candidate": "1c98384453016bddbf1ca80edc5f3aca0a53c9b1bb0d1593f3333c10e5bf6248"
+    },
+    "connector/availability.test.js": {
+      "baseline": "d5992297b4b93bea212d21ac9c146e0ea763a08d8ffb752cd304e89684cfa77f",
+      "candidate": "d5992297b4b93bea212d21ac9c146e0ea763a08d8ffb752cd304e89684cfa77f"
+    },
+    "connector/browserExtensionContract.js": {
+      "baseline": "ee9912b7dae3d67952f2774e124907b933db6493faa153ecc7ca1d1c3edee81e",
+      "candidate": "ee9912b7dae3d67952f2774e124907b933db6493faa153ecc7ca1d1c3edee81e"
+    },
+    "connector/build-attachment-budget-overlay.cjs": {
+      "baseline": "e53ae585af5bfe82862a2b0ec3fe091eaca383062649076c552bd6c529256cac",
+      "candidate": "e53ae585af5bfe82862a2b0ec3fe091eaca383062649076c552bd6c529256cac"
+    },
+    "connector/build-extension-sync-overlay.cjs": {
+      "baseline": "4d48759ab4f314aa32a952cee9f82dd6bbb4e4f014bda2d440062a5d68913687",
+      "candidate": "4d48759ab4f314aa32a952cee9f82dd6bbb4e4f014bda2d440062a5d68913687"
+    },
+    "connector/build-recovery-overlay.cjs": {
+      "baseline": "fde93c86e31d614cb11cbcafce81bb8b9944d70277707b3ed62599d83ae0a400",
+      "candidate": "fde93c86e31d614cb11cbcafce81bb8b9944d70277707b3ed62599d83ae0a400"
+    },
+    "connector/build-session-overlay.cjs": {
+      "baseline": "ae163a18e081a69b7ca89c20e69cb465f48658bb27ee248954c52e0355d12d20",
+      "candidate": "ae163a18e081a69b7ca89c20e69cb465f48658bb27ee248954c52e0355d12d20"
+    },
+    "connector/computer-routes.js": {
+      "baseline": "04494cac8d9f9e3395c2cf54383cc72c2f98d18476e4bae5b55a87a1b4f29ba4",
+      "candidate": "04494cac8d9f9e3395c2cf54383cc72c2f98d18476e4bae5b55a87a1b4f29ba4"
+    },
+    "connector/execution-timeout.js": {
+      "baseline": "5a9718c200a9ab5ac695d87d77735d8f8a6405328f70779503df95d5f65bf7fc",
+      "candidate": "5a9718c200a9ab5ac695d87d77735d8f8a6405328f70779503df95d5f65bf7fc"
+    },
+    "connector/failure-classification.test.js": {
+      "baseline": "0228bf7270697a03b6f6f8c5764f4f317662a1254cc340cd6b077eb56a92d052",
+      "candidate": "0228bf7270697a03b6f6f8c5764f4f317662a1254cc340cd6b077eb56a92d052"
+    },
+    "connector/management-connector.test.cjs": {
+      "baseline": "544a7e2c0170367aef4495f6403c4d3c19729892365210150f2cec00fabfdd99",
+      "candidate": "544a7e2c0170367aef4495f6403c4d3c19729892365210150f2cec00fabfdd99"
+    },
+    "connector/memoryAdapterContract.js": {
+      "baseline": "5a168a49b8d2d7972171fcb99c0895a1b9ad2ace9916e1ffc3cd1188e8b746c4",
+      "candidate": "5a168a49b8d2d7972171fcb99c0895a1b9ad2ace9916e1ffc3cd1188e8b746c4"
+    },
+    "connector/native-controls.js": {
+      "baseline": "a28dcbc4482d81b79be8ea93992b8f501afce63079bc9bc742c4c62d0e470cc5",
+      "candidate": "a28dcbc4482d81b79be8ea93992b8f501afce63079bc9bc742c4c62d0e470cc5"
+    },
+    "connector/operation-schema.js": {
+      "baseline": "67b6ff4ef3ea2cf07d22208e67ed0da94a93b911ee9ce08d76d6a762784c2621",
+      "candidate": "67b6ff4ef3ea2cf07d22208e67ed0da94a93b911ee9ce08d76d6a762784c2621"
+    },
+    "connector/outlook-contract.js": {
+      "baseline": "3b88e69d2cdc8b13375d9aa6e69570c6f1df4cfe2677d628a5509648871ea92e",
+      "candidate": "3b88e69d2cdc8b13375d9aa6e69570c6f1df4cfe2677d628a5509648871ea92e"
+    },
+    "connector/outlook-errors.js": {
+      "baseline": "525c786352e22039dcc38181561242e598fa4eeb6cafd28496d3746c57419a1e",
+      "candidate": "525c786352e22039dcc38181561242e598fa4eeb6cafd28496d3746c57419a1e"
+    },
+    "connector/pinned-lookup.test.cjs": {
+      "baseline": "c6dcdac195a863504e1e733b6a7924cc07e369f72425e970533488ab4845ff80",
+      "candidate": "c6dcdac195a863504e1e733b6a7924cc07e369f72425e970533488ab4845ff80"
+    },
+    "connector/response-limit.js": {
+      "baseline": "4c6a72938c64c98ea14463f43890e1031e3d6e413f617526f2066a6e3e9d9150",
+      "candidate": "4c6a72938c64c98ea14463f43890e1031e3d6e413f617526f2066a6e3e9d9150"
+    },
+    "connector/response-limit.test.cjs": {
+      "baseline": "ca7a6a2bf89e04ffb3355b95d2e84a6ae83423a4ffc3e62bf788204539012ab1",
+      "candidate": "ca7a6a2bf89e04ffb3355b95d2e84a6ae83423a4ffc3e62bf788204539012ab1"
+    },
+    "connector/server.js": {
+      "baseline": "ce8d51b5add1b82528fb61000b2ad18cb62b6c4e5d13da1c2a2ce03768ee4f09",
+      "candidate": "ce8d51b5add1b82528fb61000b2ad18cb62b6c4e5d13da1c2a2ce03768ee4f09"
+    },
+    "connector/startup-permissions.test.js": {
+      "baseline": "08c1cf51ab48a292ba7e8014e43ebb7fe691ff75f522a070ce347e27a1bc046b",
+      "candidate": "08c1cf51ab48a292ba7e8014e43ebb7fe691ff75f522a070ce347e27a1bc046b"
+    },
+    "connector/sym-connector-check": {
+      "baseline": "a5ea4326368e7c73cdd12fa4dcfd7be6031470b447319719c05fae9a4e5647b6",
+      "candidate": "a5ea4326368e7c73cdd12fa4dcfd7be6031470b447319719c05fae9a4e5647b6"
+    },
+    "connector/symBridgeControlContract.json": {
+      "baseline": "b057f6ee1d5f2a1394dd465c3d0df59742b3abfc7eca4711aea4a960d4dd12b8",
+      "candidate": "b057f6ee1d5f2a1394dd465c3d0df59742b3abfc7eca4711aea4a960d4dd12b8"
+    },
+    "connector/transport-diagnostics.js": {
+      "baseline": "9318e725715a60dc43f0fc7c933e9d9b6415f72ac6d51a41f03e5a95de1f1685",
+      "candidate": "9318e725715a60dc43f0fc7c933e9d9b6415f72ac6d51a41f03e5a95de1f1685"
+    },
+    "connector/transport-diagnostics.schema.json": {
+      "baseline": "a1bb1b0773b6d60f66905e525460a4dee3d83dce47af1313e8ca34f7926b1932",
+      "candidate": "a1bb1b0773b6d60f66905e525460a4dee3d83dce47af1313e8ca34f7926b1932"
+    },
+    "connector/visual-failure.js": {
+      "baseline": "b9511f7a897a03405e8ea1d34668b513bc7615f2d20e000ab86e696ed4711425",
+      "candidate": "b9511f7a897a03405e8ea1d34668b513bc7615f2d20e000ab86e696ed4711425"
+    },
+    "connector/window-recovery.js": {
+      "baseline": "ab63bafee4858f49ab61ebc381b2491469ba0a610c8e5983e5701a1a48ba3cba",
+      "candidate": "ab63bafee4858f49ab61ebc381b2491469ba0a610c8e5983e5701a1a48ba3cba"
+    },
+    "src/account.js": {
+      "baseline": "1a6d77461cff8c489ec644267350bcb04bddece0574d9170fb0fac777c1c812d",
+      "candidate": "1a6d77461cff8c489ec644267350bcb04bddece0574d9170fb0fac777c1c812d"
+    },
+    "src/agent-contract.js": {
+      "baseline": "9beabbe215fe90889e90a2d73215fb71c7bb124ec2e93399929be5430b91d9ad",
+      "candidate": "9beabbe215fe90889e90a2d73215fb71c7bb124ec2e93399929be5430b91d9ad"
+    },
+    "src/app-management-contract.js": {
+      "baseline": "60a07a870c369c0f5077807221084563c9c9052069f18e63fa3a32dc68a18b46",
+      "candidate": "60a07a870c369c0f5077807221084563c9c9052069f18e63fa3a32dc68a18b46"
+    },
+    "src/auth.js": {
+      "baseline": "99f0aa0cbd80a5db70785895de713c3b9d25526507ee3aa1164478a9fc452505",
+      "candidate": "99f0aa0cbd80a5db70785895de713c3b9d25526507ee3aa1164478a9fc452505"
+    },
+    "src/automatic-work-session.js": {
+      "baseline": "6bdbba3be3b5d9206caea2dc292021e8a20dbcfad9a3d87d524bd1fd65931e2e",
+      "candidate": "6bdbba3be3b5d9206caea2dc292021e8a20dbcfad9a3d87d524bd1fd65931e2e"
+    },
+    "src/backends/browsermcp.js": {
+      "baseline": "135635e989b19bafe3277c29ad1cbea47c400bd628bf1663c09fbab237ce0cf2",
+      "candidate": "135635e989b19bafe3277c29ad1cbea47c400bd628bf1663c09fbab237ce0cf2"
+    },
+    "src/backends/cdp.js": {
+      "baseline": "6e84ea7b641db369028e7c40ef24b73d3bb79086922ef193c31965bf9c498129",
+      "candidate": "6e84ea7b641db369028e7c40ef24b73d3bb79086922ef193c31965bf9c498129"
+    },
+    "src/backends/cic.js": {
+      "baseline": "94e07346199680e47743ff0df87c7ca9543ffefb1859551a294aa757d1757597",
+      "candidate": "94e07346199680e47743ff0df87c7ca9543ffefb1859551a294aa757d1757597"
+    },
+    "src/backends/ext.js": {
+      "baseline": "0e699b9950d3899e534c17adbb7837c8782f71d0a3dc350d9ce01fc5ba0c9fce",
+      "candidate": "0e699b9950d3899e534c17adbb7837c8782f71d0a3dc350d9ce01fc5ba0c9fce"
+    },
+    "src/bridge-network.js": {
+      "baseline": "00c0cbc1a44ebfee9c2da6bb0be3df3af4b0b0c3e0cc7bd862c9ff3c3ae419e5",
+      "candidate": "00c0cbc1a44ebfee9c2da6bb0be3df3af4b0b0c3e0cc7bd862c9ff3c3ae419e5"
+    },
+    "src/browser-egress.js": {
+      "baseline": "c45b4937c9c2aea665a32ddda4f16b22f660add49295b39b32935265de870a34",
+      "candidate": "c45b4937c9c2aea665a32ddda4f16b22f660add49295b39b32935265de870a34"
+    },
+    "src/browser-memory-adapter-recipes.js": {
+      "baseline": "acb3948bddddfffb8c8fc2604dc2cf27e13a958375d4b60b2f54dc2229311782",
+      "candidate": "acb3948bddddfffb8c8fc2604dc2cf27e13a958375d4b60b2f54dc2229311782"
+    },
+    "src/browser-memory-archive.js": {
+      "baseline": "31fabaa1aecc82e9ab9c36277a56bb7b9d2ea8ca11ea8b7afdcc9d3ab3c13281",
+      "candidate": "31fabaa1aecc82e9ab9c36277a56bb7b9d2ea8ca11ea8b7afdcc9d3ab3c13281"
+    },
+    "src/browser-memory-capture.js": {
+      "baseline": "ae2f66b8109972ff8196bf51378b005c213c1ebaa70f1c503130e3e0275a85cd",
+      "candidate": "ae2f66b8109972ff8196bf51378b005c213c1ebaa70f1c503130e3e0275a85cd"
+    },
+    "src/browser-memory-continuous.js": {
+      "baseline": "4974749e3622ab8a3df5ae1cda8d9294c411c3095127a97c882889f365c4b47e",
+      "candidate": "4974749e3622ab8a3df5ae1cda8d9294c411c3095127a97c882889f365c4b47e"
+    },
+    "src/browser-memory-errors.js": {
+      "baseline": "68a8caf7cb6536ab063287b24bd7d5c857f0f297ba6cd74e35b948c37706cf6e",
+      "candidate": "68a8caf7cb6536ab063287b24bd7d5c857f0f297ba6cd74e35b948c37706cf6e"
+    },
+    "src/browser-memory-partitions.js": {
+      "baseline": "e78b003913aa75ed9000da3c6cc461d1cda69d15abd5f6622c31104f8bfc4314",
+      "candidate": "e78b003913aa75ed9000da3c6cc461d1cda69d15abd5f6622c31104f8bfc4314"
+    },
+    "src/browser-memory-recipes.js": {
+      "baseline": "fc8c5d4ea2fcbb39aa02329a72c2d5b7f768021d12af7cfd32557ae120695bc8",
+      "candidate": "fc8c5d4ea2fcbb39aa02329a72c2d5b7f768021d12af7cfd32557ae120695bc8"
+    },
+    "src/browser-memory-redaction.js": {
+      "baseline": "0997e47b32ae12647ac5927771832223343abd0487490aced56e70640b34a3fe",
+      "candidate": "0997e47b32ae12647ac5927771832223343abd0487490aced56e70640b34a3fe"
+    },
+    "src/browser-memory-runtime.js": {
+      "baseline": "30f2b4b6cd401353398fdcf956e341fcd5cc36eb993a7082c125dc1097691dc2",
+      "candidate": "30f2b4b6cd401353398fdcf956e341fcd5cc36eb993a7082c125dc1097691dc2"
+    },
+    "src/browser-memory-sqlite.js": {
+      "baseline": "c1baa7dd6437789b3480bbd18cd6df7d04884e59a103a47ba87ba94e0b1708b7",
+      "candidate": "c1baa7dd6437789b3480bbd18cd6df7d04884e59a103a47ba87ba94e0b1708b7"
+    },
+    "src/browser-memory.js": {
+      "baseline": "f35fd9bc4397ec466084dbc18808fab36a4819120399993d099ac8c9161bf68f",
+      "candidate": "f35fd9bc4397ec466084dbc18808fab36a4819120399993d099ac8c9161bf68f"
+    },
+    "src/browser-runtime.js": {
+      "baseline": "af9f46b906b56728981d64043aa5de9db866e7641f48b0f14e2dc6d206be172d",
+      "candidate": "af9f46b906b56728981d64043aa5de9db866e7641f48b0f14e2dc6d206be172d"
+    },
+    "src/cdp/client.js": {
+      "baseline": "28dac7065bb769ac72a5de6759d0816adb11351f6cb61b37b991253d7cf2be4d",
+      "candidate": "28dac7065bb769ac72a5de6759d0816adb11351f6cb61b37b991253d7cf2be4d"
+    },
+    "src/cdp/page.js": {
+      "baseline": "f3b5229d0692819e04312de924f6f8c2c17e3851d6a43f108b1d055a41e8471f",
+      "candidate": "f3b5229d0692819e04312de924f6f8c2c17e3851d6a43f108b1d055a41e8471f"
+    },
+    "src/computer/contract.js": {
+      "baseline": "79ffe459e50480245a094bd613989eb1f8ec7dc2035cfe34bc47b9258853292c",
+      "candidate": "79ffe459e50480245a094bd613989eb1f8ec7dc2035cfe34bc47b9258853292c"
+    },
+    "src/computer/http.js": {
+      "baseline": "58a178a873239086eab0c8322a1a47908d60c296d916a8cefb402394e42b0db9",
+      "candidate": "58a178a873239086eab0c8322a1a47908d60c296d916a8cefb402394e42b0db9"
+    },
+    "src/computer/native-adapter.js": {
+      "baseline": "90c63295ede2cbb84be30c18c0d838133e80a445f1f82d4eaf7fb0508b9cc014",
+      "candidate": "90c63295ede2cbb84be30c18c0d838133e80a445f1f82d4eaf7fb0508b9cc014"
+    },
+    "src/computer/receipt-failures.js": {
+      "baseline": "94ea50b36c718e87ac0e379cda6a9e06c705b60bbd26aca8c7fcabbc1667c43a",
+      "candidate": "94ea50b36c718e87ac0e379cda6a9e06c705b60bbd26aca8c7fcabbc1667c43a"
+    },
+    "src/computer/responses.js": {
+      "baseline": "6153d2e667ffbe3177cd519568bdc8b24dd144d3b13c251fcb85fafc6dd733ff",
+      "candidate": "6153d2e667ffbe3177cd519568bdc8b24dd144d3b13c251fcb85fafc6dd733ff"
+    },
+    "src/computer/service.js": {
+      "baseline": "c59cdad19d36b65bfcdc59af46928e492a96dc653f80d7022d505b7768726959",
+      "candidate": "c59cdad19d36b65bfcdc59af46928e492a96dc653f80d7022d505b7768726959"
+    },
+    "src/computer/store.js": {
+      "baseline": "119199cc7f5c4cc5098096736ba8ec20ee9be6e99cdb1fc52522452fc049ccad",
+      "candidate": "119199cc7f5c4cc5098096736ba8ec20ee9be6e99cdb1fc52522452fc049ccad"
+    },
+    "src/config.js": {
+      "baseline": "e503846f8ab978fcab40b47813810e518258b67485a617e47b359ec9f578129a",
+      "candidate": "e503846f8ab978fcab40b47813810e518258b67485a617e47b359ec9f578129a"
+    },
+    "src/core/server.js": {
+      "baseline": "0636c1c07757ccbaff6684630a155a82f7de235811ce1e5bff94c2b31dc779b9",
+      "candidate": "0636c1c07757ccbaff6684630a155a82f7de235811ce1e5bff94c2b31dc779b9"
+    },
+    "src/devices.js": {
+      "baseline": "b1437378930c2ee40a1b3e6c4cf6b5039f89f84ee0a85239a8e4eff722d4d17b",
+      "candidate": "b1437378930c2ee40a1b3e6c4cf6b5039f89f84ee0a85239a8e4eff722d4d17b"
+    },
+    "src/discover-profiles.js": {
+      "baseline": "397287d5ed94ce5b5feb4ba6513480838ebd8f7d1f60eeedc8288875718762f8",
+      "candidate": "397287d5ed94ce5b5feb4ba6513480838ebd8f7d1f60eeedc8288875718762f8"
+    },
+    "src/discover-sessions.js": {
+      "baseline": "1c838ba9c9501a410726f1be87a18f69a66dc0f79885aba1035397a9f614045e",
+      "candidate": "1c838ba9c9501a410726f1be87a18f69a66dc0f79885aba1035397a9f614045e"
+    },
+    "src/elevate.js": {
+      "baseline": "0a2da4c260274326dec8bdc1e3b25b00b15db0ec13c0d3dd8b661444b8294479",
+      "candidate": "0a2da4c260274326dec8bdc1e3b25b00b15db0ec13c0d3dd8b661444b8294479"
+    },
+    "src/extension-management-route.js": {
+      "baseline": "22f17ff9b0962cd5e691f5d5595d0af69cbdede36680c58e240d5ca8da8fb5e7",
+      "candidate": "22f17ff9b0962cd5e691f5d5595d0af69cbdede36680c58e240d5ca8da8fb5e7"
+    },
+    "src/isolated-network.js": {
+      "baseline": "f2efa1c74ffb10ffde76d0421cc39607958e803edb08ea93d5cd6d99e0716281",
+      "candidate": "f2efa1c74ffb10ffde76d0421cc39607958e803edb08ea93d5cd6d99e0716281"
+    },
+    "src/launcher.js": {
+      "baseline": "96f0bf10ca6a81034dd91dd2df04d9d71829eef8711a024f556ffac5e6e202f6",
+      "candidate": "96f0bf10ca6a81034dd91dd2df04d9d71829eef8711a024f556ffac5e6e202f6"
+    },
+    "src/managed-browser-api.js": {
+      "baseline": "df519e14c1ec40bb1f3cde6c4422f41c32ad4cf45384d05c8a2e613ead97e37b",
+      "candidate": "df519e14c1ec40bb1f3cde6c4422f41c32ad4cf45384d05c8a2e613ead97e37b"
+    },
+    "src/managed-browser-service.js": {
+      "baseline": "81b89fcfe9c232bd1bb5e01a880a586d16c10a1429553e0654d1c742c3f131d0",
+      "candidate": "81b89fcfe9c232bd1bb5e01a880a586d16c10a1429553e0654d1c742c3f131d0"
+    },
+    "src/managed-browser/identity.js": {
+      "baseline": "3f03b641165322be0c0fd1efc81472bbd7b89a3b1dd570233bfd60fc96956918",
+      "candidate": "3f03b641165322be0c0fd1efc81472bbd7b89a3b1dd570233bfd60fc96956918"
+    },
+    "src/managed-browser/index.js": {
+      "baseline": "478ba64d7535fc5f84be61c08d0515e6fbd5db16e0829cc46b504a28ae135ced",
+      "candidate": "478ba64d7535fc5f84be61c08d0515e6fbd5db16e0829cc46b504a28ae135ced"
+    },
+    "src/managed-browser/page.js": {
+      "baseline": "d7b59ffc56abd421eb1ebf5bec97fb8266b41cadecacec8e8b77e0aba93bba6e",
+      "candidate": "d7b59ffc56abd421eb1ebf5bec97fb8266b41cadecacec8e8b77e0aba93bba6e"
+    },
+    "src/managed-browser/pipe.js": {
+      "baseline": "c2f136b64fa5a1008c873344a6a6f61b66ec3a9b1a97e631965e094ca738fc1a",
+      "candidate": "c2f136b64fa5a1008c873344a6a6f61b66ec3a9b1a97e631965e094ca738fc1a"
+    },
+    "src/managed-browser/security.js": {
+      "baseline": "4971d446ac174216e532cc6f3fa213f130c39ecb80ff4534fbae352bf81f5e16",
+      "candidate": "4971d446ac174216e532cc6f3fa213f130c39ecb80ff4534fbae352bf81f5e16"
+    },
+    "src/managed-grant.js": {
+      "baseline": "e3b38e5b89c544e119aac58421fa6694510ef43dd51d52836460527254bf6f65",
+      "candidate": "e3b38e5b89c544e119aac58421fa6694510ef43dd51d52836460527254bf6f65"
+    },
+    "src/mcp/server.js": {
+      "baseline": "245e3377643c4732f7b8096bc35832f7ae5520345be738ec13788a0e077bcb04",
+      "candidate": "245e3377643c4732f7b8096bc35832f7ae5520345be738ec13788a0e077bcb04"
+    },
+    "src/net.js": {
+      "baseline": "c757618078fff18d644231966afb96ef2b49f1892af63ab93f81a6ee27e61552",
+      "candidate": "c757618078fff18d644231966afb96ef2b49f1892af63ab93f81a6ee27e61552"
+    },
+    "src/network-supervisor.js": {
+      "baseline": "9da17bc4edf5e48fe6ede57d56bb637bd434d5618de4ed447992e2a4b4f9dd40",
+      "candidate": "9da17bc4edf5e48fe6ede57d56bb637bd434d5618de4ed447992e2a4b4f9dd40"
+    },
+    "src/operation-diagnostics-schema.js": {
+      "baseline": "67b6ff4ef3ea2cf07d22208e67ed0da94a93b911ee9ce08d76d6a762784c2621",
+      "candidate": "67b6ff4ef3ea2cf07d22208e67ed0da94a93b911ee9ce08d76d6a762784c2621"
+    },
+    "src/operation-diagnostics.js": {
+      "baseline": "d53726471733dc1e2af7684d1e27ad05c27a94ce7261005adf02312415f310a2",
+      "candidate": "d53726471733dc1e2af7684d1e27ad05c27a94ce7261005adf02312415f310a2"
+    },
+    "src/outlook-contract.js": {
+      "baseline": "3b88e69d2cdc8b13375d9aa6e69570c6f1df4cfe2677d628a5509648871ea92e",
+      "candidate": "3b88e69d2cdc8b13375d9aa6e69570c6f1df4cfe2677d628a5509648871ea92e"
+    },
+    "src/policy.js": {
+      "baseline": "2d60d3da3bdd34afa52f4beee8897d4e48fa3d06077741804624caecd8404d81",
+      "candidate": "2d60d3da3bdd34afa52f4beee8897d4e48fa3d06077741804624caecd8404d81"
+    },
+    "src/process-lease.js": {
+      "baseline": "3e3b8618d354d40c831f33e585013b3d91aeaa0c3a69d079ea34121aeeab06d4",
+      "candidate": "3e3b8618d354d40c831f33e585013b3d91aeaa0c3a69d079ea34121aeeab06d4"
+    },
+    "src/setup-diagnostics.js": {
+      "baseline": "91c3e385855c6457faa152ffc9b6378259d2353970ba5acd8191766b3e004776",
+      "candidate": "91c3e385855c6457faa152ffc9b6378259d2353970ba5acd8191766b3e004776"
+    },
+    "src/store-extension.js": {
+      "baseline": "7e76b9569c15ad612e1bae41ae42ff922330dbafbb6978f05f261df19c1916d9",
+      "candidate": "7e76b9569c15ad612e1bae41ae42ff922330dbafbb6978f05f261df19c1916d9"
+    },
+    "src/update-drain.js": {
+      "baseline": "6ac4afc88d92a25b58fbd72212e8d602b23c90c7fd513bcce0be410d3e1bb0f1",
+      "candidate": "6ac4afc88d92a25b58fbd72212e8d602b23c90c7fd513bcce0be410d3e1bb0f1"
+    },
+    "src/windows-network-storage.js": {
+      "baseline": "d8b0cfe695f12235def25746f1d53b091f3a97fcc8af804d532409d6cae51812",
+      "candidate": "d8b0cfe695f12235def25746f1d53b091f3a97fcc8af804d532409d6cae51812"
+    },
+    "src/ws-server.js": {
+      "baseline": "4f3af91d12d538d18e30fca6f43e8d3e3f83362d574996307df099d37773f498",
+      "candidate": "4f3af91d12d538d18e30fca6f43e8d3e3f83362d574996307df099d37773f498"
+    },
+    "native/confirmation/linux/so.sym.companion.confirm.policy": {
+      "baseline": "cf2778576db8b4f7fb2047616a8fb5531e1a6cf29c18739cdc509fa547ee87d6",
+      "candidate": "cf2778576db8b4f7fb2047616a8fb5531e1a6cf29c18739cdc509fa547ee87d6"
+    },
+    "native/confirmation/macos/Confirm.swift": {
+      "baseline": "cedfdaeaebda3ecb62fafe18bc17ad3db214e06d1aa91328b623e3f0300d3b28",
+      "candidate": "cedfdaeaebda3ecb62fafe18bc17ad3db214e06d1aa91328b623e3f0300d3b28"
+    },
+    "native/confirmation/windows/Confirm.csproj": {
+      "baseline": "6ca1bcd418d13d3ee591a8c2c0921f1a744566810e64e2fb9982884548974eda",
+      "candidate": "6ca1bcd418d13d3ee591a8c2c0921f1a744566810e64e2fb9982884548974eda"
+    },
+    "native/confirmation/windows/Program.cs": {
+      "baseline": "a3de3802ff0484df699b513acdf9f889fc3e36fa002448d6fe04fbaa64e2edac",
+      "candidate": "a3de3802ff0484df699b513acdf9f889fc3e36fa002448d6fe04fbaa64e2edac"
+    },
+    "native/linux/accessibility.hpp": {
+      "baseline": "3691d781fa83af7cec63a1b3c52dc982d040159680bf68212c192b298e6d3ac1",
+      "candidate": "3691d781fa83af7cec63a1b3c52dc982d040159680bf68212c192b298e6d3ac1"
+    },
+    "native/linux/bundle-runtime.cjs": {
+      "baseline": "db0267d461785d7f9c1e8d255c6df58da260270b586bead33c51195e9f6b5208",
+      "candidate": "db0267d461785d7f9c1e8d255c6df58da260270b586bead33c51195e9f6b5208"
+    },
+    "native/linux/ci-dependencies.sh": {
+      "baseline": "ed7bc7b5a7622f3749f9d250ad9106346aff6117e344379b12f8b6109e9679a8",
+      "candidate": "ed7bc7b5a7622f3749f9d250ad9106346aff6117e344379b12f8b6109e9679a8"
+    },
+    "native/linux/computer.cpp": {
+      "baseline": "5f40b684df09442852e84a7b4000626f08b0c45f4fc491125ac5017e22440943",
+      "candidate": "5f40b684df09442852e84a7b4000626f08b0c45f4fc491125ac5017e22440943"
+    },
+    "native/linux/control.hpp": {
+      "baseline": "ca35fb0dcb956d781874b57ececb6ee85d5ab620756c335bd9dce8e19067dfb7",
+      "candidate": "ca35fb0dcb956d781874b57ececb6ee85d5ab620756c335bd9dce8e19067dfb7"
+    },
+    "native/linux/evidence/ci-35350879743.txt": {
+      "baseline": "f6ea7ed098f9be2c61a9c7ffac922d3692a7ec6d0242f8ecd7d62102330e8496",
+      "candidate": "f6ea7ed098f9be2c61a9c7ffac922d3692a7ec6d0242f8ecd7d62102330e8496"
+    },
+    "native/linux/evidence/ci-35363331093.txt": {
+      "baseline": "84b22102d8895f8d399fe22e73ccc747aee6b1dea130e136155c061df5ae1805",
+      "candidate": "84b22102d8895f8d399fe22e73ccc747aee6b1dea130e136155c061df5ae1805"
+    },
+    "native/linux/evidence/gtk-schema-35363331093.json": {
+      "baseline": "92db0ce20463ed003acd968be23c7df19355ecc1ecfec000aca4fbf8ccef6132",
+      "candidate": "92db0ce20463ed003acd968be23c7df19355ecc1ecfec000aca4fbf8ccef6132"
+    },
+    "native/linux/input-safety.hpp": {
+      "baseline": "a4a506fbe7b6ecad853d5b2eb008ee673ef842b6f7f94ef0f4d37a9e86216920",
+      "candidate": "a4a506fbe7b6ecad853d5b2eb008ee673ef842b6f7f94ef0f4d37a9e86216920"
+    },
+    "native/linux/input.hpp": {
+      "baseline": "719eab13acd370b49d3265865d213f534209ffd9596c61c03019a33caf088c4c",
+      "candidate": "719eab13acd370b49d3265865d213f534209ffd9596c61c03019a33caf088c4c"
+    },
+    "native/linux/pipewire.hpp": {
+      "baseline": "788713ee9b649f764e98f307a502aadc9656408d736f3bc228adeceaf06c4a2d",
+      "candidate": "788713ee9b649f764e98f307a502aadc9656408d736f3bc228adeceaf06c4a2d"
+    },
+    "native/linux/portal-control.hpp": {
+      "baseline": "cd678c8f9c66a8f8fcc002864cfccab0d03e2d58f729490bf17975b98c2c0f1d",
+      "candidate": "cd678c8f9c66a8f8fcc002864cfccab0d03e2d58f729490bf17975b98c2c0f1d"
+    },
+    "native/linux/portal.hpp": {
+      "baseline": "fb32d40b9ad240844e3d66d775a4ad9224a2d99db07fe6108a97766ff8cd2192",
+      "candidate": "fb32d40b9ad240844e3d66d775a4ad9224a2d99db07fe6108a97766ff8cd2192"
+    },
+    "native/linux/session-binding.hpp": {
+      "baseline": "9136b13921138d3e982781ccfb616a9f5c7b0bf56d6daefae41e2b5e3ca3349a",
+      "candidate": "9136b13921138d3e982781ccfb616a9f5c7b0bf56d6daefae41e2b5e3ca3349a"
+    },
+    "native/linux/storage.hpp": {
+      "baseline": "df5977227e709d70a46f815efa44b99a644e220ed055f6db53d47b0669ab0644",
+      "candidate": "df5977227e709d70a46f815efa44b99a644e220ed055f6db53d47b0669ab0644"
+    },
+    "native/linux/stream-identity.hpp": {
+      "baseline": "5ed7283ad4a266908eda3608efdc48f012bbb23238f2af3863143ff86496226c",
+      "candidate": "5ed7283ad4a266908eda3608efdc48f012bbb23238f2af3863143ff86496226c"
+    },
+    "native/linux/window-accessibility.hpp": {
+      "baseline": "73e2c02fa97c1df2c4a5451011d22a0729dcebea8d34a390f22968911db175f7",
+      "candidate": "73e2c02fa97c1df2c4a5451011d22a0729dcebea8d34a390f22968911db175f7"
+    },
+    "native/linux/x11-input.hpp": {
+      "baseline": "cd5cee1d38fcf68ea7800ee79a9f40b12505cf756cafbb98f25d2673bcc53531",
+      "candidate": "cd5cee1d38fcf68ea7800ee79a9f40b12505cf756cafbb98f25d2673bcc53531"
+    },
+    "native/macos/Computer.swift": {
+      "baseline": "69392914152743cd7b249d932b546af1bd482edef30a1a627670134ae9243e22",
+      "candidate": "69392914152743cd7b249d932b546af1bd482edef30a1a627670134ae9243e22"
+    },
+    "native/macos/DispatchEvidence.swift": {
+      "baseline": "8448979e7e90ecfdb19cd6cd191ccf31853fcf8f739351aa52fdddab5c16f47a",
+      "candidate": "8448979e7e90ecfdb19cd6cd191ccf31853fcf8f739351aa52fdddab5c16f47a"
+    },
+    "native/macos/Safety.swift": {
+      "baseline": "e5a792f8f3277531c1b18086ba979596a855b5234b14db4961e43c1720c616c5",
+      "candidate": "e5a792f8f3277531c1b18086ba979596a855b5234b14db4961e43c1720c616c5"
+    },
+    "native/outlook/AttachmentDownload.cs": {
+      "baseline": "186ff88825867c7f42ccdcbafed6e9a88941204530c315d62d8927ab3f5ce594",
+      "candidate": "186ff88825867c7f42ccdcbafed6e9a88941204530c315d62d8927ab3f5ce594"
+    },
+    "native/outlook/DraftBatch.cs": {
+      "baseline": "10774ee0ec15651c34e1bd560cfa203b0cfd57dc27d91d5332e09752cdf53c15",
+      "candidate": "10774ee0ec15651c34e1bd560cfa203b0cfd57dc27d91d5332e09752cdf53c15"
+    },
+    "native/outlook/DraftLifecycle.cs": {
+      "baseline": "7331de0c723d6236f2a053bfebc303fe27ad105f21094b77030f2fe4275dce1a",
+      "candidate": "7331de0c723d6236f2a053bfebc303fe27ad105f21094b77030f2fe4275dce1a"
+    },
+    "native/outlook/InlineImageCleanup.cs": {
+      "baseline": "36b2fbed1152352fa7d31dfd675e9306f58e49ebebfd5f611fbf6ee666ad76f6",
+      "candidate": "36b2fbed1152352fa7d31dfd675e9306f58e49ebebfd5f611fbf6ee666ad76f6"
+    },
+    "native/outlook/JsonConsole.cs": {
+      "baseline": "aa3f9bb4d837247597ce59478a33506866d09810356553e850169e6d8843fbd6",
+      "candidate": "aa3f9bb4d837247597ce59478a33506866d09810356553e850169e6d8843fbd6"
+    },
+    "native/outlook/MailApi.cs": {
+      "baseline": "0ecbeb270c786c8b66d0e05c33364941b0469e87abefd05ab8deb7a25d2a8562",
+      "candidate": "0ecbeb270c786c8b66d0e05c33364941b0469e87abefd05ab8deb7a25d2a8562"
+    },
+    "native/outlook/MailChanges.cs": {
+      "baseline": "3f3705e508496329710ff82e68c949d99c1150a32a49273af13009866fcdadc2",
+      "candidate": "3f3705e508496329710ff82e68c949d99c1150a32a49273af13009866fcdadc2"
+    },
+    "native/outlook/MessageFilter.cs": {
+      "baseline": "6f67c776398e014df30f71704a8a2b5a4781370d4be3299390c5b5c81a830a59",
+      "candidate": "6f67c776398e014df30f71704a8a2b5a4781370d4be3299390c5b5c81a830a59"
+    },
+    "native/outlook/NativeOperations.cs": {
+      "baseline": "95a614fe0e8c8b19366decd536a2e1b6a8180300889e9ef4e2d20cb85d9bc998",
+      "candidate": "95a614fe0e8c8b19366decd536a2e1b6a8180300889e9ef4e2d20cb85d9bc998"
+    },
+    "native/outlook/OutlookBridge.cs": {
+      "baseline": "8ac6129cf8229e285adf6ad4a7346df6800fa16676aece56e1157107c657cb65",
+      "candidate": "8ac6129cf8229e285adf6ad4a7346df6800fa16676aece56e1157107c657cb65"
+    },
+    "native/outlook/Program.cs": {
+      "baseline": "bd8087fa7100578ad4de0dd77111e017dfb8b6d20cb1b743aaf99cf748de9b19",
+      "candidate": "bd8087fa7100578ad4de0dd77111e017dfb8b6d20cb1b743aaf99cf748de9b19"
+    },
+    "native/outlook/README.md": {
+      "baseline": "174dfb8395918ea8f870399d2208301e0ba38dea0c3df461f63f1d362d5dea5d",
+      "candidate": "174dfb8395918ea8f870399d2208301e0ba38dea0c3df461f63f1d362d5dea5d"
+    },
+    "native/outlook/ReplyRecipients.cs": {
+      "baseline": "b4ee7d2a28bf6dc62cada0136b69f4833ce1ac3af67fb661f187f8879d2c02ab",
+      "candidate": "b4ee7d2a28bf6dc62cada0136b69f4833ce1ac3af67fb661f187f8879d2c02ab"
+    },
+    "native/outlook/SendCategory.cs": {
+      "baseline": "eed9ddb1702c164a8a5cd501e55552da7d6413bb7d4c49a0bf793497f7c8395b",
+      "candidate": "eed9ddb1702c164a8a5cd501e55552da7d6413bb7d4c49a0bf793497f7c8395b"
+    },
+    "native/outlook/SymCompanionOutlook.csproj": {
+      "baseline": "cbfb73edd2170a54b91a43e6661e67e5c40d84779aa84b45cc1c5695107e2f4d",
+      "candidate": "cbfb73edd2170a54b91a43e6661e67e5c40d84779aa84b45cc1c5695107e2f4d"
+    },
+    "native/windows/Accessibility.cs": {
+      "baseline": "ab0002562a0c9eae36f1529328259c62e1857d1e5193f867df68c7d4813f4acf",
+      "candidate": "ab0002562a0c9eae36f1529328259c62e1857d1e5193f867df68c7d4813f4acf"
+    },
+    "native/windows/AdminJob.cs": {
+      "baseline": "df82083c0e1b295fdaad481917fc19021adef364593ea76393a3438c75603c91",
+      "candidate": "df82083c0e1b295fdaad481917fc19021adef364593ea76393a3438c75603c91"
+    },
+    "native/windows/AdminService.cs": {
+      "baseline": "b8b8116df2973b0359932db1660b4aedf2e7232a993a16d37f44679d3130d77a",
+      "candidate": "b8b8116df2973b0359932db1660b4aedf2e7232a993a16d37f44679d3130d77a"
+    },
+    "native/windows/Capture.cs": {
+      "baseline": "dcdccd532e2e1eae321fb55f8b130f3d37461a3357591a106b75adfb71a8f767",
+      "candidate": "dcdccd532e2e1eae321fb55f8b130f3d37461a3357591a106b75adfb71a8f767"
+    },
+    "native/windows/ChildLifetime.cs": {
+      "baseline": "d10c2afc0b79b7b7bbe2a939840b875cb91d6c09c88ab710a1ec1f4551ef1923",
+      "candidate": "d10c2afc0b79b7b7bbe2a939840b875cb91d6c09c88ab710a1ec1f4551ef1923"
+    },
+    "native/windows/Computer.csproj": {
+      "baseline": "e242168ffdc94b01ae4c391f95fb7da9955737e1765109f5247299ccb2349073",
+      "candidate": "e242168ffdc94b01ae4c391f95fb7da9955737e1765109f5247299ccb2349073"
+    },
+    "native/windows/ControlOperations.cs": {
+      "baseline": "ed18845905432518c56c9134d567e05f9c90aa67e8b93b0fc1ed52bd9397e7ea",
+      "candidate": "ed18845905432518c56c9134d567e05f9c90aa67e8b93b0fc1ed52bd9397e7ea"
+    },
+    "native/windows/ControllerLease.cs": {
+      "baseline": "b462f10f6c9e0e570a19a1ddf7ad87ec01def007d656db193cab58c49ba4736a",
+      "candidate": "b462f10f6c9e0e570a19a1ddf7ad87ec01def007d656db193cab58c49ba4736a"
+    },
+    "native/windows/Desktop.cs": {
+      "baseline": "cf8ee4545b807f9d1c2dca720581348f28f651ea55e7b275ce6ad0651fada933",
+      "candidate": "cf8ee4545b807f9d1c2dca720581348f28f651ea55e7b275ce6ad0651fada933"
+    },
+    "native/windows/DisplayMode.cs": {
+      "baseline": "8567f3a576c9ae044d297f293f0e591d0f1ac68f68187340d0c79f18ccdd2212",
+      "candidate": "8567f3a576c9ae044d297f293f0e591d0f1ac68f68187340d0c79f18ccdd2212"
+    },
+    "native/windows/Fixture.cs": {
+      "baseline": "2a44c31051e82329b96572fe6cd79239e5e05b943c6b228c6605dda3f7dc6b52",
+      "candidate": "2a44c31051e82329b96572fe6cd79239e5e05b943c6b228c6605dda3f7dc6b52"
+    },
+    "native/windows/Input.cs": {
+      "baseline": "fbb162dd33c0a1c6e3294a71c6faaf627f6a430a9b0fcabecc4c34cb38453260",
+      "candidate": "fbb162dd33c0a1c6e3294a71c6faaf627f6a430a9b0fcabecc4c34cb38453260"
+    },
+    "native/windows/InputRecovery.cs": {
+      "baseline": "2e6511c2874a9aee40082e53e57c6612e07477d2990a3f744145094834f03ae0",
+      "candidate": "2e6511c2874a9aee40082e53e57c6612e07477d2990a3f744145094834f03ae0"
+    },
+    "native/windows/Native.cs": {
+      "baseline": "cc14f17802b8d3f09f61e784ee79826fe28c5777e608d77e4ced6809a2791870",
+      "candidate": "cc14f17802b8d3f09f61e784ee79826fe28c5777e608d77e4ced6809a2791870"
+    },
+    "native/windows/Program.cs": {
+      "baseline": "301a4f7f56ad885c6b3b6b445a784ca0a0135a6f3cfdeedf60e4124d020fc5b4",
+      "candidate": "301a4f7f56ad885c6b3b6b445a784ca0a0135a6f3cfdeedf60e4124d020fc5b4"
+    },
+    "native/windows/README.md": {
+      "baseline": "b4855bfac66acee0603e57101b17d0dc6aa8e74b6e241cedd6451556f0c9275b",
+      "candidate": "b4855bfac66acee0603e57101b17d0dc6aa8e74b6e241cedd6451556f0c9275b"
+    },
+    "native/windows/Run-FixtureCI.ps1": {
+      "baseline": "e3db74ac9ebde4219aa00594736b89d89569dcb82a94970879ad80fffd9ec744",
+      "candidate": "e3db74ac9ebde4219aa00594736b89d89569dcb82a94970879ad80fffd9ec744"
+    },
+    "native/windows/Run-ReducedFixtureCI.ps1": {
+      "baseline": "09cf834600218b0c89685e1266f847767834101acb7017fced83615923a0881c",
+      "candidate": "09cf834600218b0c89685e1266f847767834101acb7017fced83615923a0881c"
+    },
+    "native/windows/Run-StandardFixtureCI.ps1": {
+      "baseline": "f9ac030a9e8aa9065a6fa43eb4ca14fc9ecc7ee76d15c694369462bc889804d6",
+      "candidate": "f9ac030a9e8aa9065a6fa43eb4ca14fc9ecc7ee76d15c694369462bc889804d6"
+    },
+    "native/windows/app.manifest": {
+      "baseline": "3a4220b296246df552d05c684f9e876c3c028ce623b707a0b95aaed838c9b061",
+      "candidate": "3a4220b296246df552d05c684f9e876c3c028ce623b707a0b95aaed838c9b061"
+    }
+  },
+  "changedFiles": [
+    ".github/workflows/automatic-updates.yml",
+    "gui/bridge-runtime.js",
+    "gui/main.js",
+    "gui/package-lock.json",
+    "gui/package.json",
+    "gui/renderer/account-ui.js",
+    "gui/renderer/app.js",
+    "package-lock.json",
+    "package.json",
+    "private-apps/claude-linux/README.md",
+    "private-apps/claude-linux/core.cjs",
+    "private-apps/claude-linux/inbox.cjs",
+    "private-apps/claude-linux/index.html",
+    "private-apps/claude-linux/manifest.json",
+    "private-apps/claude-linux/mcp.cjs",
+    "private-apps/claude-linux/plugin.cjs",
+    "private-apps/claude-linux/release.json",
+    "private-apps/claude-linux/server.cjs",
+    "private-apps/claude-linux/test.cjs",
+    "private-apps/claude-linux/ui.js",
+    "test/claude-plugin-package.test.cjs",
+    "test/companion-approvals.electron.cjs",
+    "test/hidden-pass-reconciliation.test.cjs",
+    "test/pass-inventory-budget.test.js"
+  ],
+  "cachedEvidence": {
+    "sha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3"
+  },
+  "qualification": "Cached beta92 helper/bootstrap and Chrome protocol qualification only. No claim that old helper status or all platform Chrome state was freshly read. Current native suites and ARM live read-only browser acceptance remain separate."
+}
