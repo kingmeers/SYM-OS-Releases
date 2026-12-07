@@ -438,7 +438,7 @@
         "signing": {
           "status": "verified",
           "notarized": true,
-          "evidenceSha256": "382b80f2cee921e4d27f853adfac05b938301283c1fe917171aed6c986b710e6"
+          "evidenceSha256": "b8fb8c612f759b2a8c14fc7e3b3452bb7888f52bdd78c7f082825f729fb5cc7d"
         },
         "apiCompatibility": [
           "sym.management.v1"
@@ -459,7 +459,7 @@
         "signing": {
           "status": "verified",
           "notarized": true,
-          "evidenceSha256": "382b80f2cee921e4d27f853adfac05b938301283c1fe917171aed6c986b710e6"
+          "evidenceSha256": "b8fb8c612f759b2a8c14fc7e3b3452bb7888f52bdd78c7f082825f729fb5cc7d"
         },
         "apiCompatibility": [
           "sym.management.v1"
@@ -480,7 +480,7 @@
         "signing": {
           "status": "verified",
           "notarized": true,
-          "evidenceSha256": "382b80f2cee921e4d27f853adfac05b938301283c1fe917171aed6c986b710e6"
+          "evidenceSha256": "b8fb8c612f759b2a8c14fc7e3b3452bb7888f52bdd78c7f082825f729fb5cc7d"
         },
         "apiCompatibility": [
           "sym.management.v1"
@@ -501,7 +501,7 @@
         "signing": {
           "status": "verified",
           "notarized": true,
-          "evidenceSha256": "382b80f2cee921e4d27f853adfac05b938301283c1fe917171aed6c986b710e6"
+          "evidenceSha256": "b8fb8c612f759b2a8c14fc7e3b3452bb7888f52bdd78c7f082825f729fb5cc7d"
         },
         "apiCompatibility": [
           "sym.management.v1"
@@ -970,6 +970,10 @@
     {
       "file": "beta93-windows-suite.json",
       "sha256": "758f04810626c43b51591cdb539def196ef2305b905b1fb4ec6dcd13f99a74d0"
+    },
+    {
+      "file": "0.5.0-beta.93-mac-signing.json",
+      "sha256": "b8fb8c612f759b2a8c14fc7e3b3452bb7888f52bdd78c7f082825f729fb5cc7d"
     }
   ]
 }
