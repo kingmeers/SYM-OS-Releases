@@ -3,11 +3,83 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.92",
+    "preview": "0.5.0-beta.93",
     "stable": null,
-    "windows_preview": "0.5.0-beta.92"
+    "windows_preview": "0.5.0-beta.93"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.93",
+      "tag": "v0.5.0-beta.93",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.93/RELEASE-VERIFICATION.md",
+      "source_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+      "platforms": {
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.93-linux-amd64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.93/Sym-0.5.0-beta.93-linux-amd64.deb",
+          "sha256": "36b22aed1d4aa5898257db93e0d0b4dc4418828d31c16f940f018a39533612ec",
+          "size_bytes": 158674548,
+          "source_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "runtime_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.93-linux-x86_64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.93/Sym-0.5.0-beta.93-linux-x86_64.AppImage",
+          "sha256": "24967e70cb0e0cc21844f271339487bdba0ba7414378a51ebf03ea2f849db45e",
+          "size_bytes": 199370659,
+          "source_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "runtime_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.93-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.93/Sym-0.5.0-beta.93-macos-arm64.dmg",
+          "sha256": "aaf6b13145db18605fb5d5973b232cc95fb757d74c7efaf3671eb2a3e3996ecf",
+          "size_bytes": 227369736,
+          "source_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "runtime_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.93-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.93/Sym-0.5.0-beta.93-macos-x64.dmg",
+          "sha256": "207fd0c87999b6f973cc3dc2be4b1bbfd784884059e15e619a6e3a54eded243d",
+          "size_bytes": 229561590,
+          "source_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "runtime_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.93-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.93/Sym-Setup-0.5.0-beta.93-windows-x64.exe",
+          "sha256": "8a31501a24a3d1b955d474732642c1dcbe3acede7cca9b510b81a7c95cda6cdc",
+          "size_bytes": 263343178,
+          "source_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "runtime_commit": "ae6633263c52f725de9d006fdccbefc1691164b2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Reduce idle Companion traffic while retaining silent Pass revocation reconciliation. Show device inventory without probing every historical computer; preserve fresh selected-device settings and server authorization. Installed privileged helpers remain unchanged; cached off baseline and unchanged source dependencies are explicit. Windows is unsigned preview; own Mac read-only acceptance does not claim customer-wide acceptance."
+    },
     {
       "version": "0.5.0-beta.92",
       "tag": "v0.5.0-beta.92",

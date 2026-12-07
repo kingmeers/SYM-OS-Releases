@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';import fs from 'node:fs/promises';import {pathToFileURL} from 'node:url';
 import {VERSION,SOURCE,MERGE,EQUIVALENCE,sha,checkScopedNative,checkEvidenceFiles} from './check-beta93-native.mjs';
-export const PINS={native:'382b80f2cee921e4d27f853adfac05b938301283c1fe917171aed6c986b710e6',release:'56706dedcbe328897abd6c1be800c3d8685231e6b825d0323c1a693225e52d73',releaseId:472929103,immutable:'PENDING_REVIEWED_IMMUTABLE_APPROVAL',target:'PENDING_REVIEWED_ARCHIVE_MERGE'};
+export const PINS={native:'382b80f2cee921e4d27f853adfac05b938301283c1fe917171aed6c986b710e6',release:'56706dedcbe328897abd6c1be800c3d8685231e6b825d0323c1a693225e52d73',releaseId:472929103,immutable:'a8cc3d92bf9f7174eb253144b44facc37d2bb1b3920d32a1b2820bfd13c89c47',target:'1985f5050538e02bcf4f88431f0077b242c80ce2'};
 const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
 export async function checkFinalPromotion({read=p=>fs.readFile(p),recoveryVersion='',catalogue,pins=PINS}={}){
  const c=catalogue||JSON.parse(await read('releases.json'));if(![c.latest?.preview,c.latest?.windows_preview,recoveryVersion].includes(VERSION))return {required:false};
