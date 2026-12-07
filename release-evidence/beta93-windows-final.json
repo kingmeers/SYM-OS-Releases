@@ -1,0 +1,18 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "windows",
+  "testFamily": "final",
+  "originalPrivateReceiptSha256": "7c8c4cc812513ae1a3595f89283ff9fea1fe129a0f8b78888aba3caca286f27e",
+  "result": {
+    "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+    "version": "0.5.0-beta.93",
+    "arch": "x64",
+    "platform": "win32",
+    "suite": true,
+    "network": true,
+    "hiddenWindow": true,
+    "payloadParity": true
+  }
+}

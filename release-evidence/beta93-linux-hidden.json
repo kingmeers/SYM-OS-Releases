@@ -1,0 +1,38 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "linux",
+  "testFamily": "hidden",
+  "originalPrivateReceiptSha256": "abdbd98963acd79fbec98da674b18e3403f34e9df25c056d59e1bd9117295fde",
+  "result": {
+    "version": "0.5.0-beta.93",
+    "first": {
+      "gets": 1,
+      "cloud": 0,
+      "snapshots": 0,
+      "visible": false
+    },
+    "hidden": {
+      "gets": 2,
+      "cloud": 0,
+      "snapshots": 0,
+      "passes": 0,
+      "deletedCount": 1
+    },
+    "shown": {
+      "gets": 2,
+      "cloud": 1,
+      "snapshots": 1,
+      "visible": true
+    },
+    "afterSleepGap": {
+      "gets": 3,
+      "cloud": 2,
+      "snapshots": 1
+    },
+    "realWindowVisibility": true,
+    "clockAdvanced": true,
+    "productionRequests": 0
+  }
+}

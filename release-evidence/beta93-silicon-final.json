@@ -1,0 +1,18 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "silicon",
+  "testFamily": "final",
+  "originalPrivateReceiptSha256": "64da822dfaa2177c78fda1add0fea96549d7fdfe7b809196782d9892278ade48",
+  "result": {
+    "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+    "version": "0.5.0-beta.93",
+    "arch": "arm64",
+    "suite": true,
+    "network": true,
+    "hiddenWindow": true,
+    "payloadParity": true,
+    "dmgSha256": "aaf6b13145db18605fb5d5973b232cc95fb757d74c7efaf3671eb2a3e3996ecf"
+  }
+}

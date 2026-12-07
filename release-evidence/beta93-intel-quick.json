@@ -1,0 +1,22 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "intel",
+  "testFamily": "quick",
+  "originalPrivateReceiptSha256": "a66b2403fa03a1abc44fc7ae624730f89f79a3f82c2fe6b40b708d5032c44f49",
+  "result": {
+    "platform": "darwin",
+    "arch": "x64",
+    "checks": [
+      "sandbox and active-display placement",
+      "Escape hides",
+      "blur hides"
+    ],
+    "stage": "complete",
+    "version": "0.5.0-beta.93",
+    "ok": true,
+    "nativeShortcut": "not_run",
+    "registered": true
+  }
+}

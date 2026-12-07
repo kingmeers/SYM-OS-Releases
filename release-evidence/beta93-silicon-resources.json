@@ -1,0 +1,166 @@
+{
+  "kind": "sym.native.platform-evidence",
+  "version": "0.5.0-beta.93",
+  "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "host": "silicon",
+  "testFamily": "resources",
+  "originalPrivateReceiptSha256": "0d94f9abb325e43c095f2d93ec3917da978c5a59946e1ce4edccbdaa56708977",
+  "result": {
+    "source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+    "version": "0.5.0-beta.93",
+    "helperRuntime": {
+      "version": "0.5.0-beta.93",
+      "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+    },
+    "modules": [
+      {
+        "path": "main.js",
+        "sha256": "6bfe2854d89d0ac2dab37b7d89a9351cbaeaaded9161ce2bc0a302d490603ca1"
+      },
+      {
+        "path": "bridge-runtime.js",
+        "sha256": "f581b5d4c4a3815294be2c8d3e69040d1c175b07f97f9f111bf973f9a1527da6"
+      },
+      {
+        "path": "browser-labels.js",
+        "sha256": "ec7d33046defe3634515cea3fe936ce94837bff4ba2831e01449aa947462bd3c"
+      },
+      {
+        "path": "host-settings.js",
+        "sha256": "9211215fa2cd1758d5ec245d7851cda1936402a4a097678e8ca0df37ed711506"
+      },
+      {
+        "path": "diagnostics.js",
+        "sha256": "0a9efc2cfe37abd7b372501365832efbf3966bda26de5160d353fc4b5e23e14e"
+      },
+      {
+        "path": "browser-memory-controls.js",
+        "sha256": "e5cdeaa8077affec3c03ac8dc060af17114b077842095acd039d98acdf0b5439"
+      },
+      {
+        "path": "update-policy.js",
+        "sha256": "08928b1dcdab3ad80b0fdf5e39c9b22263eb07b4767e68a3f0179ea53243b7e5"
+      },
+      {
+        "path": "update-install.js",
+        "sha256": "8299e8463ecbce007422939bc8328141d7b71d3b3ad6d585c5836bdb57125511"
+      },
+      {
+        "path": "automatic-updates.js",
+        "sha256": "0a81d0f7caa778ac91b610971a7a4d1f372ed1558f8f77b55689b6995b29b5e7"
+      },
+      {
+        "path": "app-management.js",
+        "sha256": "15c1e90821a025b0d3d9ce13c324a3b3513970e16c6d19581b040222a98ae877"
+      },
+      {
+        "path": "admin/management-route.js",
+        "sha256": "201e40e7f48ea11f0bc1718557022a88b58fccbbf7f50010f5dc404c5e0d03b3"
+      },
+      {
+        "path": "admin/helper-client.js",
+        "sha256": "fc247d37e2ea945a3f72ee61f8b1aed61d32b1ff0ce88c8049f751ae316a00b7"
+      },
+      {
+        "path": "admin/runtime-info.js",
+        "sha256": "b62af14aab043123da0aca0a0de0614e0c278cbbb5fa5b9e225caa0b6243c5d9"
+      },
+      {
+        "path": "companion-diagnostics.js",
+        "sha256": "01345d50365325848757c4fa460b9c1b56155fb327dda35153de3d1e3e619bf3"
+      }
+    ],
+    "tests": [
+      {
+        "path": "pass-inventory-budget.test.js",
+        "sha256": "c4902b4e7e1d307777a11db62f20f2aaba01f60e95746f24aa15fc76b6bb8d9a"
+      },
+      {
+        "path": "hidden-pass-reconciliation.test.cjs",
+        "sha256": "94a283ac09f7600e12faf0809447c93ab9397743d8e6deca1e03da35f62e2a55"
+      },
+      {
+        "path": "host-resource-controls.test.cjs",
+        "sha256": "6acc8ac85ca54f18f920b771d7d9695f4b9dff8518f351f8921b92c950499d73"
+      },
+      {
+        "path": "host-settings.test.cjs",
+        "sha256": "b3385096bc357f6202049ea8d1cd9ca2ecf183a481f0b8963367bfa4dabefd4a"
+      },
+      {
+        "path": "host-settings-management.test.cjs",
+        "sha256": "2deb88954594a2e46cfa76eaab01d104484e9c34df964d4bdf73c39a47b04507"
+      },
+      {
+        "path": "update-version-pin.test.cjs",
+        "sha256": "84cc4a63fcb811db27bd871aedf3c88701dd8805aeb2de340fc92b27c4e381db"
+      },
+      {
+        "path": "automatic-updates.test.cjs",
+        "sha256": "4ca7f74189b22ccbbb06f62de13c242113caa836a70ddce76f70cc7ff9019e8a"
+      },
+      {
+        "path": "update-install.test.js",
+        "sha256": "147644c986a7329bf59653b30b55c7f285e75e3c48aa2500ce3d597fa07eadfe"
+      },
+      {
+        "path": "diagnostic-actionable.test.cjs",
+        "sha256": "68b5d3b4f63e2bdb4670679a1fcd5fbf0c56758b5ac40ba7be14c950bb37b70b"
+      },
+      {
+        "path": "diagnostic-certainty.test.cjs",
+        "sha256": "768bbbab489ca7b7eda6fd23eb6fe3619b2ae05241f61914e0d29b42025ff123"
+      },
+      {
+        "path": "browser-extension-management.test.cjs",
+        "sha256": "3dddd440293c592f16c074d281cc56f98858d23e0211a599edd3e8cd7f0ec606"
+      },
+      {
+        "path": "operator-account-lifecycle-management.test.cjs",
+        "sha256": "5a606b0b057ed378e45572e916daac2e77fca1696ec407a333dc854fc60e7f3f"
+      },
+      {
+        "path": "operator-account-lifecycle.test.cjs",
+        "sha256": "dc263834c7b069567f1436ba344268379821e64d7e187e50a913a50768c260e3"
+      },
+      {
+        "path": "operator-connection-management.test.cjs",
+        "sha256": "45c4adf3d8f96f3c9da3c8c06eed9a003de648bc0d64dd283cfe52a76f357eee"
+      },
+      {
+        "path": "operator-connection.test.cjs",
+        "sha256": "c0b5128b112a34bc5e4313fb9cd0ca1a50031e8a5c7615ab4d5299494d82de18"
+      },
+      {
+        "path": "operator-enrollment-management.test.cjs",
+        "sha256": "fe0a47680f8a4e406da7d9964bff5a0da060cd07f120986ec11f0cda3d0333b6"
+      },
+      {
+        "path": "operator-enrollment.test.cjs",
+        "sha256": "99bded637d48ae0fe21a11e5ea82c528076a6e52a5a5f2184d69a8e8c4f86606"
+      },
+      {
+        "path": "operator-observability-management.test.cjs",
+        "sha256": "31f02ad63a4a3c798ed5b85b78d8e83b6c5db5c74acb0d48b25a1738f3806f2b"
+      },
+      {
+        "path": "operator-observability.test.cjs",
+        "sha256": "1c9df20402977eec0f0caafb81a200f25ab3fcc294c021fbd9cf90a250f44a6e"
+      },
+      {
+        "path": "operator-updater-management.test.cjs",
+        "sha256": "e33ad01567bc50e5f7056c046d2c1de0bb9e468a9cd0b866bad0c1902f503f46"
+      }
+    ],
+    "ok": true,
+    "archiveSha256": "79ffa7b705ee9115d6094b4edefa667045b892400c5886690287d189ccd6541f",
+    "runtime": {
+      "node": "v24.18.1",
+      "electron": "43.4.1",
+      "platform": "darwin",
+      "arch": "arm64",
+      "status": 0,
+      "signal": null
+    }
+  }
+}
