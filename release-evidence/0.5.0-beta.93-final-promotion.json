@@ -1,0 +1,13 @@
+{
+  "kind": "sym.scoped-native-final-promotion",
+  "version": "0.5.0-beta.93",
+  "runtimeSource": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "sourceMerge": "60c2fd922d46373fb65a492df3b251c538b304ba",
+  "tagTarget": "1985f5050538e02bcf4f88431f0077b242c80ce2",
+  "releaseId": 472929103,
+  "immutableApprovalSha256": "a8cc3d92bf9f7174eb253144b44facc37d2bb1b3920d32a1b2820bfd13c89c47",
+  "nativeEvidenceSha256": "382b80f2cee921e4d27f853adfac05b938301283c1fe917171aed6c986b710e6",
+  "dependencyEquivalenceSha256": "8a2195f3ebb984bce8ea21e057ff4d87e964eeeac1614bcfad1d7955dc540d7e",
+  "installedCandidateHelperAcceptance": false,
+  "immutableStorageProofSha256": "50974bd5761a63c143a87a1030ce1c6c8f46a4b52977d69bc8e772cc66efd5dd"
+}

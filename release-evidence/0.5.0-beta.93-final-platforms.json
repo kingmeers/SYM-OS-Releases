@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.0-beta.93",
+  "runtime_source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "source_merge": "60c2fd922d46373fb65a492df3b251c538b304ba",
+  "source_pr": 194,
+  "ci_run": 47915843332,
+  "ci_source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "ci_jobs": [
+    {
+      "name": "policy (ubuntu-latest)",
+      "conclusion": "success"
+    },
+    {
+      "name": "policy (windows-latest)",
+      "conclusion": "success"
+    },
+    {
+      "name": "policy (macos-15-intel)",
+      "conclusion": "success"
+    }
+  ],
+  "qualificationPhase": "scoped_native_dependency_equivalence",
+  "channelPromotionQualified": false,
+  "customerAcceptance": false,
+  "platform_acceptance": {
+    "linux": {
+      "version": "0.5.0-beta.93",
+      "ready": true,
+      "scope": "Exact packaged native synthetic desktop acceptance, not real-account install on this host",
+      "platform": "linux",
+      "arch": "x64",
+      "checks": [
+        {
+          "name": "installed-approval",
+          "ok": true
+        },
+        {
+          "name": "installed-design-pick",
+          "ok": true
+        },
+        {
+          "name": "installed-notices",
+          "ok": true
+        },
+        {
+          "name": "installed-plugin-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-quick",
+          "ok": true
+        },
+        {
+          "name": "installed-readable",
+          "ok": true
+        },
+        {
+          "name": "installed-resources",
+          "ok": true
+        },
+        {
+          "name": "installed-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-visibility",
+          "ok": true
+        }
+      ],
+      "archiveSha256": "39d2464804e5624460313a24aee4e8bc7b364fd42b69d8b4f3be5316d4192f1c",
+      "evidence": {
+        "suite": {
+          "file": "beta93-linux-suite.json",
+          "sha256": "8685754f05871ae83e0b769b6a1462ae7c9d07b91c7c7d9de3b78e95ecad1089"
+        },
+        "resources": {
+          "file": "beta93-linux-resources.json",
+          "sha256": "b17f9f4271b90ab0cc38acb5bc9f996bc88fcd29ffe460bc588c80e16ff7ff97"
+        },
+        "final": {
+          "file": "beta93-linux-final.json",
+          "sha256": "cbfa369330cf93b40e7c83c5a61a5bb90e204298aed43eeafc2a1483de4ed1e7"
+        },
+        "quick": {
+          "file": "beta93-linux-quick.json",
+          "sha256": "1ce51526ea11156e1579749def4e1b8b1ad0b896a9f4b75a5cfa87650ace16b1"
+        },
+        "hidden": {
+          "file": "beta93-linux-hidden.json",
+          "sha256": "72c0f18993e4894239cfa1708e2230ac47d370fc169516e94cc3fa186e808c26"
+        },
+        "pass_regressions": {
+          "file": "beta93-linux-pass_regressions.json",
+          "sha256": "9dee3600d957e29d7316b2ceb778d03e386998b06c191bb2dad165fd74e38e89"
+        }
+      }
+    },
+    "windows": {
+      "version": "0.5.0-beta.93",
+      "ready": true,
+      "scope": "Exact packaged native synthetic desktop acceptance, not real-account install on this host",
+      "platform": "win32",
+      "arch": "x64",
+      "checks": [
+        {
+          "name": "installed-approval",
+          "ok": true
+        },
+        {
+          "name": "installed-design-pick",
+          "ok": true
+        },
+        {
+          "name": "installed-notices",
+          "ok": true
+        },
+        {
+          "name": "installed-plugin-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-quick",
+          "ok": true
+        },
+        {
+          "name": "installed-readable",
+          "ok": true
+        },
+        {
+          "name": "installed-resources",
+          "ok": true
+        },
+        {
+          "name": "installed-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-visibility",
+          "ok": true
+        }
+      ],
+      "archiveSha256": "b845d8219f53dc2ffb452a085614eff5ba6e7339df8308f81fe44569f80d3b79",
+      "evidence": {
+        "suite": {
+          "file": "beta93-windows-suite.json",
+          "sha256": "758f04810626c43b51591cdb539def196ef2305b905b1fb4ec6dcd13f99a74d0"
+        },
+        "resources": {
+          "file": "beta93-windows-resources.json",
+          "sha256": "9f8106b4679f80c174341200aa30ecab3d2f567b7137a34425f082f90284636f"
+        },
+        "final": {
+          "file": "beta93-windows-final.json",
+          "sha256": "dee51b0d18872b8baffdd1910a5c7831af6ece9c9df59a21afb5801b46c46351"
+        },
+        "quick": {
+          "file": "beta93-windows-quick.json",
+          "sha256": "898a4f780d98dfce8b51853ce54dcbf828742037e1881d7f829f3aa329762e73"
+        },
+        "hidden": {
+          "file": "beta93-windows-hidden.json",
+          "sha256": "c4fc235ba414961dd93afee08134e8d3b8d0ff35ddc25595db10071297125306"
+        },
+        "pass_regressions": {
+          "file": "beta93-windows-pass_regressions.json",
+          "sha256": "7af21368b2f9232c48b5101c9c43d505288585c3bbe86f949c541d70695de2cd"
+        }
+      }
+    },
+    "intel": {
+      "version": "0.5.0-beta.93",
+      "ready": true,
+      "scope": "Exact packaged native synthetic desktop acceptance, not real-account install on this host",
+      "platform": "darwin",
+      "arch": "x64",
+      "checks": [
+        {
+          "name": "installed-approval",
+          "ok": true
+        },
+        {
+          "name": "installed-design-pick",
+          "ok": true
+        },
+        {
+          "name": "installed-notices",
+          "ok": true
+        },
+        {
+          "name": "installed-plugin-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-quick",
+          "ok": true
+        },
+        {
+          "name": "installed-readable",
+          "ok": true
+        },
+        {
+          "name": "installed-resources",
+          "ok": true
+        },
+        {
+          "name": "installed-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-visibility",
+          "ok": true
+        }
+      ],
+      "archiveSha256": "79ffa7b705ee9115d6094b4edefa667045b892400c5886690287d189ccd6541f",
+      "evidence": {
+        "suite": {
+          "file": "beta93-intel-suite.json",
+          "sha256": "66f757607677559836b37919acd4729abf2e2f1aa4485083562b1a883e2ac181"
+        },
+        "resources": {
+          "file": "beta93-intel-resources.json",
+          "sha256": "0d98c505c29185fd7f4772c690805a77add7e76e59caceb78406a69799c6d585"
+        },
+        "final": {
+          "file": "beta93-intel-final.json",
+          "sha256": "46713d3126b4b73b61ca59fc4fdbe555d6dd674bd54a3fad8c643607fd87197c"
+        },
+        "quick": {
+          "file": "beta93-intel-quick.json",
+          "sha256": "82954e725b3e57a2363aba35be9d39cb8449089b4402b126ccbfb34fd511d554"
+        },
+        "hidden": {
+          "file": "beta93-intel-hidden.json",
+          "sha256": "dc08b63d91fc307f7444c92d912a23a9a60463f910f51ed0966a86115cc265e1"
+        },
+        "pass_regressions": {
+          "file": "beta93-intel-pass_regressions.json",
+          "sha256": "8359913c26a9523b18391a71c0dae0321994d2381badea8da20d1e5b0bc1cd17"
+        }
+      }
+    },
+    "silicon": {
+      "version": "0.5.0-beta.93",
+      "ready": true,
+      "scope": "Exact packaged native synthetic desktop acceptance, not real-account install on this host",
+      "platform": "darwin",
+      "arch": "arm64",
+      "checks": [
+        {
+          "name": "installed-approval",
+          "ok": true
+        },
+        {
+          "name": "installed-design-pick",
+          "ok": true
+        },
+        {
+          "name": "installed-notices",
+          "ok": true
+        },
+        {
+          "name": "installed-plugin-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-quick",
+          "ok": true
+        },
+        {
+          "name": "installed-readable",
+          "ok": true
+        },
+        {
+          "name": "installed-resources",
+          "ok": true
+        },
+        {
+          "name": "installed-ui",
+          "ok": true
+        },
+        {
+          "name": "installed-visibility",
+          "ok": true
+        }
+      ],
+      "archiveSha256": "79ffa7b705ee9115d6094b4edefa667045b892400c5886690287d189ccd6541f",
+      "evidence": {
+        "suite": {
+          "file": "beta93-silicon-suite.json",
+          "sha256": "41fe831323f54c1dbcaffb384baee3098fac08fa23bb8448f110eb7fa6d396a5"
+        },
+        "resources": {
+          "file": "beta93-silicon-resources.json",
+          "sha256": "4b62edd1b92619d6921113aa7d9111757e7712a3448a4df7491c988d4f804d57"
+        },
+        "final": {
+          "file": "beta93-silicon-final.json",
+          "sha256": "5cb6db947fc7bd26fd0b3bca692a3679356ae3ac768afe48fbb599bf1c0254c5"
+        },
+        "quick": {
+          "file": "beta93-silicon-quick.json",
+          "sha256": "875304b4583d48d7b5d5fa9caf66e19ff009410965d0d1ce8a6c1157d6c9be09"
+        },
+        "hidden": {
+          "file": "beta93-silicon-hidden.json",
+          "sha256": "357322527dd636d246badc598bfa900510331247c6979ecc119d7b2d860584d5"
+        },
+        "pass_regressions": {
+          "file": "beta93-silicon-pass_regressions.json",
+          "sha256": "51fdb19192e5acf8e08b29b03f858fecd0690ec167f016734c3847cccb3daef4"
+        }
+      }
+    }
+  },
+  "cached_dependency_acceptance": {
+    "scope": "Cached beta92 dependency qualification only; not fresh helper or Chrome host status",
+    "source": "282da8b889f54e37a0b73822e36a93b03783d75f",
+    "fileCount": 325,
+    "evidenceSha256": "fe8da1f184713e41bea605a5f48128d155bd313981b633c4b605a2ece91ddbd3",
+    "helperBaselines": {
+      "linux": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "aab64a21e428e15886e6e41e946570b890cd89f4da4fac4c97231d9186f9ebc7"
+      },
+      "windows": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "5f2d2041b0aa67970f9b9b4245ee6c5cef38b3ca4e71f675d2eeba9206b0ff0f"
+      },
+      "intel": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "6d34e9b45c831a23aab41ee99b16ad4252dfad02442f1f8112303d9b43b3fab2"
+      },
+      "silicon": {
+        "ready": true,
+        "helperState": "ready_reported",
+        "comparison": "prior_installed_runtime_not_candidate_acceptance",
+        "godModeEnabled": false,
+        "baselineDisposition": "unchanged_off",
+        "baselineSource": "676c3cba6cf92d9ebb5fd77dc61499ed5bd7a915",
+        "runtime": {
+          "version": "0.5.0-beta.91",
+          "shell_sha256": "fa29964949514bfb81b192b8d3943cbbaa0f2aad96acf2e316ffaa6f51eb736a"
+        },
+        "receiptSha256": "14814d361720e37f3c291f0283648360f9136cdb6f5e7a11f5b312d70f84709a"
+      }
+    },
+    "chrome": {
+      "platforms": {
+        "linux": {
+          "version": "0.4.0",
+          "generation": 3,
+          "state": "current",
+          "installed": true,
+          "enabled": true,
+          "available": true
+        },
+        "windows": {
+          "version": "0.4.0",
+          "generation": 3,
+          "state": "current",
+          "installed": true,
+          "enabled": true,
+          "available": true
+        },
+        "intel": {
+          "version": "0.4.0",
+          "generation": 3,
+          "state": "current",
+          "installed": true,
+          "enabled": true,
+          "available": true
+        },
+        "silicon": {
+          "version": "0.4.0",
+          "generation": 3,
+          "state": "current",
+          "installed": true,
+          "enabled": true,
+          "available": true
+        }
+      },
+      "connectorSpec": 113,
+      "sourceReceiptSha256": "f482d3303e0082e3c4b05926449950ca3b8244470007738281cab6c451d98c2e",
+      "sourceReceiptScope": "Aggregate bound to four independently verified device receipts."
+    }
+  },
+  "dependencyEquivalenceSha256": "8a2195f3ebb984bce8ea21e057ff4d87e964eeeac1614bcfad1d7955dc540d7e",
+  "backend_parser_acceptance": {
+    "source": "c9c76287d1e6a6c7bdfcc82f0ef14ebac6df2932",
+    "target": "production",
+    "ready": true,
+    "proofKind": "sym.backend.companion-gateway-proof",
+    "hostingAliasVerified": false,
+    "publicRouteVerified": true,
+    "scope": "Native Companion settings and account-management gateway; exact live overlay tested. Listed shared parser/auth dependencies retain their cached qualification only where all source/live hashes match. No new Cosmise hosting alias, obsolete beta90 feature acceptance or precise UI latency claim.",
+    "cachedDependencySource": "c2a32bf2ed330af833f3f94742601e4ecd1ead31",
+    "unchangedDependencyFiles": [
+      "services/account-mcp/companion-approval-changes.mjs",
+      "services/account-mcp/management-session-authority.mjs",
+      "services/doghouse/canonical-crm-handler.mjs",
+      "services/doghouse/crm.mjs",
+      "src/lib/companionAdminContract.js",
+      "src/lib/symBridgeAppContract.js"
+    ],
+    "productionWindowSeconds": 238,
+    "nativeTrafficVerified": true,
+    "credentialGuardsVerified": true
+  },
+  "live_arm_acceptance": {
+    "installed": true,
+    "readOnlyBrowser": true,
+    "accountPreserved": true,
+    "evidenceSha256": "9a552aef6c17c4bcbe4b2895cd05dcf0f5597eb01e9548446af56d3f3a549944",
+    "scope": "Own Mac only; no account mutation/approval submission"
+  },
+  "mac_notarization": {
+    "x64": {
+      "trustVerified": true,
+      "app": {
+        "status": "Accepted",
+        "id": "b9b2dc5c-dc87-4bcf-af59-de00b815db98"
+      },
+      "dmg": {
+        "status": "Accepted",
+        "id": "8310e76b-d95a-4d6d-a7a6-98ff4dca5acb"
+      }
+    },
+    "arm64": {
+      "trustVerified": true,
+      "app": {
+        "status": "Accepted",
+        "id": "75968405-6b72-4f33-90e2-dd67cbbb9489"
+      },
+      "dmg": {
+        "status": "Accepted",
+        "id": "5c46acf9-b3ba-4225-809f-bbbf4c21ce39"
+      }
+    }
+  },
+  "helperAcceptance": "Packaged beta93 helper payload qualified by exact native suites and signed manifests; installed privileged helpers unchanged, cached off baselines only. No candidate-helper installation claim."
+}
