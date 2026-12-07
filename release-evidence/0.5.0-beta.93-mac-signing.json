@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "kind": "sym.native.artifact-signing",
+  "version": "0.5.0-beta.93",
+  "runtime_source": "ae6633263c52f725de9d006fdccbefc1691164b2",
+  "artifacts": [
+    {
+      "filename": "Sym-0.5.0-beta.93-macos-arm64.zip",
+      "sha256": "5bf2623c44da8a53c9c7c37bbc21b8c0b0b964991ef80c8aafa3c08c87895fac",
+      "bytes": 195137421,
+      "arch": "arm64",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign --verify --deep --strict; notarytool Accepted; stapler validate; spctl assess; final ZIP/DMG payload parity",
+      "appNotarizationId": "75968405-6b72-4f33-90e2-dd67cbbb9489",
+      "dmgNotarizationId": "5c46acf9-b3ba-4225-809f-bbbf4c21ce39",
+      "originalPrivateSigningReceiptSha256": "ea7081223a60b4fc8dadbfd05f992381c7880ab3682715416360e89012f8ebfc"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.93-macos-arm64.dmg",
+      "sha256": "aaf6b13145db18605fb5d5973b232cc95fb757d74c7efaf3671eb2a3e3996ecf",
+      "bytes": 227369736,
+      "arch": "arm64",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign --verify --deep --strict; notarytool Accepted; stapler validate; spctl assess; final ZIP/DMG payload parity",
+      "appNotarizationId": "75968405-6b72-4f33-90e2-dd67cbbb9489",
+      "dmgNotarizationId": "5c46acf9-b3ba-4225-809f-bbbf4c21ce39",
+      "originalPrivateSigningReceiptSha256": "ea7081223a60b4fc8dadbfd05f992381c7880ab3682715416360e89012f8ebfc"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.93-macos-x64.zip",
+      "sha256": "4d29291bdd9405b117f1f91d77b8187ac39d785d9fcc7a3a71330f24ad5e6cb7",
+      "bytes": 202666030,
+      "arch": "x64",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign --verify --deep --strict; notarytool Accepted; stapler validate; spctl assess; final ZIP/DMG payload parity",
+      "appNotarizationId": "b9b2dc5c-dc87-4bcf-af59-de00b815db98",
+      "dmgNotarizationId": "8310e76b-d95a-4d6d-a7a6-98ff4dca5acb",
+      "originalPrivateSigningReceiptSha256": "d8a9cd505128f6dc7271df312a87f0f36a87e5831d245a51c3aad62e93aedfda"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.93-macos-x64.dmg",
+      "sha256": "207fd0c87999b6f973cc3dc2be4b1bbfd784884059e15e619a6e3a54eded243d",
+      "bytes": 229561590,
+      "arch": "x64",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application: Doghouse Labs Inc (JR2SHF8H9R)",
+      "command": "codesign --verify --deep --strict; notarytool Accepted; stapler validate; spctl assess; final ZIP/DMG payload parity",
+      "appNotarizationId": "b9b2dc5c-dc87-4bcf-af59-de00b815db98",
+      "dmgNotarizationId": "8310e76b-d95a-4d6d-a7a6-98ff4dca5acb",
+      "originalPrivateSigningReceiptSha256": "d8a9cd505128f6dc7271df312a87f0f36a87e5831d245a51c3aad62e93aedfda"
+    }
+  ]
+}

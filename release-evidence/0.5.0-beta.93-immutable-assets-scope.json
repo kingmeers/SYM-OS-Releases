@@ -6,7 +6,9 @@
   "finalHelperAcceptance": false,
   "channelPromotionApproved": false,
   "runtimeSource": "ae6633263c52f725de9d006fdccbefc1691164b2",
-  "approvalSha256": "4793853a86dceed3115cb6b3b97f4abb49aa71deb452903dcaf7ec49a2a67070",
+  "approvalSha256": "a8cc3d92bf9f7174eb253144b44facc37d2bb1b3920d32a1b2820bfd13c89c47",
   "nativeEvidenceSha256": "382b80f2cee921e4d27f853adfac05b938301283c1fe917171aed6c986b710e6",
-  "meaning": "Reviewed immutable installer bytes and actual native GUI acceptance only. Unchanged beta92 helper and Chrome dependencies retain explicit cached qualification; exact beta93 packaged native suites and fresh own-Mac read-only browser checks are separately bound. No installed candidate-helper acceptance is claimed. Scoped final promotion requires frozen evidence/asset/reservation checks."
+  "meaning": "Reviewed immutable installer bytes and actual native GUI acceptance only. Unchanged beta92 helper and Chrome dependencies retain explicit cached qualification; exact beta93 packaged native suites and fresh own-Mac read-only browser checks are separately bound. No installed candidate-helper acceptance is claimed. Scoped final promotion requires frozen evidence/asset/reservation checks.",
+  "signingEvidenceSha256": "b8fb8c612f759b2a8c14fc7e3b3452bb7888f52bdd78c7f082825f729fb5cc7d",
+  "correction": "Add exact final outer ZIP/DMG signing bindings; thirty published asset bytes and IDs unchanged. Previous attempt failed local verification before publishRelease or R2 writes."
 }
