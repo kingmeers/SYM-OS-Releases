@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.0-beta.94",
+  "source_commit": "51a4ff138eafba9a56bd6658e6c996e464f3d8e5",
+  "merge_commit": "b1a81448313ffd90d2c0bc83df15ba93738fba68",
+  "artifact": "Sym-Setup-0.5.0-beta.94-windows-x64.exe",
+  "sha256": "c898504db72244c30ec80f22bc5ac6e1312f4c6bf0d074ce9160da2394d78bd0",
+  "bytes": 263346225,
+  "nativeAcceptance": {
+    "platform": "win32-x64",
+    "packagedStartup": true,
+    "localService": true,
+    "fixtureScreens": 50,
+    "signedTriagePackagedHost": true,
+    "permissionRevocation": true,
+    "exactInstallerPayloadFiles": 5058,
+    "installerPayloadInventorySha256": "6af77bb083fd2dd0b09a6f3f3f92316b9eb04058130b55470c156befc3d8fb17",
+    "customerInstalled": false,
+    "liveAccountTest": false,
+    "realSends": 0
+  },
+  "sourceTests": {
+    "linux": 47,
+    "windows": 47,
+    "outlookNativeComBoundary": "passed; no mail writes",
+    "platformPolicyRun": 48661099775,
+    "macNativeBuildRun": 48661105348
+  },
+  "limitations": [
+    "Unsigned Windows preview",
+    "Native checks use isolated synthetic state; customer acceptance is separate",
+    "Privileged helper installation or upgrade is not claimed",
+    "Mac and Linux remain on beta.93"
+  ],
+  "proofSha256": {
+    "native-ui-proof.json": "9cf534b92965ae3db2f58f72b89352ac4aee900fd02d256462f496d720150f89",
+    "packaged-triage-proof.json": "c54c71111cd5925d0f8a19d3c1f6e658125bace3ed04b53f6faebfd1c514e4b5",
+    "installer-parity-proof.json": "224634b5cae082fa102c7f992efe00fc851407e251da8671e6aba80958ee61fa",
+    "windows-package-content-proof.json": "4b79cf818db89fae90f37f656bb06937e74dc86cd599f839f99e8c6dc22694b8"
+  }
+}
