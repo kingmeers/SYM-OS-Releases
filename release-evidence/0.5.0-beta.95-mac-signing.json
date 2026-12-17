@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.0-beta.95",
+  "source": "48b8eb961932dca0a3ccab215d4efe52252f6018",
+  "artifacts": [
+    {
+      "filename": "Sym-0.5.0-beta.95-macos-x64.zip",
+      "sha256": "670732c11c957b232924c88cc154b15732ee2f7570db803309ef4bd710f314ea",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --deep --strict; xcrun stapler validate; spctl --assess; xcrun notarytool info/log; final mounted DMG and updater ZIP inventory comparison",
+      "appNotaryId": "09b703fd-2675-4ad7-8e06-e1b3b517eb8d",
+      "dmgNotaryId": "8a4cf186-3a6e-4726-bc5a-10712c4664e1",
+      "architecture": "x64",
+      "signatureScope": "Contained app; ZIP inventory identical to final accepted app"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.95-macos-x64.dmg",
+      "sha256": "a470af9eefcdb152d4f2d2b1625eda8dd4161e031760f2eb7840d33399395240",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --deep --strict; xcrun stapler validate; spctl --assess; xcrun notarytool info/log; final mounted DMG and updater ZIP inventory comparison",
+      "appNotaryId": "09b703fd-2675-4ad7-8e06-e1b3b517eb8d",
+      "dmgNotaryId": "8a4cf186-3a6e-4726-bc5a-10712c4664e1",
+      "architecture": "x64",
+      "signatureScope": "DMG container and contained app"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.95-macos-arm64.zip",
+      "sha256": "08d9b3f16b76932950e8f1251c9fe4944920ea79410002781a7acfad23f1e426",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --deep --strict; xcrun stapler validate; spctl --assess; xcrun notarytool info/log; final mounted DMG and updater ZIP inventory comparison",
+      "appNotaryId": "60f13dcc-3863-49a4-b1eb-b125334b9cbd",
+      "dmgNotaryId": "8f4f19a9-51a4-4a6f-909b-2446754ad623",
+      "architecture": "arm64",
+      "signatureScope": "Contained app; ZIP inventory identical to final accepted app"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.95-macos-arm64.dmg",
+      "sha256": "2ced5b7a65e2860e546fef26d90fb03775a9135c57c83d89d1a1236b8168adef",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --deep --strict; xcrun stapler validate; spctl --assess; xcrun notarytool info/log; final mounted DMG and updater ZIP inventory comparison",
+      "appNotaryId": "60f13dcc-3863-49a4-b1eb-b125334b9cbd",
+      "dmgNotaryId": "8f4f19a9-51a4-4a6f-909b-2446754ad623",
+      "architecture": "arm64",
+      "signatureScope": "DMG container and contained app"
+    }
+  ],
+  "minimumOSDeclared": "13.0",
+  "computerCaptureControlMinimumOS": "14.0",
+  "minimumVersionExecutionTested": false,
+  "customerInstallation": false
+}

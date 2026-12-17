@@ -3,11 +3,78 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.93",
+    "preview": "0.5.0-beta.95",
     "stable": null,
-    "windows_preview": "0.5.0-beta.94"
+    "windows_preview": "0.5.0-beta.95"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.95",
+      "tag": "v0.5.0-beta.95",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.95/RELEASE-VERIFICATION.md",
+      "source_commit": "f81bd21334e9095462d4e25b544b2b1798e94ee2",
+      "platforms": {
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.95-linux-x64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.95/Sym-0.5.0-beta.95-linux-x64.AppImage",
+          "sha256": "04c460300edced037b40b6a362dd07417c40f518e741c24591ebd5040c877c54",
+          "size_bytes": 199407542,
+          "source_commit": "f81bd21334e9095462d4e25b544b2b1798e94ee2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.95-linux-x64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.95/Sym-0.5.0-beta.95-linux-x64.deb",
+          "sha256": "8e7d1d9146c020d6b9230881682a2e971b5a49072c03e5621a55d2d73844e408",
+          "size_bytes": 158449660,
+          "source_commit": "f81bd21334e9095462d4e25b544b2b1798e94ee2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.95-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.95/Sym-0.5.0-beta.95-macos-arm64.dmg",
+          "sha256": "2ced5b7a65e2860e546fef26d90fb03775a9135c57c83d89d1a1236b8168adef",
+          "size_bytes": 175841124,
+          "source_commit": "f81bd21334e9095462d4e25b544b2b1798e94ee2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.95-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.95/Sym-0.5.0-beta.95-macos-x64.dmg",
+          "sha256": "a470af9eefcdb152d4f2d2b1625eda8dd4161e031760f2eb7840d33399395240",
+          "size_bytes": 181957532,
+          "source_commit": "f81bd21334e9095462d4e25b544b2b1798e94ee2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.95-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.95/Sym-Setup-0.5.0-beta.95-windows-x64.exe",
+          "sha256": "6d152a441539a95e6b87ed971b589eba963ea9d5864d629242243ce97251327e",
+          "size_bytes": 263350516,
+          "source_commit": "f81bd21334e9095462d4e25b544b2b1798e94ee2",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Raw file transport and scoped download references; fair browser recording and history access; plugin lifecycle, approval assets and setup diagnostics. Signed/notarized Macs; unsigned Windows preview. Native fixtures passed. Backend raw-file deployment is required before promotion. Customer installations, provider acceptance, Chrome Store upload and private plugin feeds remain separate."
+    },
     {
       "version": "0.5.0-beta.94",
       "tag": "v0.5.0-beta.94",
