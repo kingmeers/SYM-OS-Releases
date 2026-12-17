@@ -1,0 +1,126 @@
+{
+  "version": "0.5.0-beta.95",
+  "runtimeSource": "48b8eb961932dca0a3ccab215d4efe52252f6018",
+  "reviewSource": "48b8eb961932dca0a3ccab215d4efe52252f6018",
+  "mergedSource": "f81bd21334e9095462d4e25b544b2b1798e94ee2",
+  "identicalGitTree": "196bee6b13a0a02ec6128d5ce700ff8d5fe86714",
+  "requiredCIPassed": 3,
+  "policyCIRun": 50138293882,
+  "linuxCandidateRun": 50138323079,
+  "platforms": [
+    {
+      "arch": "x64",
+      "artifacts": {
+        "zip": {
+          "filename": "Sym-0.5.0-beta.95-macos-x64.zip",
+          "bytes": 186136863,
+          "sha256": "670732c11c957b232924c88cc154b15732ee2f7570db803309ef4bd710f314ea",
+          "sha512": "910931d674bb4cf2cc055e92752516706dc371f3e5cf8a2ccbe7ba88b687a04513d8c9d3f704487ac198f40e0e1f1810fe9afb38f3ec26297fc35a7e60d50a17"
+        },
+        "dmg": {
+          "filename": "Sym-0.5.0-beta.95-macos-x64.dmg",
+          "bytes": 181957532,
+          "sha256": "a470af9eefcdb152d4f2d2b1625eda8dd4161e031760f2eb7840d33399395240",
+          "sha512": "4f1f9cfec24421b04839bee29b4f27cdcdd06f447c89a96164206bfd78efe39f5032f70efd9ff9780a377595d4683ce32f4899073631347a5523c7281d4cc86e"
+        }
+      },
+      "appNotaryId": "09b703fd-2675-4ad7-8e06-e1b3b517eb8d",
+      "dmgNotaryId": "8a4cf186-3a6e-4726-bc5a-10712c4664e1",
+      "nativeAcceptance": {
+        "version": "0.5.0-beta.95",
+        "runtimeSource": "48b8eb961932dca0a3ccab215d4efe52252f6018",
+        "reviewSource": "48b8eb961932dca0a3ccab215d4efe52252f6018",
+        "arch": "x64",
+        "dmgSha256": "a470af9eefcdb152d4f2d2b1625eda8dd4161e031760f2eb7840d33399395240",
+        "mountedSignedDmg": true,
+        "fullAppInventoryMatches": true,
+        "nativePty": true,
+        "networkLifecycleAndCrashRecovery": true,
+        "browserSetup": true,
+        "fixtureScreens": 50,
+        "liveAccountTest": false,
+        "installedUserApp": false
+      },
+      "packagedCapabilityProof": {
+        "source": "48b8eb961932dca0a3ccab215d4efe52252f6018",
+        "platform": "darwin",
+        "arch": "x64",
+        "actualPackagedElectron": true,
+        "asarSha256": "2269242522c674617ecc8038759ee51f03938031d81f4e1b1a0972c81fb4c54c",
+        "supportedNumericCapabilitiesPreserved": true,
+        "unsupportedValuesZeroed": true,
+        "privateFieldsExcluded": true
+      },
+      "minimumOS": "13.0",
+      "captureControlMinimumOS": "14.0",
+      "machOFilesInspected": 27,
+      "developerIDTeam": "JR2SHF8H9R",
+      "signedStapledGatekeeperAccepted": true,
+      "mountedDmgDetached": true
+    },
+    {
+      "arch": "arm64",
+      "artifacts": {
+        "zip": {
+          "filename": "Sym-0.5.0-beta.95-macos-arm64.zip",
+          "bytes": 177839891,
+          "sha256": "08d9b3f16b76932950e8f1251c9fe4944920ea79410002781a7acfad23f1e426",
+          "sha512": "3282398fc8e4bdb7f3f4565da76648a6c6ca6eabd5fdfaea4dd1ec2a7b12407becf39394c587e0e0f841f8cfa925810eb8cd4c4ffee04d686e63de0e2db41f52"
+        },
+        "dmg": {
+          "filename": "Sym-0.5.0-beta.95-macos-arm64.dmg",
+          "bytes": 175841124,
+          "sha256": "2ced5b7a65e2860e546fef26d90fb03775a9135c57c83d89d1a1236b8168adef",
+          "sha512": "fb65d1a859a3de6832c87f097ce5726affc0cebdcde03f95b7ea3c0c26e67f90482642231da59cf4dc5dd71ac64d483e2f6a40635376685ec709f19863adceab"
+        }
+      },
+      "appNotaryId": "60f13dcc-3863-49a4-b1eb-b125334b9cbd",
+      "dmgNotaryId": "8f4f19a9-51a4-4a6f-909b-2446754ad623",
+      "nativeAcceptance": {
+        "version": "0.5.0-beta.95",
+        "runtimeSource": "48b8eb961932dca0a3ccab215d4efe52252f6018",
+        "reviewSource": "48b8eb961932dca0a3ccab215d4efe52252f6018",
+        "arch": "arm64",
+        "dmgSha256": "2ced5b7a65e2860e546fef26d90fb03775a9135c57c83d89d1a1236b8168adef",
+        "mountedSignedDmg": true,
+        "fullAppInventoryMatches": true,
+        "nativePty": true,
+        "networkLifecycleAndCrashRecovery": true,
+        "browserSetup": true,
+        "fixtureScreens": 50,
+        "liveAccountTest": false,
+        "installedUserApp": false
+      },
+      "packagedCapabilityProof": {
+        "source": "48b8eb961932dca0a3ccab215d4efe52252f6018",
+        "platform": "darwin",
+        "arch": "arm64",
+        "actualPackagedElectron": true,
+        "asarSha256": "2269242522c674617ecc8038759ee51f03938031d81f4e1b1a0972c81fb4c54c",
+        "supportedNumericCapabilitiesPreserved": true,
+        "unsupportedValuesZeroed": true,
+        "privateFieldsExcluded": true
+      },
+      "minimumOS": "13.0",
+      "captureControlMinimumOS": "14.0",
+      "machOFilesInspected": 27,
+      "developerIDTeam": "JR2SHF8H9R",
+      "signedStapledGatekeeperAccepted": true,
+      "mountedDmgDetached": true
+    }
+  ],
+  "qualifiedAt": "2026-12-17T19:57:40.049754+00:00",
+  "initialHarnessIssues": [
+    "Task-only first packaged capability proof used Electron virtual fs for whole ASAR hashing; corrected to original-fs, rerun passed without package changes",
+    "Task-owned notarization wrapper initially lacked executable mode; no submission occurred, corrected mode before first submission"
+  ],
+  "packageChangesAfterSigning": false,
+  "publicationByThisAgent": false,
+  "limitations": [
+    "Synthetic account fixtures only",
+    "No installed user app upgrade or automatic-update cycle",
+    "No provider sign-in or live email actions in package tests",
+    "No real desktop capture/input acceptance in these package tests"
+  ],
+  "redundantIntelScratchCleaned": "Only task-owned app and submission/updater ZIP copies after verified independent final ZIP backups; receipts preserved."
+}
