@@ -3,11 +3,78 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.97",
+    "preview": "0.5.0-beta.98",
     "stable": null,
-    "windows_preview": "0.5.0-beta.97"
+    "windows_preview": "0.5.0-beta.98"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.98",
+      "tag": "v0.5.0-beta.98",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.98/RELEASE-VERIFICATION.md",
+      "source_commit": "2d2d1a1333fc6e51d82340f582015f20f60f4cae",
+      "platforms": {
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.98-linux-x64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.98/Sym-0.5.0-beta.98-linux-x64.AppImage",
+          "sha256": "1c8ccf0fbe92b75faba628ca305849321877a54caad0a388a20aead6830cff74",
+          "size_bytes": 199411651,
+          "source_commit": "2d2d1a1333fc6e51d82340f582015f20f60f4cae",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.98-linux-x64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.98/Sym-0.5.0-beta.98-linux-x64.deb",
+          "sha256": "997b76908864f523e3cdacb2ff0fe47e7ec2adcdd8f2b34d8a3b3b368eab87a9",
+          "size_bytes": 158454416,
+          "source_commit": "2d2d1a1333fc6e51d82340f582015f20f60f4cae",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.98-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.98/Sym-0.5.0-beta.98-macos-arm64.dmg",
+          "sha256": "6bb574a2704d21df00c8d3f95236cdcec3dc7a64cc7ff181aa03c498ebf7bc3d",
+          "size_bytes": 175832073,
+          "source_commit": "2d2d1a1333fc6e51d82340f582015f20f60f4cae",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.98-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.98/Sym-0.5.0-beta.98-macos-x64.dmg",
+          "sha256": "1fcbe35a24900e272723aa539d013bffbc7bfcbf89bc7fc5ed3e016dbe93dec7",
+          "size_bytes": 181939569,
+          "source_commit": "2d2d1a1333fc6e51d82340f582015f20f60f4cae",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.98-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.98/Sym-Setup-0.5.0-beta.98-windows-x64.exe",
+          "sha256": "5e088a30d85a51412c13ab817c9b5b8600bb4993edb179ed03ba3b5b81d7d359",
+          "size_bytes": 263355701,
+          "source_commit": "2d2d1a1333fc6e51d82340f582015f20f60f4cae",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Durable remote plugin check/update receipts prevent connector timeouts from hiding outcomes. Live action approval cards show booking, invoice and merge details, with guarded withdrawal before execution. Companion98 requires the coordinated16.0.2 backend for shell deadline forwarding. Signed/notarized Macs; unsigned Windows preview. Exact native qualification is recorded in release evidence; customer installation, OS permissions and provider acceptance remain separate."
+    },
     {
       "version": "0.5.0-beta.97",
       "tag": "v0.5.0-beta.97",
