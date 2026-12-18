@@ -3,11 +3,78 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.95",
+    "preview": "0.5.0-beta.97",
     "stable": null,
-    "windows_preview": "0.5.0-beta.95"
+    "windows_preview": "0.5.0-beta.97"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.97",
+      "tag": "v0.5.0-beta.97",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.97/RELEASE-VERIFICATION.md",
+      "source_commit": "1cf3775c64aaf5251ebccbed69bd7c423e38e931",
+      "platforms": {
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.97-linux-x64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.97/Sym-0.5.0-beta.97-linux-x64.AppImage",
+          "sha256": "f09173476c5a987f4446a807b2e2032d00f08875adc6748e870c08e44be5cca8",
+          "size_bytes": 199411647,
+          "source_commit": "1cf3775c64aaf5251ebccbed69bd7c423e38e931",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.97-linux-x64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.97/Sym-0.5.0-beta.97-linux-x64.deb",
+          "sha256": "b5a22b6a998e25d6866df899f9e5b5222b64037d20257069433235ab76ba8339",
+          "size_bytes": 158454080,
+          "source_commit": "1cf3775c64aaf5251ebccbed69bd7c423e38e931",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.97-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.97/Sym-0.5.0-beta.97-macos-arm64.dmg",
+          "sha256": "d4aa125ff5fdb74937acd81a95d45ac1e26153aebeba11993190606869ef3031",
+          "size_bytes": 175828280,
+          "source_commit": "1cf3775c64aaf5251ebccbed69bd7c423e38e931",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.97-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.97/Sym-0.5.0-beta.97-macos-x64.dmg",
+          "sha256": "b152c49d91ffa6892cd33a0e59c809aa9b462c88e1a9b62b5940d92f2ddcff88",
+          "size_bytes": 181949342,
+          "source_commit": "1cf3775c64aaf5251ebccbed69bd7c423e38e931",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.97-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.97/Sym-Setup-0.5.0-beta.97-windows-x64.exe",
+          "sha256": "d4c1b005de03b9ceeb58b7c95cd94351ea271a881625427f4ae5cd8d19a6dbcc",
+          "size_bytes": 263353143,
+          "source_commit": "1cf3775c64aaf5251ebccbed69bd7c423e38e931",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Fixes actual native recording Pass mapping and shipped history dependencies; first-sign-in readiness. Includes Sym16.3 raw transfer, file paths, fair recording, plugin lifecycle and approval assets. Signed/notarized Macs; unsigned Windows preview. Installed Windows closed-tab history and production6MiB Outlook roundtrip passed. Customer installs, OS permissions, provider acceptance and Chrome Store upload remain separate."
+    },
     {
       "version": "0.5.0-beta.95",
       "tag": "v0.5.0-beta.95",
