@@ -1,0 +1,209 @@
+{
+  "version": "0.5.0-beta.97",
+  "reviewSource": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+  "mergedSource": "1cf3775c64aaf5251ebccbed69bd7c423e38e931",
+  "mergedTreeMatchesReviewedSource": true,
+  "runtimeSource": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+  "requiredCompanionChecksPassed": 3,
+  "linuxCandidateWorkflowPassed": true,
+  "windows": {
+    "installerSha256": "d4c1b005de03b9ceeb58b7c95cd94351ea271a881625427f4ae5cd8d19a6dbcc",
+    "unsignedPreview": true,
+    "nativeStartup": true,
+    "nativeListener": true,
+    "fixtureScreens": 50,
+    "layoutOverflow": false,
+    "liveAccountTest": false,
+    "rawCapabilitiesVerified": true,
+    "installedHistoryAcceptance": {
+      "installedVersion": "0.5.0-beta.97",
+      "source": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+      "mergedSource": "1cf3775c64aaf5251ebccbed69bd7c423e38e931",
+      "installedAsarSha256": "48f43e8360b86cb690157eff239a9055b536c9ecd6b9e258d57d44fc14433f9c",
+      "statusHttp": 200,
+      "storedEventsAtInitialStatus": 7404,
+      "diskUsageScope": "installation_memory_storage_all_accounts",
+      "diskUsageBytes": 86691840,
+      "diskAccountingComplete": true,
+      "controlledTabClosedAndAbsent": true,
+      "retainedAutomaticEvents": 4,
+      "closedTabTimelineHttp": 200,
+      "eventDetailHttp": 200,
+      "consentChanges": 0,
+      "manualMemoryObservations": 0,
+      "syntheticArchiveWrites": 0,
+      "schedulerSourceSameAsPublished95": true,
+      "schedulerGitBlob": "bbafd30274241c0ca910158f0b2e85502dddaa52",
+      "limitations": [
+        "Existing explicit redacted samples only; not complete historical coverage.",
+        "Browser info observation hit connector response_headers timeout at20s; docs and tabs reads later succeeded, exact task tab closed once.",
+        "Initial search used unredacted unique path and returned0 as expected after path redaction; corrected query returned4 events.",
+        "Profile health endpoint HTTP200 rejected by Doghouse116 response schema, so actual fair-scheduler gap diagnostics remain unverified.",
+        "No claim of general extension upgrade: installed Chrome extension0.1.43."
+      ]
+    }
+  },
+  "linux": {
+    "source": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+    "published": false,
+    "installedOnUserMachine": false,
+    "fixtureConsentNotHumanPortalAcceptance": true,
+    "packages": [
+      {
+        "kind": "AppImage",
+        "helperSha256": "a7b7071ceb11c396582dd6f34bf6022b87b85be79855409f974566c8a0c5b8d9",
+        "exactBundleMatch": true,
+        "packagedGuiLaunchAndX11StopPassed": true,
+        "httpContractPassed": true,
+        "headlessDenialPassed": true,
+        "realMutterEisPassed": true,
+        "realMutterNotifyPassed": true
+      },
+      {
+        "kind": "deb",
+        "helperSha256": "a7b7071ceb11c396582dd6f34bf6022b87b85be79855409f974566c8a0c5b8d9",
+        "exactBundleMatch": true,
+        "packagedGuiLaunchAndX11StopPassed": true,
+        "httpContractPassed": true,
+        "headlessDenialPassed": true,
+        "realMutterEisPassed": true,
+        "realMutterNotifyPassed": true
+      }
+    ],
+    "assets": [
+      {
+        "name": "Sym-0.5.0-beta.97-linux-amd64.deb",
+        "size": 158454080,
+        "sha256": "b5a22b6a998e25d6866df899f9e5b5222b64037d20257069433235ab76ba8339"
+      },
+      {
+        "name": "Sym-0.5.0-beta.97-linux-x86_64.AppImage",
+        "size": 199411647,
+        "sha256": "f09173476c5a987f4446a807b2e2032d00f08875adc6748e870c08e44be5cca8"
+      }
+    ]
+  },
+  "macos": [
+    {
+      "arch": "x64",
+      "artifacts": {
+        "zip": {
+          "filename": "Sym-0.5.0-beta.97-macos-x64.zip",
+          "bytes": 184069827,
+          "sha256": "129eab19afa7a31d779fe95c39a15af092940934c5a98be808c6848990a07b4d",
+          "sha512": "25ff42d6c2d224f87167015743e10d6ee477fec648294e02d9e7162846ee5634ecfcd78a9b03cc62d4f42f99219375001848c557ed0fc3fe5246b4d538b7e81b"
+        },
+        "dmg": {
+          "filename": "Sym-0.5.0-beta.97-macos-x64.dmg",
+          "bytes": 181949342,
+          "sha256": "b152c49d91ffa6892cd33a0e59c809aa9b462c88e1a9b62b5940d92f2ddcff88",
+          "sha512": "2576e5099bbca53913281e5e79bbefcd0d1b92c46fdea1f0e7994ab63ad2a16217b93f5525d5a38cf2d088b42696effd0a64b6fd174aa9b916dc7b32d04df50a"
+        }
+      },
+      "appNotaryId": "29b7d16a-d3a9-4c74-a2e7-73abbc86afa5",
+      "dmgNotaryId": "839e4c85-3681-4e40-b2f9-84c009425661",
+      "nativeAcceptance": {
+        "version": "0.5.0-beta.97",
+        "runtimeSource": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+        "reviewSource": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+        "arch": "x64",
+        "dmgSha256": "b152c49d91ffa6892cd33a0e59c809aa9b462c88e1a9b62b5940d92f2ddcff88",
+        "mountedSignedDmg": true,
+        "fullAppInventoryMatches": true,
+        "nativePty": true,
+        "networkLifecycleAndCrashRecovery": true,
+        "browserSetup": true,
+        "fixtureScreens": 50,
+        "liveAccountTest": false,
+        "installedUserApp": false
+      },
+      "packagedCapabilityProof": {
+        "source": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+        "platform": "darwin",
+        "arch": "x64",
+        "actualPackagedElectron": true,
+        "asarSha256": "526b7899c4c81047b0bef8ba546a8ae32256696c2fb0f149266b4a06d0a802fd",
+        "supportedNumericCapabilitiesPreserved": true,
+        "unsupportedValuesZeroed": true,
+        "privateFieldsExcluded": true
+      },
+      "developerIDTeam": "JR2SHF8H9R",
+      "signedStapledGatekeeperAccepted": true,
+      "mountedDmgDetached": true,
+      "receiptDirectory": "work/beta97-artifacts/macos/receipts-x64",
+      "minimumOS": "13.0",
+      "captureControlMinimumOS": "14.0",
+      "machOFilesInspected": 27,
+      "minimumOSProof": "work/beta97-artifacts/macos/receipts-x64/minimum-os-proof.json",
+      "priorStagingFailuresRetained": [
+        "staging-precondition-failure.json",
+        "signed-native-proof-correction.json"
+      ],
+      "finalQaPassed": true
+    },
+    {
+      "arch": "arm64",
+      "artifacts": {
+        "zip": {
+          "filename": "Sym-0.5.0-beta.97-macos-arm64.zip",
+          "bytes": 177841528,
+          "sha256": "fcf7f4b38c2a97e5446fa61295d1c59127abb2a939b8f5bf52412f5cb6f7f49e",
+          "sha512": "9be206d173ca0f1deb13fa892d29fec54ed24a8f073156327a3abd9ca7dcd10b10879122f8fe6fcbd76b510a2b35d52ec125a1c5d302bc86f5bdb54c31920cd5"
+        },
+        "dmg": {
+          "filename": "Sym-0.5.0-beta.97-macos-arm64.dmg",
+          "bytes": 175828280,
+          "sha256": "d4aa125ff5fdb74937acd81a95d45ac1e26153aebeba11993190606869ef3031",
+          "sha512": "c0e7f29d6eb5f93c0002ee5e3133ed4df49daf3347ad3d96c34182e86411a06c024402864eddee05ea97badd931a300f9bf78334f71953c8806bb2850bb54717"
+        }
+      },
+      "appNotaryId": "866a9e88-d96e-47ce-a2db-29409669fb6b",
+      "dmgNotaryId": "56ec1606-3574-4b0c-9884-c06b7428b36d",
+      "nativeAcceptance": {
+        "version": "0.5.0-beta.97",
+        "runtimeSource": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+        "reviewSource": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+        "arch": "arm64",
+        "dmgSha256": "d4aa125ff5fdb74937acd81a95d45ac1e26153aebeba11993190606869ef3031",
+        "mountedSignedDmg": true,
+        "fullAppInventoryMatches": true,
+        "nativePty": true,
+        "networkLifecycleAndCrashRecovery": true,
+        "browserSetup": true,
+        "fixtureScreens": 50,
+        "liveAccountTest": false,
+        "installedUserApp": false
+      },
+      "packagedCapabilityProof": {
+        "source": "ad5dfb0f901a35fce4765f772e08af42719f3dcb",
+        "platform": "darwin",
+        "arch": "arm64",
+        "actualPackagedElectron": true,
+        "asarSha256": "526b7899c4c81047b0bef8ba546a8ae32256696c2fb0f149266b4a06d0a802fd",
+        "supportedNumericCapabilitiesPreserved": true,
+        "unsupportedValuesZeroed": true,
+        "privateFieldsExcluded": true
+      },
+      "developerIDTeam": "JR2SHF8H9R",
+      "signedStapledGatekeeperAccepted": true,
+      "mountedDmgDetached": true,
+      "receiptDirectory": "work/beta97-artifacts/macos/receipts-arm64",
+      "minimumOS": "13.0",
+      "captureControlMinimumOS": "14.0",
+      "machOFilesInspected": 27,
+      "minimumOSProof": "work/beta97-artifacts/macos/receipts-arm64/minimum-os-proof.json",
+      "finalQaPassed": true,
+      "signingHost": "Intel Mac existing identity",
+      "nativeAcceptanceHost": "Apple Silicon Mac"
+    }
+  ],
+  "limitations": [
+    "Native package fixtures do not establish customer installation or provider acceptance.",
+    "Existing installed privileged helpers and their permissions are unchanged.",
+    "Linux isolated X11/Wayland fixtures do not establish every desktop or human portal grant.",
+    "Screenshot positive acceptance passed on Windows/Linux; Mac OS permission prevented positive capture qualification.",
+    "Chrome Web Store upload and customer extension upgrades are separate.",
+    "Backend raw-file routes are deployed; actual production6MiB own-account roundtrip passed. Provider/fleet acceptance remains separate."
+  ],
+  "published": false
+}
