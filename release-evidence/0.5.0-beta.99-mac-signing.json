@@ -11,7 +11,9 @@
       "appNotaryId": "9a5199d4-9bad-4724-a7eb-c64429ffbb22",
       "dmgNotaryId": "d67c4b45-36ac-471f-aef2-75d7d67ff041",
       "architecture": "x64",
-      "signatureScope": "Contained app; ZIP inventory identical to final accepted app"
+      "signatureScope": "Contained app; ZIP inventory identical to final accepted app",
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --deep --strict, xcrun stapler validate, spctl --assess --type execute on the app matched to the ZIP inventory"
     },
     {
       "filename": "Sym-0.5.0-beta.99-macos-x64.dmg",
@@ -21,7 +23,9 @@
       "appNotaryId": "9a5199d4-9bad-4724-a7eb-c64429ffbb22",
       "dmgNotaryId": "d67c4b45-36ac-471f-aef2-75d7d67ff041",
       "architecture": "x64",
-      "signatureScope": "DMG container and contained app"
+      "signatureScope": "DMG container and contained app",
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --strict, xcrun stapler validate, spctl --assess --type open"
     },
     {
       "filename": "Sym-0.5.0-beta.99-macos-arm64.zip",
@@ -31,7 +35,9 @@
       "appNotaryId": "071a886f-beae-4e1a-8be9-99468ecf40f1",
       "dmgNotaryId": "ca2a2324-ecc0-4c0f-8cf7-b4a269b97f5e",
       "architecture": "arm64",
-      "signatureScope": "Contained app; ZIP inventory identical to final accepted app"
+      "signatureScope": "Contained app; ZIP inventory identical to final accepted app",
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --deep --strict, xcrun stapler validate, spctl --assess --type execute on the app matched to the ZIP inventory"
     },
     {
       "filename": "Sym-0.5.0-beta.99-macos-arm64.dmg",
@@ -41,7 +47,9 @@
       "appNotaryId": "071a886f-beae-4e1a-8be9-99468ecf40f1",
       "dmgNotaryId": "ca2a2324-ecc0-4c0f-8cf7-b4a269b97f5e",
       "architecture": "arm64",
-      "signatureScope": "DMG container and contained app"
+      "signatureScope": "DMG container and contained app",
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --strict, xcrun stapler validate, spctl --assess --type open"
     }
   ],
   "minimumVersionExecutionTested": false,
