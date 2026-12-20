@@ -3,11 +3,78 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.99",
+    "preview": "0.5.0-beta.100",
     "stable": null,
-    "windows_preview": "0.5.0-beta.99"
+    "windows_preview": "0.5.0-beta.100"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.100",
+      "tag": "v0.5.0-beta.100",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.100/RELEASE-VERIFICATION.md",
+      "source_commit": "18846ea9e2ab8030b5cb0a113bfa61ccc2e21f2f",
+      "platforms": {
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.100-linux-x64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.100/Sym-0.5.0-beta.100-linux-x64.AppImage",
+          "sha256": "1c269fda5cd4be8346a2fd731683f46abb6e1b7cf45dda380850f89792045404",
+          "size_bytes": 199456719,
+          "source_commit": "18846ea9e2ab8030b5cb0a113bfa61ccc2e21f2f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.100-linux-x64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.100/Sym-0.5.0-beta.100-linux-x64.deb",
+          "sha256": "4d3265b1c5ba36b8911d256c026ce0f0b54c0c5397ba1965f91b5706409fd896",
+          "size_bytes": 158475164,
+          "source_commit": "18846ea9e2ab8030b5cb0a113bfa61ccc2e21f2f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.100-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.100/Sym-0.5.0-beta.100-macos-arm64.dmg",
+          "sha256": "a55371a9fb0455cb9b017daac36fc37a083b7189226313ee425d4dd00de794af",
+          "size_bytes": 175903306,
+          "source_commit": "18846ea9e2ab8030b5cb0a113bfa61ccc2e21f2f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.100-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.100/Sym-0.5.0-beta.100-macos-x64.dmg",
+          "sha256": "ec006ea1aeb79ac3661fff5a0d6d6a1e5daf8ffed8f8b710c002f555c301a240",
+          "size_bytes": 181964219,
+          "source_commit": "18846ea9e2ab8030b5cb0a113bfa61ccc2e21f2f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.100-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.100/Sym-Setup-0.5.0-beta.100-windows-x64.exe",
+          "sha256": "b5045de6168ca45d1c13b987fa30325cc0c67e8dc863492f1c2ea4dfc47144ad",
+          "size_bytes": 263402340,
+          "source_commit": "18846ea9e2ab8030b5cb0a113bfa61ccc2e21f2f",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Sym Companion 0.5.0-beta.100 \u2014 preview\n\nCompanion now shows the current browser memory state and provides browser privacy controls. Signed-in owners can review uploaded recordings and request deletion of eligible recordings. Held recordings and linked work may be protected. Deleting an archive item does not erase every local, third-party or backup copy.\n\nThis build also improves update recovery. Installation and restart still depend on the device and operating system. Windows is an unsigned preview. Chrome Web Store delivery is separate. These changes do not grant new screenshot permissions or establish account-wide erasure.\n\nThe tested source at ba22af00406402c545ea43970f8933ea834e4ea6 matches the merged source at 18846ea9e2ab8030b5cb0a113bfa61ccc2e21f2f. See the attached verification files for platform coverage. Minimum OS versions and fleet installation remain unverified."
+    },
     {
       "version": "0.5.0-beta.99",
       "tag": "v0.5.0-beta.99",

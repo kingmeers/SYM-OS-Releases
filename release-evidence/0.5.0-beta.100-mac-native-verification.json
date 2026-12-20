@@ -1,0 +1,87 @@
+{
+  "version": "0.5.0-beta.100",
+  "runtimeSource": "ba22af00406402c545ea43970f8933ea834e4ea6",
+  "reviewSource": "ba22af00406402c545ea43970f8933ea834e4ea6",
+  "mergedSource": "18846ea9e2ab8030b5cb0a113bfa61ccc2e21f2f",
+  "identicalGitTree": "1170a8a0e108a53b57071bb8e20d0801a912515d",
+  "platforms": [
+    {
+      "arch": "x64",
+      "artifacts": {
+        "zip": {
+          "filename": "Sym-0.5.0-beta.100-macos-x64.zip",
+          "bytes": 184110048,
+          "sha256": "6b0dbf3a2cea080ebc4f6b21c0cf091d3993f7f59c214395deb27a6c1827adf0",
+          "sha512": "41f571b6d92ff0ff4d8d07d05609773b87664dc1c45b31241a5d1a56fd2bc7e35e1e4b28f0946f7520b32cf6b9b64f5194c61f39aac21655505ed3439322b5f2"
+        },
+        "dmg": {
+          "filename": "Sym-0.5.0-beta.100-macos-x64.dmg",
+          "bytes": 181964219,
+          "sha256": "ec006ea1aeb79ac3661fff5a0d6d6a1e5daf8ffed8f8b710c002f555c301a240",
+          "sha512": "753a5c4c9d4fd1b4cd29296476ff2b1338e5b9018f633e1193d66976edade35dc18f85a7cd33dc7e8e47d9c7b3272318541869ca94996cb5dde9f5b9e0aa2e53"
+        }
+      },
+      "appNotaryId": "e015c948-ca53-4594-8ea2-3c2f1f410514",
+      "dmgNotaryId": "b0d3d71f-98a6-45dd-b0af-e3eaccd52107",
+      "finalQaPassed": true,
+      "signedStapledGatekeeperAccepted": true,
+      "mountedDmgDetached": true,
+      "nativeAcceptance": {
+        "version": "0.5.0-beta.100",
+        "runtimeSource": "ba22af00406402c545ea43970f8933ea834e4ea6",
+        "reviewSource": "ba22af00406402c545ea43970f8933ea834e4ea6",
+        "arch": "x64",
+        "dmgSha256": "ec006ea1aeb79ac3661fff5a0d6d6a1e5daf8ffed8f8b710c002f555c301a240",
+        "mountedSignedDmg": true,
+        "fullAppInventoryMatches": true,
+        "nativePty": true,
+        "packagedAsyncTests": 8,
+        "packaged1155Tests": true,
+        "networkLifecycleAndCrashRecovery": true,
+        "browserSetup": true,
+        "fixtureScreens": 50,
+        "liveAccountTest": false,
+        "installedUserApp": false
+      }
+    },
+    {
+      "arch": "arm64",
+      "artifacts": {
+        "zip": {
+          "filename": "Sym-0.5.0-beta.100-macos-arm64.zip",
+          "bytes": 177889641,
+          "sha256": "bee8e39879307d6687b0ee11be3e92ff826bceca483e2c6dfbd023ecf800c8bd",
+          "sha512": "321a10db8716df42512357048dc4a9303847a81d87fc4deb9a4b4be800e27d9ca6cbe912bc539e2994f78be64ea59fd83bd0a13bc9fbf11c42c8c9a39dc8c0c1"
+        },
+        "dmg": {
+          "filename": "Sym-0.5.0-beta.100-macos-arm64.dmg",
+          "bytes": 175903306,
+          "sha256": "a55371a9fb0455cb9b017daac36fc37a083b7189226313ee425d4dd00de794af",
+          "sha512": "85fedf6ab8cbebe094ba695f30fb16d5e6f6e296e47d50448afb5d873ec576882d93b5b632470a798225d9178af5316b4429ecb5595f7a7a113d2256a9abfc40"
+        }
+      },
+      "appNotaryId": "cb3865d2-2c02-4f9d-b86e-06953f47cfed",
+      "dmgNotaryId": "41d458eb-ae39-4022-95c9-702d3b501bc6",
+      "finalQaPassed": true,
+      "signedStapledGatekeeperAccepted": true,
+      "mountedDmgDetached": true,
+      "nativeAcceptance": {
+        "version": "0.5.0-beta.100",
+        "runtimeSource": "ba22af00406402c545ea43970f8933ea834e4ea6",
+        "reviewSource": "ba22af00406402c545ea43970f8933ea834e4ea6",
+        "arch": "arm64",
+        "dmgSha256": "a55371a9fb0455cb9b017daac36fc37a083b7189226313ee425d4dd00de794af",
+        "mountedSignedDmg": true,
+        "fullAppInventoryMatches": true,
+        "nativePty": true,
+        "packagedAsyncTests": 8,
+        "packaged1155Tests": true,
+        "networkLifecycleAndCrashRecovery": true,
+        "browserSetup": true,
+        "fixtureScreens": 50,
+        "liveAccountTest": false,
+        "installedUserApp": false
+      }
+    }
+  ]
+}
