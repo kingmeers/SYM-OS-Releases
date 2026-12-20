@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.0-beta.99",
+  "source": "9a39467d1f0b62da2525d386e61533899b0948d5",
+  "artifacts": [
+    {
+      "filename": "Sym-0.5.0-beta.99-macos-x64.zip",
+      "sha256": "b0cf07f4f48b094edb8bee1a002eadb47842078ce47de92324a27a12dc8c5699",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "appNotaryId": "9a5199d4-9bad-4724-a7eb-c64429ffbb22",
+      "dmgNotaryId": "d67c4b45-36ac-471f-aef2-75d7d67ff041",
+      "architecture": "x64",
+      "signatureScope": "Contained app; ZIP inventory identical to final accepted app"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.99-macos-x64.dmg",
+      "sha256": "a351ea66fe081635bb24639db0e16226ca9008a0eaf1b1856775a75830ff64b8",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "appNotaryId": "9a5199d4-9bad-4724-a7eb-c64429ffbb22",
+      "dmgNotaryId": "d67c4b45-36ac-471f-aef2-75d7d67ff041",
+      "architecture": "x64",
+      "signatureScope": "DMG container and contained app"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.99-macos-arm64.zip",
+      "sha256": "6f24d320dd6570f9747c2a10dd4818d0457cfaf56e7b8b5162bffeb61caad6bf",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "appNotaryId": "071a886f-beae-4e1a-8be9-99468ecf40f1",
+      "dmgNotaryId": "ca2a2324-ecc0-4c0f-8cf7-b4a269b97f5e",
+      "architecture": "arm64",
+      "signatureScope": "Contained app; ZIP inventory identical to final accepted app"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.99-macos-arm64.dmg",
+      "sha256": "367583482f489fdc3c08375e83fc6d0ebe31cf9aa85be4c708db8706049f07b8",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "appNotaryId": "071a886f-beae-4e1a-8be9-99468ecf40f1",
+      "dmgNotaryId": "ca2a2324-ecc0-4c0f-8cf7-b4a269b97f5e",
+      "architecture": "arm64",
+      "signatureScope": "DMG container and contained app"
+    }
+  ],
+  "minimumVersionExecutionTested": false,
+  "customerInstallation": false
+}

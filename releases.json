@@ -3,11 +3,78 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.98",
+    "preview": "0.5.0-beta.99",
     "stable": null,
-    "windows_preview": "0.5.0-beta.98"
+    "windows_preview": "0.5.0-beta.99"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.99",
+      "tag": "v0.5.0-beta.99",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.99/RELEASE-VERIFICATION.md",
+      "source_commit": "bbc16f982d88c10797afda1730c654f0f06b3de3",
+      "platforms": {
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.99-linux-x64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.99/Sym-0.5.0-beta.99-linux-x64.AppImage",
+          "sha256": "1f8a77ef720c44e70c545e5d101b530f0204ffd282859627d96fed6b721ed487",
+          "size_bytes": 199427931,
+          "source_commit": "bbc16f982d88c10797afda1730c654f0f06b3de3",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.99-linux-x64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.99/Sym-0.5.0-beta.99-linux-x64.deb",
+          "sha256": "8df62d0dc00ebb105b392b9f262c2c3fb760eb10cf9c5e8f82913f83e25d0308",
+          "size_bytes": 158466820,
+          "source_commit": "bbc16f982d88c10797afda1730c654f0f06b3de3",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.99-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.99/Sym-0.5.0-beta.99-macos-arm64.dmg",
+          "sha256": "367583482f489fdc3c08375e83fc6d0ebe31cf9aa85be4c708db8706049f07b8",
+          "size_bytes": 175872612,
+          "source_commit": "bbc16f982d88c10797afda1730c654f0f06b3de3",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.99-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.99/Sym-0.5.0-beta.99-macos-x64.dmg",
+          "sha256": "a351ea66fe081635bb24639db0e16226ca9008a0eaf1b1856775a75830ff64b8",
+          "size_bytes": 181955068,
+          "source_commit": "bbc16f982d88c10797afda1730c654f0f06b3de3",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.99-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.99/Sym-Setup-0.5.0-beta.99-windows-x64.exe",
+          "sha256": "ffb70cb8b27e293ef3a8628779b98ba227e09eb7386811ce1316c50a9b5b3e49",
+          "size_bytes": 263378412,
+          "source_commit": "bbc16f982d88c10797afda1730c654f0f06b3de3",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Sym Companion 0.5.0-beta.99 \u2014 preview\n\nThis release adds signed Admin Mode plugin operations with local revocation and binary I/O, and locally approved, visible, revocable paired screenshots. It preserves the existing permissions and consent boundaries. Installing the package does not itself grant Admin Mode, screenshot access or new plugin permissions.\n\nReviewed source: 9a39467d1f0b62da2525d386e61533899b0948d5. PR216 merge: bbc16f982d88c10797afda1730c654f0f06b3de3. Their source trees match.\n\nExact platform package qualification and Mac signature/notarization evidence accompany the archive. Windows remains unsigned preview software. Packaging evidence does not establish customer installation, all provider workflows, minimum-version execution or Chrome Web Store distribution. This archive does not claim all Sym16.3 work is complete."
+    },
     {
       "version": "0.5.0-beta.98",
       "tag": "v0.5.0-beta.98",
