@@ -168,7 +168,7 @@
         "signing": {
           "status": "verified",
           "notarized": true,
-          "evidenceSha256": "8f8c66cbe2e8b5aea39e2c9739a42a57c60885a1c5e7a60b09128bdbf36c864a"
+          "evidenceSha256": "3c265fb49b91b4ff8d76c1cbb25d9d3fa1a0b21345a8ea0803a90d2b6d2b4d44"
         },
         "minimumOS": "macOS 13+ binary floor; Computer Capture and Control require 14+; minimum-version execution not tested",
         "apiCompatibility": [
@@ -189,7 +189,7 @@
         "signing": {
           "status": "verified",
           "notarized": true,
-          "evidenceSha256": "8f8c66cbe2e8b5aea39e2c9739a42a57c60885a1c5e7a60b09128bdbf36c864a"
+          "evidenceSha256": "3c265fb49b91b4ff8d76c1cbb25d9d3fa1a0b21345a8ea0803a90d2b6d2b4d44"
         },
         "minimumOS": "macOS 13+ binary floor; Computer Capture and Control require 14+; minimum-version execution not tested",
         "apiCompatibility": [
@@ -210,7 +210,7 @@
         "signing": {
           "status": "verified",
           "notarized": true,
-          "evidenceSha256": "8f8c66cbe2e8b5aea39e2c9739a42a57c60885a1c5e7a60b09128bdbf36c864a"
+          "evidenceSha256": "3c265fb49b91b4ff8d76c1cbb25d9d3fa1a0b21345a8ea0803a90d2b6d2b4d44"
         },
         "minimumOS": "macOS 13+ binary floor; Computer Capture and Control require 14+; minimum-version execution not tested",
         "apiCompatibility": [
@@ -231,7 +231,7 @@
         "signing": {
           "status": "verified",
           "notarized": true,
-          "evidenceSha256": "8f8c66cbe2e8b5aea39e2c9739a42a57c60885a1c5e7a60b09128bdbf36c864a"
+          "evidenceSha256": "3c265fb49b91b4ff8d76c1cbb25d9d3fa1a0b21345a8ea0803a90d2b6d2b4d44"
         },
         "minimumOS": "macOS 13+ binary floor; Computer Capture and Control require 14+; minimum-version execution not tested",
         "apiCompatibility": [
@@ -900,7 +900,7 @@
     },
     {
       "file": "0.5.0-beta.99-mac-signing.json",
-      "sha256": "8f8c66cbe2e8b5aea39e2c9739a42a57c60885a1c5e7a60b09128bdbf36c864a"
+      "sha256": "3c265fb49b91b4ff8d76c1cbb25d9d3fa1a0b21345a8ea0803a90d2b6d2b4d44"
     },
     {
       "file": "0.5.0-beta.99-native-verification.json",
