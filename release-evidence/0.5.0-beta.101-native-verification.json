@@ -1,0 +1,221 @@
+{
+  "version": "0.5.0-beta.101",
+  "reviewSource": "f34d280e0bc0ceaed42bc7bd21adf511a7e73fb7",
+  "mergedSource": "97cb1d5ab7232cc8bb773cb5c764711a319fa6af",
+  "runtimeSource": "f34d280e0bc0ceaed42bc7bd21adf511a7e73fb7",
+  "mergedTreeMatchesReviewedSource": true,
+  "windows": {
+    "source": "f34d280e0bc0ceaed42bc7bd21adf511a7e73fb7",
+    "testsExitCode": 0,
+    "asarSha256": "df86c03013a2f3cdc6bb6d35d899a9ce83f0dcbb5d57004427cb02fa9e5df23c",
+    "authenticodeStatus": "NotSigned",
+    "installerBytes": 263402680,
+    "published": false,
+    "installerSha256": "1b2c90ef8d564b89f714a360c9296b8684b83aceb3e7ef80c77edd6d91de6ccb",
+    "installer": "Sym-Setup-0.5.0-beta.101-windows-x64.exe",
+    "installed": false
+  },
+  "linux": {
+    "source": "f34d280e0bc0ceaed42bc7bd21adf511a7e73fb7",
+    "published": false,
+    "installedOnUserMachine": false,
+    "fixtureConsentNotHumanPortalAcceptance": true,
+    "packages": [
+      {
+        "kind": "AppImage",
+        "helperSha256": "a7b7071ceb11c396582dd6f34bf6022b87b85be79855409f974566c8a0c5b8d9",
+        "exactBundleMatch": true,
+        "packagedGuiLaunchAndX11StopPassed": true,
+        "httpContractPassed": true,
+        "headlessDenialPassed": true,
+        "realMutterEisPassed": true,
+        "realMutterNotifyPassed": true
+      },
+      {
+        "kind": "deb",
+        "helperSha256": "a7b7071ceb11c396582dd6f34bf6022b87b85be79855409f974566c8a0c5b8d9",
+        "exactBundleMatch": true,
+        "packagedGuiLaunchAndX11StopPassed": true,
+        "httpContractPassed": true,
+        "headlessDenialPassed": true,
+        "realMutterEisPassed": true,
+        "realMutterNotifyPassed": true
+      }
+    ],
+    "assets": [
+      {
+        "name": "Sym-0.5.0-beta.101-linux-amd64.deb",
+        "size": 158475160,
+        "sha256": "41c7500d8d6db2390bfbdae42563850ad6875e4b35025d181e1f9a588b22ada4"
+      },
+      {
+        "name": "Sym-0.5.0-beta.101-linux-x86_64.AppImage",
+        "size": 199456660,
+        "sha256": "04b099c8b49a7c0387b2ba3a00b9df0352b3e865560a644e27939f1adb5d20c2"
+      }
+    ]
+  },
+  "macos": [
+    {
+      "arch": "x64",
+      "artifacts": {
+        "zip": {
+          "filename": "Sym-0.5.0-beta.101-macos-x64.zip",
+          "bytes": 184110425,
+          "sha256": "9c5c45ab93f07db6183ce3d7a37ee5001f3f7b5fa8db109d23c6b891248cfb12",
+          "sha512": "e260c6dce6f88f86f51781c86690091b1faf8e70e835ad1fc457dddc1517f77a2dc7ba742823a40dbaf3c7c953d4a77cd683b6d0201c18179fba561381d4597d"
+        },
+        "dmg": {
+          "filename": "Sym-0.5.0-beta.101-macos-x64.dmg",
+          "bytes": 181967611,
+          "sha256": "513c370456d41a877f5eeb50b27871ec987fa7ecaaf421146c1a00b23b1cade3",
+          "sha512": "a6b465439232eed0a72e37dc0cf06dd0f128bcdba0a289143d15c93193fbe243a449027df91d5adeb98585f45fa50d8f852d2b3030f44d7518de3bdfbff6fede"
+        }
+      },
+      "appNotaryId": "c4f52145-2631-4865-baf1-a552dc26dfd3",
+      "dmgNotaryId": "14a7b1b0-6066-490e-98ab-207b8ff0822d",
+      "finalQaPassed": true,
+      "signedStapledGatekeeperAccepted": true,
+      "mountedDmgDetached": true,
+      "nativeAcceptance": {
+        "version": "0.5.0-beta.101",
+        "runtimeSource": "f34d280e0bc0ceaed42bc7bd21adf511a7e73fb7",
+        "reviewSource": "f34d280e0bc0ceaed42bc7bd21adf511a7e73fb7",
+        "arch": "x64",
+        "dmgSha256": "513c370456d41a877f5eeb50b27871ec987fa7ecaaf421146c1a00b23b1cade3",
+        "mountedSignedDmg": true,
+        "fullAppInventoryMatches": true,
+        "nativePty": true,
+        "packagedAsyncTests": 8,
+        "packaged1155Tests": true,
+        "networkLifecycleAndCrashRecovery": true,
+        "browserSetup": true,
+        "fixtureScreens": 50,
+        "liveAccountTest": false,
+        "installedUserApp": false
+      }
+    },
+    {
+      "arch": "arm64",
+      "artifacts": {
+        "zip": {
+          "filename": "Sym-0.5.0-beta.101-macos-arm64.zip",
+          "bytes": 177889998,
+          "sha256": "f4fbc37449ce52340898238f1a72fbb1a00cfca8598c1735de7955821d204040",
+          "sha512": "8687c2e99d0103dbca92265efa153392dc1dc6539bfa971cdfc11744f23fbdda280c50fbc5a41c5d9a2b5ab2cb3360ea1a6d4e5238ac3b9220bde037e38dc002"
+        },
+        "dmg": {
+          "filename": "Sym-0.5.0-beta.101-macos-arm64.dmg",
+          "bytes": 175904119,
+          "sha256": "75070c6b314656ea47121ad55a8d786693bc6a64581d7958c9c83d7c25b0b02e",
+          "sha512": "f2f798bfafd8dff6f53ef579699fce3805162cdc4c27113e066b5e6a791b6e477d7587a0cbe3a3a40500fa6001bdb08b4a188581673636fffb9df48f2cbe5e00"
+        }
+      },
+      "appNotaryId": "3dca2a52-18b9-4e35-b776-068a580e48af",
+      "dmgNotaryId": "3a3a40d8-39aa-4108-af48-76176696ef70",
+      "finalQaPassed": true,
+      "signedStapledGatekeeperAccepted": true,
+      "mountedDmgDetached": true,
+      "nativeAcceptance": {
+        "version": "0.5.0-beta.101",
+        "runtimeSource": "f34d280e0bc0ceaed42bc7bd21adf511a7e73fb7",
+        "reviewSource": "f34d280e0bc0ceaed42bc7bd21adf511a7e73fb7",
+        "arch": "arm64",
+        "dmgSha256": "75070c6b314656ea47121ad55a8d786693bc6a64581d7958c9c83d7c25b0b02e",
+        "mountedSignedDmg": true,
+        "fullAppInventoryMatches": true,
+        "nativePty": true,
+        "packagedAsyncTests": 8,
+        "packaged1155Tests": true,
+        "networkLifecycleAndCrashRecovery": true,
+        "browserSetup": true,
+        "fixtureScreens": 50,
+        "liveAccountTest": false,
+        "installedUserApp": false
+      }
+    }
+  ],
+  "qualificationReceipts": [
+    {
+      "path": "beta101-final-artifacts/windows/proof.json",
+      "sha256": "11b2a04c89e190c4607f7125f3a11ce90163230d72a7fa14736b7790c17970dc"
+    },
+    {
+      "path": "beta101-final-artifacts/windows/qualification.json",
+      "sha256": "03908725d3f18051b0b387bfc6d3cf9447608ceb5bac099f440e4366467f92b2"
+    },
+    {
+      "path": "beta101-final-artifacts/windows/helper-manifest-proof.json",
+      "sha256": "8da144a88bf63ecff2ecb6487366b28c5342675f02321a11aff4368c26e80393"
+    },
+    {
+      "path": "beta101-final-artifacts/linux/qualification/deb-packaged-async.log",
+      "sha256": "38151ebd02bb0eb3dc738b7784b99bae0fb8f9143b398b04e1069539af4e349e"
+    },
+    {
+      "path": "beta101-final-artifacts/linux/qualification/deb-packaged-1155.log",
+      "sha256": "14b39ad5d9ac33c36393789b99f2b6078203c5b20381a9ab8fb17bbe377a2dda"
+    },
+    {
+      "path": "beta101-final-artifacts/linux/qualification/deb-packaged-transfer.log",
+      "sha256": "8517d1280a59c663ae79dc516632ed8d03180bd89d5318d1014d9257753bb5b5"
+    },
+    {
+      "path": "beta101-final-artifacts/linux/qualification/deb-qualification.json",
+      "sha256": "da0bc6fb6b5ffb60d81196b239543e6cb7f8d5127bde5b59fb38f4428c0b4c0f"
+    },
+    {
+      "path": "beta101-final-artifacts/linux/qualification/appimage-packaged-async.log",
+      "sha256": "cfddbd7e703bf2b94dd7ac0de84289a58228f1399235c0ef727eb9efa0477eb2"
+    },
+    {
+      "path": "beta101-final-artifacts/linux/qualification/appimage-packaged-1155.log",
+      "sha256": "cfc56585fcd5f20b3b33d71727b764e24a729f87f1c0b0bb3172c69a7daf13e3"
+    },
+    {
+      "path": "beta101-final-artifacts/linux/qualification/appimage-packaged-transfer.log",
+      "sha256": "2f66cbe0591ef002d4f7b207000789f0c740500cf76f850ce5a6efa8e470ab4b"
+    },
+    {
+      "path": "beta101-final-artifacts/linux/qualification/appimage-qualification.json",
+      "sha256": "37784a4b6d73c9ef10eb7de7d2e46f8ba3ff1ad3beaa2c18670dfe8ac69c7438"
+    },
+    {
+      "path": "beta101-final-artifacts/macos/qa-x64/work/final-native-receipt.json",
+      "sha256": "6e52f7568f16a508c83952de9c29b6ae589d14c5003dc98b6fc7672457087d2c"
+    },
+    {
+      "path": "beta101-final-artifacts/macos/qa-x64/work/final-native-qa.log",
+      "sha256": "5d5c71f6faf1c5077fc97bcf1e2c1a3e5a064ee2937318c1b1d2193048f459e3"
+    },
+    {
+      "path": "beta101-final-artifacts/macos/helper-proof-x64.json",
+      "sha256": "e74458bc2b4073e71d35a3c0898752bc60d5efc0b4b5afef4c5b591920356808"
+    },
+    {
+      "path": "beta101-final-artifacts/macos/receipts-x64/final-app-inventory.json",
+      "sha256": "6476457663045f1f3de69f021dabf67d5e2d6ccf04710cdd1a811b5903496842"
+    },
+    {
+      "path": "beta101-final-artifacts/macos/qa-arm64/work/final-native-receipt.json",
+      "sha256": "cdf26f7706ac047defe977c779e92fb107c8fe3483f2c9b5662d27bc4e6f72bd"
+    },
+    {
+      "path": "beta101-final-artifacts/macos/qa-arm64/work/final-native-qa.log",
+      "sha256": "1c46dec9e6294c7fc6ab951b1513746e017472d6e3a5b5b0c6213788614dbfe4"
+    },
+    {
+      "path": "beta101-final-artifacts/macos/helper-proof-arm64.json",
+      "sha256": "09d9d694c04d4b7a50820218382d3c783cb46d4f522eae5b045cc8a8207966bd"
+    },
+    {
+      "path": "beta101-final-artifacts/macos/receipts-arm64/final-app-inventory.json",
+      "sha256": "3fbcf8aabe1f7138bf536d3d9dcc851ea56ceb4342993a3defbc6bb97e909ee4"
+    }
+  ],
+  "limitations": [
+    "Package qualification does not establish customer installation, live provider acceptance or minimum OS execution.",
+    "Existing privileged helper permissions and Chrome Store rollout are separate."
+  ],
+  "published": false
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.0-beta.101",
+  "source": "f34d280e0bc0ceaed42bc7bd21adf511a7e73fb7",
+  "artifacts": [
+    {
+      "filename": "Sym-0.5.0-beta.101-macos-x64.zip",
+      "sha256": "9c5c45ab93f07db6183ce3d7a37ee5001f3f7b5fa8db109d23c6b891248cfb12",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "appNotaryId": "c4f52145-2631-4865-baf1-a552dc26dfd3",
+      "dmgNotaryId": "14a7b1b0-6066-490e-98ab-207b8ff0822d",
+      "architecture": "x64",
+      "signatureScope": "Contained app; ZIP inventory identical to final accepted app",
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --deep --strict, xcrun stapler validate, spctl --assess --type execute on the app matched to the ZIP inventory"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.101-macos-x64.dmg",
+      "sha256": "513c370456d41a877f5eeb50b27871ec987fa7ecaaf421146c1a00b23b1cade3",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "appNotaryId": "c4f52145-2631-4865-baf1-a552dc26dfd3",
+      "dmgNotaryId": "14a7b1b0-6066-490e-98ab-207b8ff0822d",
+      "architecture": "x64",
+      "signatureScope": "DMG container and contained app",
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --strict, xcrun stapler validate, spctl --assess --type open"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.101-macos-arm64.zip",
+      "sha256": "f4fbc37449ce52340898238f1a72fbb1a00cfca8598c1735de7955821d204040",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "appNotaryId": "3dca2a52-18b9-4e35-b776-068a580e48af",
+      "dmgNotaryId": "3a3a40d8-39aa-4108-af48-76176696ef70",
+      "architecture": "arm64",
+      "signatureScope": "Contained app; ZIP inventory identical to final accepted app",
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --deep --strict, xcrun stapler validate, spctl --assess --type execute on the app matched to the ZIP inventory"
+    },
+    {
+      "filename": "Sym-0.5.0-beta.101-macos-arm64.dmg",
+      "sha256": "75070c6b314656ea47121ad55a8d786693bc6a64581d7958c9c83d7c25b0b02e",
+      "signatureVerified": true,
+      "notarizationVerified": true,
+      "appNotaryId": "3dca2a52-18b9-4e35-b776-068a580e48af",
+      "dmgNotaryId": "3a3a40d8-39aa-4108-af48-76176696ef70",
+      "architecture": "arm64",
+      "signatureScope": "DMG container and contained app",
+      "signer": "Developer ID Application \u2014 team JR2SHF8H9R",
+      "command": "codesign --verify --strict, xcrun stapler validate, spctl --assess --type open"
+    }
+  ],
+  "minimumVersionExecutionTested": false,
+  "customerInstallation": false
+}
