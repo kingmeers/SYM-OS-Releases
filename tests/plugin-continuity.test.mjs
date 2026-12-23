@@ -1,0 +1,35 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,mkdir,writeFile,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {coverage,continuity} from '../scripts/check-plugin-continuity.mjs';
+const previous='0.5.0-beta.100',version='0.5.0-beta.101';
+const target={version,previous};
+const row={platform:'win32',arch:'x64',id:'example',enabled:true,sha256:'a'.repeat(64),generation:1};
+const lane=(...versions)=>({...row,compatibleReleases:[{...row,companionVersions:versions}]});
+test('preserve existing stable and beta lanes independently',()=>{
+ const both=lane(previous,version);
+ assert.throws(()=>coverage([lane(previous)],target),/missing/);
+ assert.throws(()=>coverage([{...both,beta:lane(previous)}],target),/missing/);
+ assert.throws(()=>coverage([],target),/No previous/);
+ assert.match(coverage([{...both,beta:both}],target),/^[a-f0-9]{64}$/);
+});
+test('missing, stale or malformed evidence fails before promotion',async t=>{
+ const root=await mkdtemp(join(tmpdir(),'continuity-'));
+ t.after(()=>rm(root,{recursive:true,force:true}));
+ for(const dir of ['release-approvals','release-evidence']) await mkdir(join(root,dir));
+ const catalogue={latest:{preview:version},releases:[version,previous].map(version=>({version,platforms:{'windows-x64':{}}}))};
+ const approval=join(root,'release-approvals',version+'.json');
+ const evidence=join(root,'release-evidence',version+'-plugin-continuity.json');
+ await writeFile(approval,JSON.stringify({release:{version}}));
+ await assert.rejects(continuity(root,catalogue),{code:'ENOENT'});
+ const proof=await continuity(root,catalogue,[lane(previous,version)]);
+ assert(!JSON.stringify(proof).includes('example'));
+ await writeFile(evidence,JSON.stringify({...proof,coverage_sha256:'invalid'}));
+ await assert.rejects(continuity(root,catalogue));
+ await writeFile(evidence,JSON.stringify(proof));
+ await continuity(root,catalogue);
+ await writeFile(approval,JSON.stringify({release:{version},changed:true}));
+ await assert.rejects(continuity(root,catalogue),/Stale/);
+});
