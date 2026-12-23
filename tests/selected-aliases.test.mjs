@@ -8,12 +8,12 @@ test('current release selections have aliases before any transfer',async()=>{awa
 test('missing files and unapproved targets fail preflight',async t=>{
  const root=await mkdtemp(join(tmpdir(),'sym-alias-test-'));t.after(()=>rm(root,{recursive:true,force:true}));
  await mkdir(join(root,'release-approvals'));
- await writeFile(join(root,'releases.json'),JSON.stringify({latest:{preview:'1.0.0'}}));
- await writeFile(join(root,'release-approvals/1.0.0.json'),JSON.stringify({release:{assets:[{filename:'proof.txt'}]}}));
+ await writeFile(join(root,'releases.json'),JSON.stringify({latest:{preview:'0.5.0-beta.100'},releases:[{version:'0.5.0-beta.100',platforms:{'windows-x64':{}}}]}));
+ await writeFile(join(root,'release-approvals/0.5.0-beta.100.json'),JSON.stringify({release:{assets:[{filename:'proof.txt'}]}}));
  await assert.rejects(checkSelectedAliases(root),{code:'ENOENT'});
- const aliases=join(root,'release-approvals/1.0.0.aliases.json');
+ const aliases=join(root,'release-approvals/0.5.0-beta.100.aliases.json');
  await writeFile(aliases,JSON.stringify({'proof.txt':'missing.txt'}));await assert.rejects(checkSelectedAliases(root),/unapproved asset/);
- await writeFile(aliases,JSON.stringify({'proof.txt':'proof.txt'}));assert.deepEqual(await checkSelectedAliases(root),['1.0.0']);
+ await writeFile(aliases,JSON.stringify({'proof.txt':'proof.txt'}));assert.deepEqual(await checkSelectedAliases(root),['0.5.0-beta.100']);
 });
 test('workflow checks aliases before the publication step',async()=>{
  const workflow=await readFile('.github/workflows/publish-downloads.yml','utf8');
