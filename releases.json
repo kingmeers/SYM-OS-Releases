@@ -3,11 +3,78 @@
   "product": "Symposium Bridge",
   "repository": "https://github.com/kingmeers/SYM-OS-Releases",
   "latest": {
-    "preview": "0.5.0-beta.100",
+    "preview": "0.5.0-beta.101",
     "stable": null,
-    "windows_preview": "0.5.0-beta.100"
+    "windows_preview": "0.5.0-beta.101"
   },
   "releases": [
+    {
+      "version": "0.5.0-beta.101",
+      "tag": "v0.5.0-beta.101",
+      "channel": "preview",
+      "published": true,
+      "product": "Sym",
+      "release_url": "https://downloads.sym.so/releases/0.5.0-beta.101/RELEASE-VERIFICATION.md",
+      "source_commit": "97cb1d5ab7232cc8bb773cb5c764711a319fa6af",
+      "platforms": {
+        "linux-x64-appimage": {
+          "filename": "Sym-0.5.0-beta.101-linux-x64.AppImage",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.101/Sym-0.5.0-beta.101-linux-x64.AppImage",
+          "sha256": "04b099c8b49a7c0387b2ba3a00b9df0352b3e865560a644e27939f1adb5d20c2",
+          "size_bytes": 199456660,
+          "source_commit": "97cb1d5ab7232cc8bb773cb5c764711a319fa6af",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "AppImage",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "linux-x64-deb": {
+          "filename": "Sym-0.5.0-beta.101-linux-x64.deb",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.101/Sym-0.5.0-beta.101-linux-x64.deb",
+          "sha256": "41c7500d8d6db2390bfbdae42563850ad6875e4b35025d181e1f9a588b22ada4",
+          "size_bytes": 158475160,
+          "source_commit": "97cb1d5ab7232cc8bb773cb5c764711a319fa6af",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "deb",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-arm64": {
+          "filename": "Sym-0.5.0-beta.101-macos-arm64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.101/Sym-0.5.0-beta.101-macos-arm64.dmg",
+          "sha256": "75070c6b314656ea47121ad55a8d786693bc6a64581d7958c9c83d7c25b0b02e",
+          "size_bytes": 175904119,
+          "source_commit": "97cb1d5ab7232cc8bb773cb5c764711a319fa6af",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "macos-x64": {
+          "filename": "Sym-0.5.0-beta.101-macos-x64.dmg",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.101/Sym-0.5.0-beta.101-macos-x64.dmg",
+          "sha256": "513c370456d41a877f5eeb50b27871ec987fa7ecaaf421146c1a00b23b1cade3",
+          "size_bytes": 181967611,
+          "source_commit": "97cb1d5ab7232cc8bb773cb5c764711a319fa6af",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "dmg",
+          "status": "preview-qualified-with-live-limitations"
+        },
+        "windows-x64": {
+          "filename": "Sym-Setup-0.5.0-beta.101-windows-x64.exe",
+          "download_url": "https://downloads.sym.so/releases/0.5.0-beta.101/Sym-Setup-0.5.0-beta.101-windows-x64.exe",
+          "sha256": "1b2c90ef8d564b89f714a360c9296b8684b83aceb3e7ef80c77edd6d91de6ccb",
+          "size_bytes": 263402680,
+          "source_commit": "97cb1d5ab7232cc8bb773cb5c764711a319fa6af",
+          "bundled_private_network": true,
+          "automatic_updates": true,
+          "format": "exe",
+          "status": "preview-qualified-with-live-limitations"
+        }
+      },
+      "notes": "Companion now reads encrypted account data fewer times while checking plugin status and recording completed calls. This reduces CPU and disk work for accounts with large local histories. Permission checks still use current account state.\n\nWindows x64 is an unsigned preview. The macOS downloads target Intel and Apple Silicon. Linux x64 is available as a Debian package and an AppImage. Package checks do not establish performance on any individual computer. The stable channel is unchanged."
+    },
     {
       "version": "0.5.0-beta.100",
       "tag": "v0.5.0-beta.100",
